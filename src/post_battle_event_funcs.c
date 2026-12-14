@@ -4,6 +4,7 @@
 #include "event_data.h"
 #include "hall_of_fame.h"
 #include "hall_of_fame_frlg.h"
+#include "legendarios.h"
 #include "load_save.h"
 #include "overworld.h"
 #include "script_pokemon_util.h"
@@ -30,6 +31,7 @@ int GameClear(void)
         gHasHallOfFameRecords = FALSE;
         FlagSet(FLAG_SYS_GAME_CLEAR);
     }
+    Legendarios_TrasLaLiga();
 
     if (GetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME) == 0)
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);
@@ -114,6 +116,7 @@ bool8 EnterHallOfFame(void)
         gHasHallOfFameRecords = FALSE;
         FlagSet(FLAG_SYS_GAME_CLEAR);
     }
+    Legendarios_TrasLaLiga();
     if (GetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME) == 0)
     {
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);

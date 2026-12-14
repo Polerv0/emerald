@@ -132,6 +132,8 @@ MAPS = {
 ),
 'KantoVictoryRoad_3F': dict(
     src='VictoryRoad_3F_Frlg',
+    # Fase F: legendario del postgame (tools/legendarios/generar.py)
+    extra_objects=[{'graphics_id': 'OBJ_EVENT_GFX_SPECIES(MOLTRES)', 'x': 31, 'y': 10, 'elevation': 3, 'script': 'Leg_EventScript_Moltres', 'flag': 'FLAG_HIDE_LEG_MOLTRES'}],
     objects={
         0: ('trainer', 'TRAINER_KANTO_GEORGE', '¡Soy el último obstáculo antes de la LIGA!', '¡Obstáculo superado!', 'La salida está al norte.'),
         1: ('trainer', 'TRAINER_KANTO_ALEXA', '¿Vas a la LIGA? ¡Primero tendrás que ganarme!', '¡Me has ganado!', 'Saluda a LANCE de mi parte.'),

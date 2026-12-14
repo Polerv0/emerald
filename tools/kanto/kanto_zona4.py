@@ -155,6 +155,8 @@ MAPS = {
 # ------------------------------------------------------------------ RUTA 10
 'KantoRoute10': dict(
     src='Route10_Frlg',
+    # Fase F: legendario del postgame (tools/legendarios/generar.py)
+    extra_objects=[{'graphics_id': 'OBJ_EVENT_GFX_SPECIES(ZAPDOS)', 'x': 3, 'y': 44, 'elevation': 3, 'script': 'Leg_EventScript_Zapdos', 'flag': 'FLAG_HIDE_LEG_ZAPDOS'}],
     objects={
         0: ('trainer', 'TRAINER_KANTO_CAROL', '¡Por fin he salido del túnel! ¡Me apetece combatir!', '¡Vuelvo al túnel!', 'PUEBLO LAVANDA está al sur.'),
         1: ('trainer', 'TRAINER_KANTO_CLARK', '¡En el TÚNEL ROCA hay POKéMON durísimos!', '¡Qué dureza la tuya!', 'Tú no necesitas ayuda para cruzarlo.'),

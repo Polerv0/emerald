@@ -82,18 +82,18 @@
 #define FLAG_EXHIBICION_HECHA 0x3C // Ya se ha visto el combate POLER contra ADRIAN
 #define FLAG_HIDE_EXHIB_POLER  0x3D // Oculta a POLER de la exhibición en Ciudad Algaria
 #define FLAG_HIDE_EXHIB_ADRIAN 0x3E // Oculta a ADRIAN de la exhibición en Ciudad Algaria
-#define FLAG_UNUSED_0x03F    0x3F // Unused Flag
-#define FLAG_UNUSED_0x040    0x40 // Unused Flag
-#define FLAG_UNUSED_0x041    0x41 // Unused Flag
-#define FLAG_UNUSED_0x042    0x42 // Unused Flag
-#define FLAG_UNUSED_0x043    0x43 // Unused Flag
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
-#define FLAG_UNUSED_0x049    0x49 // Unused Flag
-#define FLAG_UNUSED_0x04A    0x4A // Unused Flag
+#define FLAG_HIDE_LEG_LUGIA  0x3F // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_HO_OH  0x40 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_GIRATINA 0x41 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_YVELTAL 0x42 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_RESHIRAM 0x43 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_ZEKROM 0x44 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_KYUREM 0x45 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_NECROZMA 0x46 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_ZACIAN 0x47 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_KORAIDON 0x48 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_MOLTRES 0x49 // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_ZAPDOS 0x4A // Fase F: legendario del postgame oculto
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag

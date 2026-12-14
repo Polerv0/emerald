@@ -134,6 +134,7 @@ gStdScripts_End::
 
 	.include "data/scripts/rival_poler.inc"
 	.include "data/scripts/exhibicion.inc"
+	.include "data/scripts/legendarios.inc"
 	.include "data/scripts/gimmicks.inc"
 	.include "data/scripts/kanto_common.inc"
 	.include "data/maps/KantoPalletTown/scripts.inc"

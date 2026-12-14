@@ -74,7 +74,7 @@ MAPS = {
     src='Route15_Frlg',
     objects={
         0: ('trainer', 'TRAINER_KANTO_YAZMIN', '¡Qué día tan bonito para un picnic y un combate!', '¡Se me ha volcado la cesta!', 'FUCSIA está muy cerca.'),
-        2: ('trainer', 'TRAINER_KANTO_CHESTER', '¡Mi última canción se llama «Derrota»! ¡Para ti!', '¡Era para mí!', 'Me voy a dedicar al pop.'),
+        2: ('trainer', 'TRAINER_KANTO_CHESTER', '¡Mi última canción se llama DERROTA! ¡Para ti!', '¡Era para mí!', 'Me voy a dedicar al pop.'),
         4: ('trainer', 'TRAINER_KANTO_OLIVIA', '¡Vengo de la ZONA SAFARI! ¡Mira qué POKéMON!', '¡Mis POKéMON del SAFARI!', 'La ZONA SAFARI está cerrada por reformas.'),
         6: ('trainer', 'TRAINER_KANTO_ERNEST', '¡El último MOTERO de la costa! ¡Prepárate!', '¡Fin del trayecto!', 'Me voy a vender la moto.'),
         11: ('trainer', 'TRAINER_KANTO_RON', '¡Entreno el cuerpo y la mente junto al mar!', '¡Me falta entrenamiento!', 'Volveré a meditar en la playa.'),

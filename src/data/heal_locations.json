@@ -421,6 +421,14 @@
       "y": 21,
       "respawn_map": "MAP_KANTO_ROUTE10_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_KANTO_ROUTE10_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_FUCHSIA_CITY",
+      "map": "MAP_KANTO_FUCHSIA_CITY",
+      "x": 25,
+      "y": 32,
+      "respawn_map": "MAP_KANTO_FUCHSIA_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_FUCHSIA_CITY_POKEMON_CENTER_1F_NURSE"
     }
   ]
 }

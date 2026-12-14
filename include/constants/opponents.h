@@ -954,13 +954,39 @@
 #define TRAINER_KANTO_ALLEN                 939
 #define TRAINER_KANTO_STEVE                 940
 #define TRAINER_KANTO_MARTHA                941
+#define TRAINER_KANTO_NED                   942
+#define TRAINER_KANTO_HANK                  943
+#define TRAINER_KANTO_LUCA                  944
+#define TRAINER_KANTO_JUSTIN                945
+#define TRAINER_KANTO_ANDREW                946
+#define TRAINER_KANTO_SEBASTIAN             947
+#define TRAINER_KANTO_SHEILA                948
+#define TRAINER_KANTO_VALERIE               949
+#define TRAINER_KANTO_ROBERT                950
+#define TRAINER_KANTO_JARED                 951
+#define TRAINER_KANTO_GERALD                952
+#define TRAINER_KANTO_BECK                  953
+#define TRAINER_KANTO_ISAAC                 954
+#define TRAINER_KANTO_MITCH                 955
+#define TRAINER_KANTO_BENNY                 956
+#define TRAINER_KANTO_YAZMIN                957
+#define TRAINER_KANTO_CHESTER               958
+#define TRAINER_KANTO_OLIVIA                959
+#define TRAINER_KANTO_ERNEST                960
+#define TRAINER_KANTO_RON                   961
+#define TRAINER_KANTO_KAYDEN                962
+#define TRAINER_KANTO_KIRK                  963
+#define TRAINER_KANTO_EDGAR                 964
+#define TRAINER_KANTO_PHIL                  965
+#define TRAINER_KANTO_NATE                  966
+#define TRAINER_KANTO_KOGA                  967
 // KANTO_ENTRENADORES_FIN
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     942
+#define TRAINERS_COUNT_EMERALD     968
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

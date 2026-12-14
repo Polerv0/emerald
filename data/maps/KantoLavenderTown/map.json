@@ -20,6 +20,11 @@
       "direction": "up"
     },
     {
+      "map": "MAP_KANTO_ROUTE12",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
       "map": "MAP_KANTO_ROUTE8",
       "offset": 0,
       "direction": "left"

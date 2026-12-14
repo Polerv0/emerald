@@ -1224,6 +1224,16 @@
     "KantoRoute10",
     "KantoRoute10_PokemonCenter_1F",
     "KantoRockTunnel_1F",
-    "KantoRockTunnel_B1F"
+    "KantoRockTunnel_B1F",
+    "KantoRoute12_NorthEntrance_1F",
+    "KantoRoute12",
+    "KantoRoute13",
+    "KantoRoute14",
+    "KantoRoute15_WestEntrance_1F",
+    "KantoRoute15",
+    "KantoFuchsiaCity",
+    "KantoFuchsiaCity_PokemonCenter_1F",
+    "KantoFuchsiaCity_Mart",
+    "KantoFuchsiaCity_Gym"
   ]
 }

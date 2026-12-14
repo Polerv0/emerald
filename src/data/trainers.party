@@ -19426,4 +19426,519 @@ Level: 64
 Lilligant
 Level: 63
 
+=== TRAINER_KANTO_NED ===
+Name: NED
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 63
+
+Seaking
+Level: 64
+
+Kingler
+Level: 63
+
+=== TRAINER_KANTO_HANK ===
+Name: HANK
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Cloyster
+Level: 63
+
+Tentacruel
+Level: 64
+
+Starmie
+Level: 63
+
+=== TRAINER_KANTO_LUCA ===
+Name: LUCA
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electabuzz
+Level: 63
+
+Toxtricity
+Level: 64
+
+Electrode
+Level: 63
+
+=== TRAINER_KANTO_JUSTIN ===
+Name: JUSTIN
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 64
+
+Nidoking
+Level: 65
+
+Sandslash
+Level: 64
+
+=== TRAINER_KANTO_ANDREW ===
+Name: ANDREW
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 64
+
+Lanturn
+Level: 65
+
+Dragonair
+Level: 64
+
+=== TRAINER_KANTO_SEBASTIAN ===
+Name: SEBASTIAN
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Exploud
+Level: 64
+
+Magnezone
+Level: 65
+
+Electivire
+Level: 64
+
+=== TRAINER_KANTO_SHEILA ===
+Name: SHEILA
+Class: Beauty
+Pic: Beauty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Milotic
+Level: 64
+
+Ninetales
+Level: 65
+
+Persian
+Level: 64
+
+=== TRAINER_KANTO_VALERIE ===
+Name: VALERIE
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 64
+
+Dodrio
+Level: 65
+
+Bellossom
+Level: 64
+
+=== TRAINER_KANTO_ROBERT ===
+Name: ROBERT
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Jolteon
+Level: 65
+
+Raichu
+Level: 66
+
+Rotom
+Level: 65
+
+=== TRAINER_KANTO_JARED ===
+Name: JARED
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 65
+
+Muk
+Level: 66
+
+Scrafty
+Level: 65
+
+=== TRAINER_KANTO_GERALD ===
+Name: GERALD
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 65
+
+Crobat
+Level: 66
+
+Salazzle
+Level: 65
+
+=== TRAINER_KANTO_BECK ===
+Name: BECK
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 65
+
+Ampharos
+Level: 66
+
+Toxtricity
+Level: 65
+
+=== TRAINER_KANTO_ISAAC ===
+Name: ISAAC
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 66
+
+Houndoom
+Level: 67
+
+Drapion
+Level: 66
+
+=== TRAINER_KANTO_MITCH ===
+Name: MITCH
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electivire
+Level: 66
+
+Lanturn
+Level: 67
+
+Electrode
+Level: 66
+
+=== TRAINER_KANTO_BENNY ===
+Name: BENNY
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Skuntank
+Level: 66
+
+Toxicroak
+Level: 67
+
+Weezing
+Level: 66
+
+=== TRAINER_KANTO_YAZMIN ===
+Name: YAZMIN
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Bellossom
+Level: 66
+
+Togekiss
+Level: 67
+
+Ninetales
+Level: 66
+
+=== TRAINER_KANTO_CHESTER ===
+Name: CHESTER
+Class: Rocker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electivire
+Level: 66
+
+Magnezone
+Level: 67
+
+Exploud
+Level: 66
+
+=== TRAINER_KANTO_OLIVIA ===
+Name: OLIVIA
+Class: Beauty
+Pic: Beauty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Kangaskhan
+Level: 67
+
+Tauros
+Level: 68
+
+Chansey
+Level: 67
+
+=== TRAINER_KANTO_ERNEST ===
+Name: ERNEST
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 67
+
+Muk
+Level: 68
+
+Crobat
+Level: 67
+
+=== TRAINER_KANTO_RON ===
+Name: RON
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Hitmonlee
+Level: 67
+
+Hitmonchan
+Level: 68
+
+Machamp
+Level: 67
+
+=== TRAINER_KANTO_KAYDEN ===
+Name: KAYDEN
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Hypno
+Level: 69
+
+Mr. Mime
+Level: 70
+
+Bronzong
+Level: 69
+
+=== TRAINER_KANTO_KIRK ===
+Name: KIRK
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electrode
+Level: 69
+
+Hypno
+Level: 70
+
+Alakazam
+Level: 69
+
+=== TRAINER_KANTO_EDGAR ===
+Name: EDGAR
+Class: Tamer Frlg
+Pic: Tamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 70
+
+Seviper
+Level: 71
+
+Nidoking
+Level: 70
+
+=== TRAINER_KANTO_PHIL ===
+Name: PHIL
+Class: Tamer Frlg
+Pic: Tamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 70
+
+Drapion
+Level: 71
+
+Nidoqueen
+Level: 70
+
+=== TRAINER_KANTO_NATE ===
+Name: NATE
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Hypno
+Level: 71
+
+Venomoth
+Level: 72
+
+Ariados
+Level: 71
+
+=== TRAINER_KANTO_KOGA ===
+Name: KOGA
+Class: Leader
+Pic: Leader Koga Frlg
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Crobat @ Heavy-Duty Boots
+Level: 70
+Ability: Infiltrator
+Nature: Jolly
+- Brave Bird
+- Cross Poison
+- U-turn
+- Roost
+
+Toxicroak @ Life Orb
+Level: 71
+Ability: Dry Skin
+Nature: Adamant
+- Gunk Shot
+- Drain Punch
+- Sucker Punch
+- Swords Dance
+
+Weezing-Galar @ Black Sludge
+Level: 71
+Ability: Neutralizing Gas
+Nature: Bold
+- Strange Steam
+- Sludge Bomb
+- Will-O-Wisp
+- Toxic Spikes
+
+Drapion @ Scope Lens
+Level: 72
+Ability: Sniper
+Nature: Jolly
+- Knock Off
+- Poison Jab
+- Earthquake
+- Night Slash
+
+Muk-Alola @ Assault Vest
+Level: 72
+Ability: Poison Touch
+Nature: Adamant
+- Knock Off
+- Poison Jab
+- Drain Punch
+- Shadow Sneak
+
+Glimmora @ Glimmoranite
+Level: 74
+Ability: Toxic Debris
+Nature: Modest
+- Power Gem
+- Sludge Wave
+- Earth Power
+- Stealth Rock
+
 /* KANTO_ENTRENADORES_FIN */

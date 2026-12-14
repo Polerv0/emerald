@@ -1290,9 +1290,9 @@
 #define FLAG_KANTO_ITEM_ROCK_TUNNEL_1F_ESCAPE_ROPE 0x4D4 // Kanto (postgame)
 #define FLAG_KANTO_ITEM_ROCK_TUNNEL_B1F_MAX_REVIVE 0x4D5 // Kanto (postgame)
 #define FLAG_KANTO_ITEM_ROCK_TUNNEL_B1F_MAX_ETHER 0x4D6 // Kanto (postgame)
-#define FLAG_UNUSED_0x4D7                                           0x4D7 // Unused Flag
-#define FLAG_UNUSED_0x4D8                                           0x4D8 // Unused Flag
-#define FLAG_UNUSED_0x4D9                                           0x4D9 // Unused Flag
+#define FLAG_KANTO_ITEM_ROUTE12_PP_UP 0x4D7 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE12_IRON 0x4D8 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE15_TM18 0x4D9 // Kanto (postgame)
 #define FLAG_UNUSED_0x4DA                                           0x4DA // Unused Flag
 #define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag

@@ -37819,6 +37819,282 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE12",
+          "base_label": "gKantoRoute12",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_ODDISH"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_GLOOM"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_BELLSPROUT"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_WEEPINBELL"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_VENONAT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_FARFETCHD"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SNORLAX"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_VICTREEBEL"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE13",
+          "base_label": "gKantoRoute13",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_ODDISH"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_GLOOM"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_BELLSPROUT"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_WEEPINBELL"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_VENONAT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_FARFETCHD"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_VICTREEBEL"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE14",
+          "base_label": "gKantoRoute14",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_ODDISH"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_GLOOM"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_BELLSPROUT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_WEEPINBELL"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VENONAT"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_VICTREEBEL"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE15",
+          "base_label": "gKantoRoute15",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_ODDISH"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_GLOOM"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_BELLSPROUT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_WEEPINBELL"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VENONAT"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_VICTREEBEL"
+              }
+            ]
+          }
         }
       ]
     },

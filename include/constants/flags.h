@@ -664,66 +664,66 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_123_RARE_CANDY                (FLAG_HIDDEN_ITEMS_START + 0x6E)
 #define FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL                 (FLAG_HIDDEN_ITEMS_START + 0x6F)
 
-#define FLAG_UNUSED_0x264  0x264 // Unused Flag
-#define FLAG_UNUSED_0x265  0x265 // Unused Flag
-#define FLAG_UNUSED_0x266  0x266 // Unused Flag
-#define FLAG_UNUSED_0x267  0x267 // Unused Flag
-#define FLAG_UNUSED_0x268  0x268 // Unused Flag
-#define FLAG_UNUSED_0x269  0x269 // Unused Flag
-#define FLAG_UNUSED_0x26A  0x26A // Unused Flag
-#define FLAG_UNUSED_0x26B  0x26B // Unused Flag
-#define FLAG_UNUSED_0x26C  0x26C // Unused Flag
-#define FLAG_UNUSED_0x26D  0x26D // Unused Flag
-#define FLAG_UNUSED_0x26E  0x26E // Unused Flag
-#define FLAG_UNUSED_0x26F  0x26F // Unused Flag
-#define FLAG_UNUSED_0x270  0x270 // Unused Flag
-#define FLAG_UNUSED_0x271  0x271 // Unused Flag
-#define FLAG_UNUSED_0x272  0x272 // Unused Flag
-#define FLAG_UNUSED_0x273  0x273 // Unused Flag
-#define FLAG_UNUSED_0x274  0x274 // Unused Flag
-#define FLAG_UNUSED_0x275  0x275 // Unused Flag
-#define FLAG_UNUSED_0x276  0x276 // Unused Flag
-#define FLAG_UNUSED_0x277  0x277 // Unused Flag
-#define FLAG_UNUSED_0x278  0x278 // Unused Flag
-#define FLAG_UNUSED_0x279  0x279 // Unused Flag
-#define FLAG_UNUSED_0x27A  0x27A // Unused Flag
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
-#define FLAG_UNUSED_0x280  0x280 // Unused Flag
-#define FLAG_UNUSED_0x281  0x281 // Unused Flag
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
-#define FLAG_UNUSED_0x283  0x283 // Unused Flag
-#define FLAG_UNUSED_0x284  0x284 // Unused Flag
-#define FLAG_UNUSED_0x285  0x285 // Unused Flag
-#define FLAG_UNUSED_0x286  0x286 // Unused Flag
-#define FLAG_UNUSED_0x287  0x287 // Unused Flag
-#define FLAG_UNUSED_0x288  0x288 // Unused Flag
-#define FLAG_UNUSED_0x289  0x289 // Unused Flag
-#define FLAG_UNUSED_0x28A  0x28A // Unused Flag
-#define FLAG_UNUSED_0x28B  0x28B // Unused Flag
-#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
-#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
-#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
-#define FLAG_UNUSED_0x28F  0x28F // Unused Flag
-#define FLAG_UNUSED_0x290  0x290 // Unused Flag
-#define FLAG_UNUSED_0x291  0x291 // Unused Flag
-#define FLAG_UNUSED_0x292  0x292 // Unused Flag
-#define FLAG_UNUSED_0x293  0x293 // Unused Flag
-#define FLAG_UNUSED_0x294  0x294 // Unused Flag
-#define FLAG_UNUSED_0x295  0x295 // Unused Flag
-#define FLAG_UNUSED_0x296  0x296 // Unused Flag
-#define FLAG_UNUSED_0x297  0x297 // Unused Flag
-#define FLAG_UNUSED_0x298  0x298 // Unused Flag
-#define FLAG_UNUSED_0x299  0x299 // Unused Flag
-#define FLAG_UNUSED_0x29A  0x29A // Unused Flag
-#define FLAG_UNUSED_0x29B  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
-#define FLAG_UNUSED_0x29E  0x29E // Unused Flag
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
+#define FLAG_ITEM_GARDEVOIRITE                 0x264 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GALLADITE                    0x265 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GYARADOSITE                  0x266 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_PIDGEOTITE                   0x267 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_STARAPTITE                   0x268 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SHARPEDONITE                 0x269 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_BEEDRILLITE                  0x26A // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ALAKAZITE                    0x26B // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_AGGRONITE                    0x26C // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SABLENITE                    0x26D // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_STEELIXITE                   0x26E // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_MANECTITE                    0x26F // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_AMPHAROSITE                  0x270 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GARCHOMPITE                  0x271 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_HOUNDOOMINITE                0x272 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_PYROARITE                    0x273 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_CAMERUPTITE                  0x274 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SKARMORITE                   0x275 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SCIZORITE                    0x276 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SCOLIPITE                    0x277 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ALTARIANITE                  0x278 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_CLEFABLITE                   0x279 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_DRAGONINITE                  0x27A // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_SALAMENCITE                  0x27B // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_HAWLUCHANITE                 0x27C // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_HERACRONITE                  0x27D // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_PINSIRITE                    0x27E // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ABSOLITE                     0x27F // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_LUCARIONITE                  0x280 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GENGARITE                    0x281 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_STARMINITE                   0x282 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_CHANDELURITE                 0x283 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_BANETTITE                    0x284 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_CHIMECHITE                   0x285 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_DRAGALGITE                   0x286 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ABOMASITE                    0x287 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GLALITITE                    0x288 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_FROSLASSITE                  0x289 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_MAWILITE                     0x28A // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_EXCADRITE                    0x28B // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_TYRANITARITE                 0x28C // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_RAICHUNITE_X                 0x28D // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_RAICHUNITE_Y                 0x28E // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_NORMALIUM_Z                  0x28F // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_BUGINIUM_Z                   0x290 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ROCKIUM_Z                    0x291 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_FIGHTINIUM_Z                 0x292 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_POISONIUM_Z                  0x293 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ELECTRIUM_Z                  0x294 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GROUNDIUM_Z                  0x295 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_WATERIUM_Z                   0x296 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GRASSIUM_Z                   0x297 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_FLYINIUM_Z                   0x298 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_DARKINIUM_Z                  0x299 // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_FAIRIUM_Z                    0x29A // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_PSYCHIUM_Z                   0x29B // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_GHOSTIUM_Z                   0x29C // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_ICIUM_Z                      0x29D // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_DRAGONIUM_Z                  0x29E // Megapiedra/cristal Z (tools/megapiedras)
+#define FLAG_ITEM_STEELIUM_Z                   0x29F // Megapiedra/cristal Z (tools/megapiedras)
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
 #define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag

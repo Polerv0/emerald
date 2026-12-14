@@ -17,6 +17,23 @@ Gimmick_EventScript_StevenGiveMegaRing::
 	msgbox Gimmick_Text_StevenMegaRing, MSGBOX_DEFAULT
 	giveitem ITEM_MEGA_RING
 	msgbox Gimmick_Text_StevenMegaRingExplain, MSGBOX_DEFAULT
+	msgbox Gimmick_Text_StevenStarterStone, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Gimmick_EventScript_GiveSceptilite
+	case 1, Gimmick_EventScript_GiveBlazikenite
+	case 2, Gimmick_EventScript_GiveSwampertite
+	return
+
+Gimmick_EventScript_GiveSceptilite::
+	giveitem ITEM_SCEPTILITE
+	return
+
+Gimmick_EventScript_GiveBlazikenite::
+	giveitem ITEM_BLAZIKENITE
+	return
+
+Gimmick_EventScript_GiveSwampertite::
+	giveitem ITEM_SWAMPERTITE
 	return
 
 Gimmick_EventScript_JuanGiveTeraOrb::
@@ -59,6 +76,12 @@ Gimmick_Text_StevenMegaRingExplain:
 	.string "Las MEGAPIEDRAS están escondidas\n"
 	.string "por todo HOENN. Seguro que las\l"
 	.string "encuentras.$"
+
+Gimmick_Text_StevenStarterStone:
+	.string "MÁXIMO: Y esta MEGAPIEDRA es para\n"
+	.string "el primer POKéMON que te acompañó.\p"
+	.string "Cuando evolucione del todo, podrá\n"
+	.string "megaevolucionar.$"
 
 Gimmick_Text_JuanTeraOrb:
 	.string "Antes de que te vayas, acepta este\n"

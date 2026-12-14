@@ -36577,6 +36577,75 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE1",
+          "base_label": "gKantoRoute1",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_FURRET"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CHANSEY"
+              }
+            ]
+          }
         }
       ]
     },

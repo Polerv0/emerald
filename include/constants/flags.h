@@ -55,8 +55,8 @@
 #define FLAG_HIDE_POLER_POSTGAME 0x21 // Oculta a POLER en Ciudad Algaria hasta el postgame
 #define FLAG_DYNAMAX_BATTLE  0x22 // Fuerza el Dinamax en el próximo combate (B_FLAG_DYNAMAX_BATTLE)
 #define FLAG_TERA_ORB_CHARGED 0x23 // Orbe Teracristal cargado (B_FLAG_TERA_ORB_CHARGED)
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
+#define FLAG_RECEIVED_KANTO_STARTER    0x24 // Kanto (postgame): inicial de Oak recibido
+#define FLAG_VISITED_KANTO    0x25 // Kanto (postgame): primer viaje hecho
 #define FLAG_UNUSED_0x026    0x26 // Unused Flag
 #define FLAG_UNUSED_0x027    0x27 // Unused Flag
 #define FLAG_UNUSED_0x028    0x28 // Unused Flag

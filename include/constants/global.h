@@ -79,6 +79,9 @@ enum Language
 #endif
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
 
+// Kanto en el postgame de Esmeralda: compila los tilesets y layouts de RojoFuego/VerdeHoja.
+#define KANTO_EN_ESMERALDA 1
+
 // party sizes
 #define PARTY_SIZE 6
 

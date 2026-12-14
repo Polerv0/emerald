@@ -833,7 +833,8 @@ const struct Tileset gTileset_UnionRoom =
     .callback = NULL,
 };
 
-#else
+#endif // !IS_FRLG
+#if IS_FRLG || KANTO_EN_ESMERALDA
 
 // FRLG tilesets
 const struct Tileset gTileset_BuildingFrlg =

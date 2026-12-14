@@ -134,6 +134,9 @@ gStdScripts_End::
 
 	.include "data/scripts/rival_poler.inc"
 	.include "data/scripts/gimmicks.inc"
+	.include "data/maps/KantoPalletTown/scripts.inc"
+	.include "data/maps/KantoRoute1/scripts.inc"
+	.include "data/maps/KantoOaksLab/scripts.inc"
 	.include "data/maps/PetalburgCity/scripts.inc"
 	.include "data/maps/SlateportCity/scripts.inc"
 	.include "data/maps/MauvilleCity/scripts.inc"

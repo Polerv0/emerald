@@ -583,3 +583,49 @@ LilycoveCity_Harbor_Text_SailorFerryAvailable:
 	.string "The folks at the SHIPYARD in SLATEPORT\n"
 	.string "must've worked extra hard.\p"
 	.string "Well, it's my turn to get busy now!$"
+
+@ Barco a KANTO (postgame): disponible tras ser CAMPEÓN.
+LilycoveCity_Harbor_EventScript_KantoSailor::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, LilycoveCity_Harbor_EventScript_KantoNotYet
+	msgbox LilycoveCity_Harbor_Text_KantoOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_Harbor_EventScript_KantoDecline
+	msgbox LilycoveCity_Harbor_Text_KantoAllAboard, MSGBOX_DEFAULT
+	closemessage
+	playse SE_SHIP
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_VISITED_KANTO
+	warp MAP_KANTO_PALLET_TOWN, 11, 18
+	waitstate
+	release
+	end
+
+LilycoveCity_Harbor_EventScript_KantoNotYet::
+	msgbox LilycoveCity_Harbor_Text_KantoNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Harbor_EventScript_KantoDecline::
+	msgbox LilycoveCity_Harbor_Text_KantoDecline, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Harbor_Text_KantoNotYet:
+	.string "MARINERO: Este barco va a KANTO,\n"
+	.string "pero solo lleva a CAMPEONES de la\l"
+	.string "LIGA POKéMON.$"
+
+LilycoveCity_Harbor_Text_KantoOffer:
+	.string "MARINERO: ¡Anda, el CAMPEÓN!\p"
+	.string "Este barco va a PUEBLO PALETA,\n"
+	.string "en la región de KANTO.\p"
+	.string "¿Quieres embarcar?$"
+
+LilycoveCity_Harbor_Text_KantoAllAboard:
+	.string "MARINERO: ¡Todos a bordo!\n"
+	.string "¡Rumbo a KANTO!$"
+
+LilycoveCity_Harbor_Text_KantoDecline:
+	.string "MARINERO: Cuando quieras, aquí\n"
+	.string "estaré.$"

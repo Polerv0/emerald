@@ -23,6 +23,16 @@
       "map": "MAP_KANTO_ROUTE6",
       "offset": 12,
       "direction": "down"
+    },
+    {
+      "map": "MAP_KANTO_ROUTE7",
+      "offset": 10,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_KANTO_ROUTE8",
+      "offset": 10,
+      "direction": "right"
     }
   ],
   "object_events": [],

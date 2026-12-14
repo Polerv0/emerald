@@ -18845,4 +18845,585 @@ Nature: Adamant
 - Crunch
 - Coil
 
+=== TRAINER_KANTO_KAY ===
+Name: KAY
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Bellossom
+Level: 66
+
+Jumpluff
+Level: 67
+
+Sunflora
+Level: 66
+
+=== TRAINER_KANTO_BRIDGET ===
+Name: BRIDGET
+Class: Beauty
+Pic: Beauty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Roserade
+Level: 66
+
+Vileplume
+Level: 67
+
+Lilligant
+Level: 66
+
+=== TRAINER_KANTO_TINA ===
+Name: TINA
+Class: Aroma Lady
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Tangrowth
+Level: 67
+
+Leafeon
+Level: 68
+
+Whimsicott
+Level: 67
+
+=== TRAINER_KANTO_LORI ===
+Name: LORI
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Exeggutor
+Level: 67
+
+Breloom
+Level: 68
+
+Shiftry
+Level: 67
+
+=== TRAINER_KANTO_MARY ===
+Name: MARY
+Class: Aroma Lady
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Venusaur
+Level: 68
+
+Tsareena
+Level: 69
+
+Meganium
+Level: 68
+
+=== TRAINER_KANTO_ERIKA ===
+Name: ERIKA
+Class: Leader
+Pic: Leader Erika Frlg
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Green
+
+Roserade @ Focus Sash
+Level: 67
+Ability: Technician
+Nature: Timid
+- Leaf Storm
+- Sludge Bomb
+- Shadow Ball
+- Spikes
+
+Tangrowth @ Rocky Helmet
+Level: 68
+Ability: Regenerator
+Nature: Relaxed
+- Giga Drain
+- Knock Off
+- Sleep Powder
+- Earthquake
+
+Bellossom @ Life Orb
+Level: 68
+Ability: Chlorophyll
+Nature: Timid
+- Quiver Dance
+- Giga Drain
+- Moonblast
+- Sleep Powder
+
+Vileplume @ Black Sludge
+Level: 69
+Ability: Effect Spore
+Nature: Calm
+- Giga Drain
+- Sludge Bomb
+- Moonblast
+- Strength Sap
+
+Leafeon @ Choice Band
+Level: 69
+Ability: Chlorophyll
+Nature: Jolly
+- Leaf Blade
+- Knock Off
+- X-Scissor
+- Double-Edge
+
+Victreebel @ Victreebelite
+Level: 71
+Ability: Chlorophyll
+Nature: Adamant
+- Power Whip
+- Poison Jab
+- Sucker Punch
+- Swords Dance
+
+=== TRAINER_KANTO_JULIA ===
+Name: JULIA
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 64
+
+Wigglytuff
+Level: 65
+
+Azumarill
+Level: 64
+
+=== TRAINER_KANTO_GLENN ===
+Name: GLENN
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Porygon-Z
+Level: 64
+
+Magnezone
+Level: 65
+
+Starmie
+Level: 64
+
+=== TRAINER_KANTO_PAIGE ===
+Name: PAIGE
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 64
+
+Persian
+Level: 65
+
+Delcatty
+Level: 64
+
+=== TRAINER_KANTO_MEGAN ===
+Name: MEGAN
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 65
+
+Ninetales
+Level: 66
+
+Raichu
+Level: 65
+
+=== TRAINER_KANTO_RICARDO ===
+Name: RICARDO
+Class: Triathlete
+Pic: Cycling Triathlete M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 65
+
+Muk
+Level: 66
+
+Skuntank
+Level: 65
+
+=== TRAINER_KANTO_JAREN ===
+Name: JAREN
+Class: Triathlete
+Pic: Cycling Triathlete M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 65
+
+Toxicroak
+Level: 66
+
+Drapion
+Level: 65
+
+=== TRAINER_KANTO_ALICIA ===
+Name: ALICIA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Sunflora
+Level: 61
+
+Wigglytuff
+Level: 62
+
+Ninetales
+Level: 61
+
+=== TRAINER_KANTO_JEREMY ===
+Name: JEREMY
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 61
+
+Onix
+Level: 62
+
+Rhydon
+Level: 61
+
+=== TRAINER_KANTO_CHRIS ===
+Name: CHRIS
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Sandslash
+Level: 61
+
+Arcanine
+Level: 62
+
+Primeape
+Level: 61
+
+=== TRAINER_KANTO_CONNER ===
+Name: CONNER
+Class: Bug Maniac
+Pic: Bug Maniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Scyther
+Level: 62
+
+Venomoth
+Level: 63
+
+Beedrill
+Level: 62
+
+=== TRAINER_KANTO_BRICE ===
+Name: BRICE
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 62
+
+Golem
+Level: 63
+
+Steelix
+Level: 62
+
+=== TRAINER_KANTO_CAITLIN ===
+Name: CAITLIN
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Bellossom
+Level: 62
+
+Clefable
+Level: 63
+
+Rapidash
+Level: 62
+
+=== TRAINER_KANTO_CAROL ===
+Name: CAROL
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 62
+
+Jumpluff
+Level: 63
+
+Dodrio
+Level: 62
+
+=== TRAINER_KANTO_CLARK ===
+Name: CLARK
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 62
+
+Graveler
+Level: 63
+
+Crustle
+Level: 62
+
+=== TRAINER_KANTO_TRENT ===
+Name: TRENT
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 63
+
+Steelix
+Level: 64
+
+Gigalith
+Level: 63
+
+=== TRAINER_KANTO_MARK ===
+Name: MARK
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Kangaskhan
+Level: 63
+
+Lapras
+Level: 64
+
+Marowak
+Level: 63
+
+=== TRAINER_KANTO_LEAH ===
+Name: LEAH
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 62
+
+Victreebel
+Level: 63
+
+Togekiss
+Level: 62
+
+=== TRAINER_KANTO_LUCAS ===
+Name: LUCAS
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 62
+
+Excadrill
+Level: 63
+
+Probopass
+Level: 62
+
+=== TRAINER_KANTO_OLIVER ===
+Name: OLIVER
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Steelix
+Level: 63
+
+Onix
+Level: 64
+
+Golem
+Level: 63
+
+=== TRAINER_KANTO_ASHTON ===
+Name: ASHTON
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Marowak
+Level: 63
+
+Slowbro
+Level: 64
+
+Kabutops
+Level: 63
+
+=== TRAINER_KANTO_DUDLEY ===
+Name: DUDLEY
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 63
+
+Machamp
+Level: 64
+
+Rhydon
+Level: 63
+
+=== TRAINER_KANTO_ALLEN ===
+Name: ALLEN
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 66
+
+=== TRAINER_KANTO_STEVE ===
+Name: STEVE
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Charizard
+Level: 63
+
+Marowak
+Level: 64
+
+Aerodactyl
+Level: 63
+
+=== TRAINER_KANTO_MARTHA ===
+Name: MARTHA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Venusaur
+Level: 63
+
+Vileplume
+Level: 64
+
+Lilligant
+Level: 63
+
 /* KANTO_ENTRENADORES_FIN */

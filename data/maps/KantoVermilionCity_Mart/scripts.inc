@@ -7,7 +7,7 @@ KantoVermilionCity_Mart_EventScript_Obj0::
 	faceplayer
 	message gText_HowMayIServeYou
 	waitmessage
-	pokemart KantoVermilionCity_Mart_Pokemart
+	pokemart KantoVermilionCity_Mart_Pokemart0
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -22,7 +22,7 @@ KantoVermilionCity_Mart_EventScript_Obj2::
 
 
 	.align 2
-KantoVermilionCity_Mart_Pokemart:
+KantoVermilionCity_Mart_Pokemart0:
 	.2byte ITEM_POKE_BALL
 	.2byte ITEM_GREAT_BALL
 	.2byte ITEM_ULTRA_BALL

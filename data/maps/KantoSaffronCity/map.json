@@ -23,6 +23,16 @@
       "map": "MAP_KANTO_ROUTE6",
       "offset": 12,
       "direction": "down"
+    },
+    {
+      "map": "MAP_KANTO_ROUTE7",
+      "offset": 10,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_KANTO_ROUTE8",
+      "offset": 10,
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -134,11 +144,25 @@
       "dest_warp_id": "1"
     },
     {
+      "x": 8,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_ROUTE7_EAST_ENTRANCE",
+      "dest_warp_id": "2"
+    },
+    {
       "x": 34,
       "y": 5,
       "elevation": 3,
       "dest_map": "MAP_KANTO_ROUTE5_SOUTH_ENTRANCE",
       "dest_warp_id": "2"
+    },
+    {
+      "x": 58,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_ROUTE8_WEST_ENTRANCE",
+      "dest_warp_id": "1"
     },
     {
       "x": 34,

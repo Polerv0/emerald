@@ -111,7 +111,7 @@ def convert(name, spec, rename):
     out = {
         'id': mid, 'name': name, 'layout': src['layout'], 'music': spec.get('music', src['music']),
         'region': 'REGION_HOENN', 'region_map_section': src['region_map_section'],
-        'requires_flash': src.get('requires_flash', False), 'weather': src.get('weather', 'WEATHER_NONE'),
+        'requires_flash': spec.get('requires_flash', src.get('requires_flash', False)), 'weather': src.get('weather', 'WEATHER_NONE'),
         'map_type': src['map_type'], 'allow_cycling': src.get('allow_cycling', True),
         'allow_escaping': src.get('allow_escaping', False), 'allow_running': src.get('allow_running', True),
         'show_map_name': src.get('show_map_name', True), 'battle_scene': src.get('battle_scene', 'MAP_BATTLE_SCENE_NORMAL'),
@@ -139,8 +139,8 @@ def convert(name, spec, rename):
             scripts.append(f'{lab}::\n\tsetvar VAR_0x800B, LOCALID_{U}_NURSE\n\tcall Common_EventScript_PkmnCenterNurse\n\twaitmessage\n\twaitbuttonpress\n\trelease\n\tend\n')
         elif kind == 'mart':
             items = ''.join(f'\t.2byte {it}\n' for it in act[1])
-            scripts.append(f'{lab}::\n\tlock\n\tfaceplayer\n\tmessage gText_HowMayIServeYou\n\twaitmessage\n\tpokemart {name}_Pokemart\n\tmsgbox gText_PleaseComeAgain, MSGBOX_DEFAULT\n\trelease\n\tend\n')
-            data.append(f'\t.align 2\n{name}_Pokemart:\n{items}\tpokemartlistend\n')
+            scripts.append(f'{lab}::\n\tlock\n\tfaceplayer\n\tmessage gText_HowMayIServeYou\n\twaitmessage\n\tpokemart {name}_Pokemart{i}\n\tmsgbox gText_PleaseComeAgain, MSGBOX_DEFAULT\n\trelease\n\tend\n')
+            data.append(f'\t.align 2\n{name}_Pokemart{i}:\n{items}\tpokemartlistend\n')
         elif kind == 'trainer':
             _, tid, intro, defeat, after = act
             o['trainer_type'] = 'TRAINER_TYPE_NORMAL'

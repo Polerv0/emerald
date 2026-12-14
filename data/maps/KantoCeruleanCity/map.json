@@ -28,6 +28,11 @@
       "map": "MAP_KANTO_ROUTE4",
       "offset": 10,
       "direction": "left"
+    },
+    {
+      "map": "MAP_KANTO_ROUTE9",
+      "offset": 10,
+      "direction": "right"
     }
   ],
   "object_events": [

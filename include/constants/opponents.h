@@ -924,13 +924,43 @@
 #define TRAINER_KANTO_DWAYNE                909
 #define TRAINER_KANTO_TUCKER                910
 #define TRAINER_KANTO_LT_SURGE              911
+#define TRAINER_KANTO_KAY                   912
+#define TRAINER_KANTO_BRIDGET               913
+#define TRAINER_KANTO_TINA                  914
+#define TRAINER_KANTO_LORI                  915
+#define TRAINER_KANTO_MARY                  916
+#define TRAINER_KANTO_ERIKA                 917
+#define TRAINER_KANTO_JULIA                 918
+#define TRAINER_KANTO_GLENN                 919
+#define TRAINER_KANTO_PAIGE                 920
+#define TRAINER_KANTO_MEGAN                 921
+#define TRAINER_KANTO_RICARDO               922
+#define TRAINER_KANTO_JAREN                 923
+#define TRAINER_KANTO_ALICIA                924
+#define TRAINER_KANTO_JEREMY                925
+#define TRAINER_KANTO_CHRIS                 926
+#define TRAINER_KANTO_CONNER                927
+#define TRAINER_KANTO_BRICE                 928
+#define TRAINER_KANTO_CAITLIN               929
+#define TRAINER_KANTO_CAROL                 930
+#define TRAINER_KANTO_CLARK                 931
+#define TRAINER_KANTO_TRENT                 932
+#define TRAINER_KANTO_MARK                  933
+#define TRAINER_KANTO_LEAH                  934
+#define TRAINER_KANTO_LUCAS                 935
+#define TRAINER_KANTO_OLIVER                936
+#define TRAINER_KANTO_ASHTON                937
+#define TRAINER_KANTO_DUDLEY                938
+#define TRAINER_KANTO_ALLEN                 939
+#define TRAINER_KANTO_STEVE                 940
+#define TRAINER_KANTO_MARTHA                941
 // KANTO_ENTRENADORES_FIN
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     912
+#define TRAINERS_COUNT_EMERALD     942
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

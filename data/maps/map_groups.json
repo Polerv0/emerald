@@ -1207,6 +1207,23 @@
     "KantoVermilionCity",
     "KantoVermilionCity_PokemonCenter_1F",
     "KantoVermilionCity_Mart",
-    "KantoVermilionCity_Gym"
+    "KantoVermilionCity_Gym",
+    "KantoRoute7",
+    "KantoRoute7_EastEntrance",
+    "KantoCeladonCity",
+    "KantoCeladonCity_PokemonCenter_1F",
+    "KantoCeladonCity_DepartmentStore_1F",
+    "KantoCeladonCity_DepartmentStore_2F",
+    "KantoCeladonCity_Gym",
+    "KantoRoute8_WestEntrance",
+    "KantoRoute8",
+    "KantoLavenderTown",
+    "KantoLavenderTown_PokemonCenter_1F",
+    "KantoLavenderTown_Mart",
+    "KantoRoute9",
+    "KantoRoute10",
+    "KantoRoute10_PokemonCenter_1F",
+    "KantoRockTunnel_1F",
+    "KantoRockTunnel_B1F"
   ]
 }

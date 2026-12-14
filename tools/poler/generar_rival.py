@@ -190,28 +190,29 @@ T['Fortree_AfterLost'] = [
 # --- Algaria (7.º) ----------------------------------------------------------
 T['Mossdeep_Intro'] = [
     ['???: ¡Te doy la bienvenida a CIUDAD', 'ALGARIA, mi ciudad natal!'],
-    ['¿Sabías que quien me regaló a', 'BELDUM vive aquí? MÁXIMO, el del', 'pelo plateado.'],
-    ['...Sí, ESE MÁXIMO.'],
+    ['Aquí creció mi mejor amigo,', 'ADRIAN. Él me animó a hacerme', 'entrenador.'],
+    ['Y antes de irse lejos me regaló', 'a BELDUM. ¡Se lo debo todo!'],
 ]
 T['Mossdeep_Ahead'] = [
-    ['¡Quiero que vea cuánto hemos', 'crecido! Y que por fin te gano.'],
+    ['¡Quiero que ADRIAN se entere de', 'cuánto hemos crecido! Y de que', 'por fin te gano.'],
     ['¡En guardia!'],
 ]
 T['Mossdeep_Tie'] = [
-    ['¡Quiero que vea cuánto hemos', 'crecido! ¡En guardia!'],
-]
-T['Mossdeep_Behind'] = [
-    ['¡Quiero que vea cómo vuelvo a', 'ganarte en mi ciudad!'],
+    ['¡Quiero que ADRIAN se entere de', 'cuánto hemos crecido!'],
     ['¡En guardia!'],
 ]
-T['Mossdeep_Defeat'] = [['MÁXIMO... algún día te', 'alcanzaré. Y a ti también.']]
+T['Mossdeep_Behind'] = [
+    ['¡Quiero que ADRIAN se entere de', 'cómo vuelvo a ganarte en mi', 'ciudad!'],
+    ['¡En guardia!'],
+]
+T['Mossdeep_Defeat'] = [['ADRIAN... algún día te', 'alcanzaré. Y a ti también.']]
 T['Mossdeep_Win'] = [['¡En casa no pierdo!']]
 T['Mossdeep_AfterWon'] = [
     ['???: Oye, el EQUIPO MAGMA anda por', 'la isla. Creo que van a por el', 'CENTRO ESPACIAL.'],
     ['¡Si pasa algo, ahí estaré!'],
 ]
 T['Mossdeep_AfterLost'] = [
-    ['???: ¡Ojalá MÁXIMO lo haya visto!'],
+    ['???: ¡Ojalá ADRIAN lo hubiera', 'visto!'],
     ['Oye, el EQUIPO MAGMA anda por', 'la isla. Creo que van a por el', 'CENTRO ESPACIAL.'],
     ['¡Si pasa algo, ahí estaré!'],
 ]
@@ -303,12 +304,14 @@ T['Final_PlayerMore'] = [
     ['POLER: Marcador final: tú {STR_VAR_1},', 'yo {STR_VAR_2}.'],
     ['Me has ganado más veces. Eres', 'mejor entrenador que yo, y lo', 'acepto.'],
     ['Pero no pienso rendirme. Seguiré', 'entrenando con METAGROSS.'],
+    ['Por cierto: si vas a KANTO,', 'busca a ADRIAN. Es el CAMPEÓN', 'de allí... y mi mejor amigo.'],
     ['El día que te supere, serás el', 'primero en saberlo. ¡Hasta', 'entonces, {PLAYER}!'],
 ]
 T['Final_Tie'] = [
     ['POLER: Marcador final: tú {STR_VAR_1},', 'yo {STR_VAR_2}. ¡Empate!'],
     ['Ja, ja... Después de tantos', 'combates, ni tú ni yo.'],
     ['Supongo que eso nos convierte', 'en rivales de verdad.'],
+    ['Por cierto: si vas a KANTO,', 'busca a ADRIAN. Es el CAMPEÓN', 'de allí... y mi mejor amigo.'],
     ['¡El desempate lo jugaremos algún', 'día! ¡Hasta entonces, {PLAYER}!'],
 ]
 T['Final_RivalMore'] = [
@@ -316,6 +319,7 @@ T['Final_RivalMore'] = [
     ['Te he ganado más veces que tú a', 'mí... pero el CAMPEÓN eres tú.'],
     ['Y eso me dice que el título no', 'lo es todo. Ni ganar tampoco.'],
     ['Iré a la LIGA y ganaré el título', 'yo también. Entonces sabremos', 'quién es el mejor.'],
+    ['Por cierto: si vas a KANTO,', 'busca a ADRIAN. Es el CAMPEÓN', 'de allí... y mi mejor amigo.'],
     ['¡Hasta entonces, {PLAYER}!'],
 ]
 

@@ -11,4 +11,12 @@
 // - EVs: reparto aleatorio fijo por partida; el total crece con cada combate.
 void Poler_ApplyRandomStats(struct Pokemon *party, u16 trainerNum);
 
+// Combate de exhibición POLER contra ADRIAN: el jugador lleva a uno de los dos.
+// Exhibicion_Preparar (special): VAR_0x8004 = 0 para llevar a POLER, 1 para ADRIAN.
+// Guarda el equipo del jugador y lo sustituye por el elegido.
+// Exhibicion_Restaurar (special): devuelve el equipo del jugador.
+void Exhibicion_Preparar(void);
+void Exhibicion_Restaurar(void);
+bool32 IsExhibitionBattle(void);
+
 #endif // GUARD_RIVAL_POLER_H

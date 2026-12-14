@@ -1020,11 +1020,16 @@
 #define TRAINER_KANTO_LANCE                 1005
 // KANTO_ENTRENADORES_FIN
 
+// Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):
+// el jugador controla a uno de los dos con su equipo.
+#define TRAINER_POLER_EXHIBICION            1006
+#define TRAINER_ADRIAN_EXHIBICION           1007
+
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     1006
+#define TRAINERS_COUNT_EMERALD     1008
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

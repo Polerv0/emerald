@@ -1,4 +1,8 @@
 #include "global.h"
+#include "battle_setup.h"
+#include "data.h"
+#include "event_data.h"
+#include "load_save.h"
 #include "pokemon.h"
 #include "rival_poler.h"
 #include "constants/species.h"
@@ -100,4 +104,33 @@ void Poler_ApplyRandomStats(struct Pokemon *party, u16 trainerNum)
 
         CalculateMonStats(mon);
     }
+}
+
+// ---------------------------------------------------------------------------
+// Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame)
+// ---------------------------------------------------------------------------
+
+bool32 IsExhibitionBattle(void)
+{
+    return VarGet(VAR_EXHIBICION) != 0;
+}
+
+void Exhibicion_Preparar(void)
+{
+    u32 trainerId = (gSpecialVar_0x8004 == 0) ? TRAINER_POLER_EXHIBICION : TRAINER_ADRIAN_EXHIBICION;
+
+    SavePlayerParty();
+    ZeroPlayerPartyMons();
+    CreateNPCTrainerPartyFromTrainer(gParties[B_TRAINER_PLAYER], GetTrainerStructFromId(trainerId));
+    if (trainerId == TRAINER_POLER_EXHIBICION)
+        Poler_ApplyRandomStats(gParties[B_TRAINER_PLAYER], TRAINER_POLER_POSTGAME);
+    CalculatePlayerPartyCount();
+    VarSet(VAR_EXHIBICION, 1);
+}
+
+void Exhibicion_Restaurar(void)
+{
+    LoadPlayerParty();
+    CalculatePlayerPartyCount();
+    VarSet(VAR_EXHIBICION, 0);
 }

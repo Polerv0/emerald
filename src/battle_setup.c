@@ -2275,6 +2275,8 @@ static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
         CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(trainerNum));
         if (IS_POLER_TRAINER(trainerNum))
             Poler_ApplyRandomStats(party, trainerNum);
+        else if (trainerNum == TRAINER_POLER_EXHIBICION)
+            Poler_ApplyRandomStats(party, TRAINER_POLER_POSTGAME);
         return;
     }
 

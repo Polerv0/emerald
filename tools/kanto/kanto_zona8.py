@@ -159,12 +159,12 @@ INDIGO_PC: dict(
 CHAMP: dict(
     src='PokemonLeague_ChampionsRoom_Frlg',
     objects={0: ('script', f'{CHAMP}_EventScript_Adrian')},
-    objects_gfx={0: {'gfx': 'OBJ_EVENT_GFX_EXPERT_M'}},
+    objects_gfx={0: {'gfx': 'OBJ_EVENT_GFX_ADRIAN'}},
     extra_scripts=CHAMP_SCRIPTS,
     texts={
-        f'{CHAMP}_Text_Intro': 'ADRIAN: Así que tú eres el CAMPEÓN de HOENN.|Has vencido a los ocho líderes y al ALTO MANDO de KANTO. Impresionante.|Yo también empecé con un TREECKO, ¿sabes? Viajé hasta aquí desde HOENN y me quedé.|Ahora soy el CAMPEÓN de KANTO… ¡y no pienso cederte el título tan fácilmente!',
+        f'{CHAMP}_Text_Intro': 'ADRIAN: Así que tú eres el CAMPEÓN de HOENN.|Has vencido a los ocho líderes y al ALTO MANDO de KANTO. Impresionante.|Yo también soy de HOENN, de CIUDAD ALGARIA. Empecé con un TREECKO, viajé hasta aquí y me quedé.|…Espera. ¿Conoces a POLER? Es mi mejor amigo.|Le regalé un BELDUM variocolor el día que decidió hacerse entrenador. ¿Así que tú eres su gran rival?|Entonces ya sé lo fuerte que eres… ¡y no pienso cederte el título tan fácilmente!',
         f'{CHAMP}_Text_Defeat': 'Increíble… Eres el entrenador más fuerte que he visto.',
-        f'{CHAMP}_Text_Post': 'ADRIAN: Felicidades. Desde hoy eres el CAMPEÓN de HOENN y de KANTO.|Ven conmigo. Tu nombre merece estar en el SALÓN DE LA FAMA.',
+        f'{CHAMP}_Text_Post': 'ADRIAN: Felicidades. Desde hoy eres el CAMPEÓN de HOENN y de KANTO.|Creo que va siendo hora de volver a ALGARIA a ver a POLER. Si pasas por allí, búscanos.|Ahora ven conmigo. Tu nombre merece estar en el SALÓN DE LA FAMA.',
     },
 ),
 HOF: dict(

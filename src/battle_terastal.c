@@ -1,4 +1,5 @@
 #include "global.h"
+#include "rival_poler.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
@@ -80,7 +81,7 @@ bool32 CanTerastallize(enum BattlerId battler)
     {
         // Skip all other checks in this block, go to HasTrainerUsedGimmick
     }
-    else if (!HasPlayerUnlockedGimmick(GIMMICK_TERA))
+    else if (!HasPlayerUnlockedGimmick(GIMMICK_TERA) || IsExhibitionBattle())
     {
         return FALSE;
     }

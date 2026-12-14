@@ -17680,12 +17680,12 @@ Nature: Adamant
 
 /*
 ADRIAN: campeón de la Liga de KANTO (postgame). Su as es Mega-Sceptile.
-Sprite provisional (Expert M) hasta tener el definitivo.
+Sprite propio: pelo corto rubio (crop) y cargo negros (tools/adrian/sprites.py).
 */
 === TRAINER_ADRIAN ===
 Name: ADRIAN
 Class: Champion
-Pic: Expert M
+Pic: Adrian
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
@@ -20893,3 +20893,138 @@ Nature: Adamant
 - Earthquake
 
 /* KANTO_ENTRENADORES_FIN */
+
+/*
+Exhibición en Ciudad Algaria: POLER (equipo del combate final a nivel 85).
+Solo megaevolución (Metagross); ni Dinamax ni objetos curativos.
+*/
+=== TRAINER_POLER_EXHIBICION ===
+Name: POLER
+Class: Rival
+Pic: Poler
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 85
+Ability: Guts
+Nature: Jolly
+- Facade
+- Brave Bird
+- Quick Attack
+- U-turn
+
+Breloom @ Focus Sash
+Level: 85
+Ability: Technician
+Nature: Jolly
+- Mach Punch
+- Bullet Seed
+- Rock Slide
+- Spore
+
+Manectric @ Life Orb
+Level: 85
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Overheat
+
+Gyarados @ Leftovers
+Level: 85
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Earthquake
+- Ice Fang
+- Dragon Dance
+
+Flygon @ Choice Scarf
+Level: 85
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Outrage
+- U-turn
+- Stone Edge
+
+Metagross @ Metagrossite
+Level: 85
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+/*
+Exhibición en Ciudad Algaria: ADRIAN (su equipo de Campeón a nivel 85).
+Solo megaevolución (Sceptile); ni Tera ni objetos curativos.
+*/
+=== TRAINER_ADRIAN_EXHIBICION ===
+Name: ADRIAN
+Class: Champion
+Pic: Adrian
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Scizor @ Life Orb
+Level: 85
+Ability: Technician
+Nature: Adamant
+- Bullet Punch
+- U-turn
+- Knock Off
+- Swords Dance
+
+Togekiss @ Leftovers
+Level: 85
+Ability: Serene Grace
+Nature: Timid
+- Air Slash
+- Dazzling Gleam
+- Roost
+- Thunder Wave
+
+Volcarona @ Heavy-Duty Boots
+Level: 85
+Ability: Flame Body
+Nature: Timid
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+Lucario @ Life Orb
+Level: 85
+Ability: Inner Focus
+Nature: Timid
+- Aura Sphere
+- Flash Cannon
+- Vacuum Wave
+- Nasty Plot
+
+Rotom-Wash @ Sitrus Berry
+Level: 85
+Ability: Levitate
+Nature: Bold
+- Hydro Pump
+- Volt Switch
+- Will-O-Wisp
+- Pain Split
+
+Sceptile @ Sceptilite
+Level: 85
+Ability: Overgrow
+Nature: Timid
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain

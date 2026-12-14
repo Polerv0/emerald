@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Crea los sprites de POLER (combate y mapa) a partir del Entrenador Guay:
-sudadera verde, pantalones cargo negros, pelo castaño de puntas y cara más
+sudadera verde, pantalones cargo negros, pelo corto negro y cara más
 llena con cejas gruesas, bigote fino y perilla.
 Uso: python3 tools/poler/sprites.py [carpeta_salida]  (desde la raíz del repo;
 sin carpeta escribe directamente en graphics/)."""
@@ -48,38 +48,39 @@ for y in range(46, 49): p[36, y] = 8; p[39, y] = 8
 for x in range(28, 31): p[x, 44] = 15; p[x, 48] = 15
 for y in range(45, 48): p[28, y] = 15
 
-# melena oscura y voluminosa con puntas hacia atrás y flequillo sobre la frente
-# ('.' no toca, O contorno, D oscuro, M medio, L brillo). Columna 0 = x 12.
-PELO = [
-    "..........O....O...........",
-    ".........OMO..OLO...O......",
-    "....O...OMDO.OMMDO.OMO.....",
-    "...OMO.OMLDOOMLMMDOOMDO....",
-    "....OMOMLMMDOMLMMMDOMDDO...",
-    "..OOOMMLMMMMLMMMMMMMMDDOO..",
-    ".OMMMMLLMMMMLLMMMMMMMMMMDO.",
-    "..OODMMMLMMMMMLMMMMLMMMMDDO",
-    "...OMMMMMMLMMMMMLLMMMMMMDDO",
-    "..OMMMMMMMMMMMMMMDMMDMMDMDO",
-    "OOMMMMMMMMMMMMMMDOMDOMDODO.",
-    ".OOMMMMMMMMMMMDO..DO.DO.O..",
-    "...OMMMMMMMMMMDO...........",
-    "..OMMDMMMMMMMDO............",
-    ".OMDOOMMMMMMDO.............",
-    ".OO..OMDMMMDO..............",
-    "....OMDOMDDO...............",
-    "...OMO.OMDO................",
-    "...OO..OO..................",
-]
-for y in range(9):                       # quitar el peinado original de arriba
+# pelo corto negro: se quita el peinado de arriba y se dibuja un corte pegado a la
+# cabeza, con un flequillo corto; los lados quedan degradados en oscuro. ('.' no toca; O contorno, D oscuro, M medio, L brillo)
+for y in range(9):
     for x in range(W):
         if src[y][x] in (9, 10, 11, 15) and not in_ball(x, y): p[x, y] = 0
-for y, fila in enumerate(PELO):
+PIEL = (1, 2, 3, 4)
+def toca_piel(x, y):
+    return any(src[y+dy][x+dx] in PIEL for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+for y in range(9, 18):                   # nuca rapada: fuera el pelo largo de detrás
+    for x in range(W):
+        if src[y][x] in (9, 10, 11) or (src[y][x] == 15 and x < 26):
+            if y <= 13 and x >= 21:
+                p[x, y] = 9                # nuca corta, en oscuro
+            else:
+                p[x, y] = 15 if toca_piel(x, y) else 0
+for y in range(9, 15):                   # contorno de la nuca
+    for x in range(1, 26):
+        if p[x, y] == 9 and (p[x - 1, y] == 0 or p[x, y + 1] == 0):
+            p[x, y] = 15
+PELO = {   # columna 0 = x 18
+    4:  "......OOOOOOOOOO.....",
+    5:  "....OOLLMLLMLMMMOO...",
+    6:  "...OLMMLMMLMMMMMMMO..",
+    7:  "...ODMMMMMMMMMMMMMMO.",
+    8:  "...ODMMMDMMMMDMMMMMO.",
+    9:  "...ODDOMMOMMOMMOMMO..",
+    10: "...ODO.OO.OO.OO.OO...",
+    11: "...OO................",
+}
+for y, fila in PELO.items():
     for col, ch in enumerate(fila):
-        x = 12 + col
-        if ch == '.': continue
-        if y >= 11 and src[y][x] in (1, 2, 3, 4, 14): continue   # nunca tapar la cara
-        p[x, y] = {'O': 15, 'D': 9, 'M': 11, 'L': 10}[ch]
+        if ch != '.':
+            p[18 + col, y] = {'O': 15, 'D': 9, 'M': 11, 'L': 10}[ch]
 
 # cara: cejas gruesas, bigote fino, perilla y mandíbula algo más ancha
 for x in (27, 28, 29, 30, 32): p[x, 11] = 9
@@ -90,7 +91,7 @@ p[25, 17] = 3; p[26, 18] = 3; p[25, 18] = 15
 
 setc(5, (148, 205, 115)); setc(6, (90, 164, 74)); setc(7, (49, 115, 49))   # verde
 setc(8, (41, 41, 52)); setc(13, (74, 74, 86))                                # negro
-setc(9, (24, 16, 20)); setc(11, (57, 37, 33)); setc(10, (98, 62, 49))      # pelo
+setc(9, (16, 16, 24)); setc(11, (41, 41, 54)); setc(10, (90, 90, 110))     # pelo negro
 setc(12, (230, 49, 41))                                                      # Ball
 im.putpalette(pal + [0] * (768 - 48))
 im.save(out('graphics/trainers/front_pics/poler.png'))
@@ -107,7 +108,7 @@ for f in range(w // 16):
             c = q[x, y]
             if y >= 26 or c == 10:            # pantalón y zapatos
                 q[x, y] = {10: 5, 11: 6, 12: 7, 13: 14}.get(c, c)
-seto(8, (98, 62, 49)); seto(9, (57, 37, 33)); seto(10, (24, 16, 20))        # pelo
+seto(8, (90, 90, 110)); seto(9, (41, 41, 54)); seto(10, (16, 16, 24))       # pelo negro
 seto(11, (115, 189, 90)); seto(12, (74, 148, 66)); seto(13, (41, 98, 41))     # sudadera
 seto(5, (33, 33, 41)); seto(6, (82, 82, 96)); seto(7, (57, 57, 70)); seto(14, (41, 41, 52))  # cargo
 ow.putpalette(opal + [0] * (768 - 48))

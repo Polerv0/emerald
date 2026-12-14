@@ -1586,6 +1586,10 @@ static const struct SpriteFrameImage sPicTable_Poler[] = {
     overworld_ascending_frames(gObjectEventPic_Poler, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Adrian[] = {
+    overworld_ascending_frames(gObjectEventPic_Adrian, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_CooltrainerM[] = {
     overworld_ascending_frames(gObjectEventPic_CooltrainerM, 2, 4),
 };

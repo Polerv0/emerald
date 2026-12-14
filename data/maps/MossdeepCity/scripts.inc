@@ -9,6 +9,7 @@ MossdeepCity_OnFrame:
 
 MossdeepCity_OnTransition:
 	call Poler_EventScript_MossdeepCheckPostgame
+	call Exhibicion_EventScript_MossdeepCheck
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_1
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_2
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_3

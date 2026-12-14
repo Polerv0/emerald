@@ -931,27 +931,31 @@ Poler_Text_Fortree_AfterLost:
 Poler_Text_Mossdeep_Intro:
 	.string "???: ¡Te doy la bienvenida a CIUDAD\n"
 	.string "ALGARIA, mi ciudad natal!\p"
-	.string "¿Sabías que quien me regaló a\n"
-	.string "BELDUM vive aquí? MÁXIMO, el del\l"
-	.string "pelo plateado.\p"
-	.string "...Sí, ESE MÁXIMO.$"
+	.string "Aquí creció mi mejor amigo,\n"
+	.string "ADRIAN. Él me animó a hacerme\l"
+	.string "entrenador.\p"
+	.string "Y antes de irse lejos me regaló\n"
+	.string "a BELDUM. ¡Se lo debo todo!$"
 
 Poler_Text_Mossdeep_Ahead:
-	.string "¡Quiero que vea cuánto hemos\n"
-	.string "crecido! Y que por fin te gano.\p"
+	.string "¡Quiero que ADRIAN se entere de\n"
+	.string "cuánto hemos crecido! Y de que\l"
+	.string "por fin te gano.\p"
 	.string "¡En guardia!$"
 
 Poler_Text_Mossdeep_Tie:
-	.string "¡Quiero que vea cuánto hemos\n"
-	.string "crecido! ¡En guardia!$"
+	.string "¡Quiero que ADRIAN se entere de\n"
+	.string "cuánto hemos crecido!\p"
+	.string "¡En guardia!$"
 
 Poler_Text_Mossdeep_Behind:
-	.string "¡Quiero que vea cómo vuelvo a\n"
-	.string "ganarte en mi ciudad!\p"
+	.string "¡Quiero que ADRIAN se entere de\n"
+	.string "cómo vuelvo a ganarte en mi\l"
+	.string "ciudad!\p"
 	.string "¡En guardia!$"
 
 Poler_Text_Mossdeep_Defeat:
-	.string "MÁXIMO... algún día te\n"
+	.string "ADRIAN... algún día te\n"
 	.string "alcanzaré. Y a ti también.$"
 
 Poler_Text_Mossdeep_Win:
@@ -964,7 +968,8 @@ Poler_Text_Mossdeep_AfterWon:
 	.string "¡Si pasa algo, ahí estaré!$"
 
 Poler_Text_Mossdeep_AfterLost:
-	.string "???: ¡Ojalá MÁXIMO lo haya visto!\p"
+	.string "???: ¡Ojalá ADRIAN lo hubiera\n"
+	.string "visto!\p"
 	.string "Oye, el EQUIPO MAGMA anda por\n"
 	.string "la isla. Creo que van a por el\l"
 	.string "CENTRO ESPACIAL.\p"
@@ -1102,6 +1107,9 @@ Poler_Text_Final_PlayerMore:
 	.string "acepto.\p"
 	.string "Pero no pienso rendirme. Seguiré\n"
 	.string "entrenando con METAGROSS.\p"
+	.string "Por cierto: si vas a KANTO,\n"
+	.string "busca a ADRIAN. Es el CAMPEÓN\l"
+	.string "de allí... y mi mejor amigo.\p"
 	.string "El día que te supere, serás el\n"
 	.string "primero en saberlo. ¡Hasta\l"
 	.string "entonces, {PLAYER}!$"
@@ -1113,6 +1121,9 @@ Poler_Text_Final_Tie:
 	.string "combates, ni tú ni yo.\p"
 	.string "Supongo que eso nos convierte\n"
 	.string "en rivales de verdad.\p"
+	.string "Por cierto: si vas a KANTO,\n"
+	.string "busca a ADRIAN. Es el CAMPEÓN\l"
+	.string "de allí... y mi mejor amigo.\p"
 	.string "¡El desempate lo jugaremos algún\n"
 	.string "día! ¡Hasta entonces, {PLAYER}!$"
 
@@ -1126,4 +1137,7 @@ Poler_Text_Final_RivalMore:
 	.string "Iré a la LIGA y ganaré el título\n"
 	.string "yo también. Entonces sabremos\l"
 	.string "quién es el mejor.\p"
+	.string "Por cierto: si vas a KANTO,\n"
+	.string "busca a ADRIAN. Es el CAMPEÓN\l"
+	.string "de allí... y mi mejor amigo.\p"
 	.string "¡Hasta entonces, {PLAYER}!$"

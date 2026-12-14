@@ -78,6 +78,8 @@ static bool32 IsDynamaxAllowedInThisBattle(void)
 {
     u32 trainerId;
 
+    if (IsExhibitionBattle())
+        return FALSE;
     if (B_FLAG_DYNAMAX_BATTLE != 0 && FlagGet(B_FLAG_DYNAMAX_BATTLE))
         return TRUE;
     if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) || HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_SECRET_BASE))

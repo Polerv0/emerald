@@ -79,9 +79,9 @@
 #define FLAG_KANTO_DEFEATED_LANCE    0x39 // Kanto (postgame)
 #define FLAG_KANTO_CHAMPION    0x3A // Kanto (postgame)
 #define FLAG_KANTO_HOF_PENDING    0x3B // Kanto (postgame)
-#define FLAG_UNUSED_0x03C    0x3C // Unused Flag
-#define FLAG_UNUSED_0x03D    0x3D // Unused Flag
-#define FLAG_UNUSED_0x03E    0x3E // Unused Flag
+#define FLAG_EXHIBICION_HECHA 0x3C // Ya se ha visto el combate POLER contra ADRIAN
+#define FLAG_HIDE_EXHIB_POLER  0x3D // Oculta a POLER de la exhibición en Ciudad Algaria
+#define FLAG_HIDE_EXHIB_ADRIAN 0x3E // Oculta a ADRIAN de la exhibición en Ciudad Algaria
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag
 #define FLAG_UNUSED_0x041    0x41 // Unused Flag

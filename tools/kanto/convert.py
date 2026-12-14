@@ -287,6 +287,8 @@ def write_trainers():
     replace_between(P('include/constants/opponents.h'), '// KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py)',
                     '// KANTO_ENTRENADORES_FIN', ids, anchor_before='// NOTE: Because each Trainer uses a flag')
     op = open(P('include/constants/opponents.h')).read()
+    # Cuenta también los entrenadores definidos después de Kanto (exhibición POLER/ADRIAN)
+    count = max([count] + [int(n) + 1 for n in re.findall(r'#define TRAINER_\w+\s+(\d+)', op) if int(n) < 1152])
     op = re.sub(r'#define TRAINERS_COUNT_EMERALD\s+\d+', f'#define TRAINERS_COUNT_EMERALD     {count}', op)
     open(P('include/constants/opponents.h'), 'w').write(op)
     replace_between(P('src/data/trainers.party'), '/* KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py) */',

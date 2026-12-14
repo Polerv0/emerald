@@ -27,11 +27,16 @@ KantoPokemonLeague_ChampionsRoom_Text_Intro:
 	.string "HOENN.\p"
 	.string "Has vencido a los ocho líderes y al ALTO\n"
 	.string "MANDO de KANTO. Impresionante.\p"
-	.string "Yo también empecé con un TREECKO,\n"
-	.string "¿sabes? Viajé hasta aquí desde HOENN y\l"
-	.string "me quedé.\p"
-	.string "Ahora soy el CAMPEÓN de KANTO… ¡y no\n"
-	.string "pienso cederte el título tan\l"
+	.string "Yo también soy de HOENN, de CIUDAD\n"
+	.string "ALGARIA. Empecé con un TREECKO, viajé\l"
+	.string "hasta aquí y me quedé.\p"
+	.string "…Espera. ¿Conoces a POLER? Es mi mejor\n"
+	.string "amigo.\p"
+	.string "Le regalé un BELDUM variocolor el día\n"
+	.string "que decidió hacerse entrenador. ¿Así\l"
+	.string "que tú eres su gran rival?\p"
+	.string "Entonces ya sé lo fuerte que eres… ¡y\n"
+	.string "no pienso cederte el título tan\l"
 	.string "fácilmente!$"
 
 KantoPokemonLeague_ChampionsRoom_Text_Defeat:
@@ -41,6 +46,9 @@ KantoPokemonLeague_ChampionsRoom_Text_Defeat:
 KantoPokemonLeague_ChampionsRoom_Text_Post:
 	.string "ADRIAN: Felicidades. Desde hoy eres el\n"
 	.string "CAMPEÓN de HOENN y de KANTO.\p"
-	.string "Ven conmigo. Tu nombre merece estar en\n"
-	.string "el SALÓN DE LA FAMA.$"
+	.string "Creo que va siendo hora de volver a\n"
+	.string "ALGARIA a ver a POLER. Si pasas por allí,\l"
+	.string "búscanos.\p"
+	.string "Ahora ven conmigo. Tu nombre merece\n"
+	.string "estar en el SALÓN DE LA FAMA.$"
 

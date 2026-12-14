@@ -414,6 +414,7 @@ enum
     OBJ_EVENT_GFX_CUTTABLE_TREE_FRLG,
     OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG,
     OBJ_EVENT_GFX_POLER,
+    OBJ_EVENT_GFX_ADRIAN,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -573,6 +574,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_SEAGALLOP               0x1132
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                 0x1133
 #define OBJ_EVENT_PAL_TAG_POLER                   0x1134
+#define OBJ_EVENT_PAL_TAG_ADRIAN                  0x1135
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

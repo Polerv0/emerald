@@ -2562,7 +2562,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("Proteína{CLEAR_TO 100}1 PB"),
         COMPOUND_STRING("Calcio{CLEAR_TO 100}1 PB"),
         COMPOUND_STRING("Hierro{CLEAR_TO 100}1 PB"),
-        COMPOUND_STRING("ZINC{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("Zinc{CLEAR_TO 100}1 PB"),
         COMPOUND_STRING("Carburante{CLEAR_TO 100}1 PB"),
         COMPOUND_STRING("Más PS{CLEAR_TO 100}1 PB"),
         gText_Exit
@@ -2590,7 +2590,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("Hierro{CLEAR_TO 99}{FONT_SMALL}1.000"),
         COMPOUND_STRING("Carburante{CLEAR_TO 99}{FONT_SMALL}1.000"),
         COMPOUND_STRING("Calcio{CLEAR_TO 99}{FONT_SMALL}1.000"),
-        COMPOUND_STRING("ZINC{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("Zinc{CLEAR_TO 99}{FONT_SMALL}1.000"),
         COMPOUND_STRING("Más PS{CLEAR_TO 99}{FONT_SMALL}1.000"),
         COMPOUND_STRING("Más PP{CLEAR_TO 99}{FONT_SMALL}3.000"),
         gText_Exit

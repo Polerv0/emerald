@@ -265,9 +265,9 @@ static const struct MenuAction MultichoiceList_UnusedAshVendor[] =
 
 static const struct MenuAction MultichoiceList_GameCornerDolls[] =
 {
-    {COMPOUND_STRING("MUÑECO TREECKO 1,000 MONEDAS")},
-    {COMPOUND_STRING("MUÑECO TORCHIC 1,000 MONEDAS")},
-    {COMPOUND_STRING("MUÑECO MUDKIP 1,000 MONEDAS")},
+    {COMPOUND_STRING("MUÑECO TREECKO 1.000 FICHAS")},
+    {COMPOUND_STRING("MUÑECO TORCHIC 1.000 FICHAS")},
+    {COMPOUND_STRING("MUÑECO MUDKIP 1.000 FICHAS")},
     {gText_Exit},
 };
 
@@ -283,8 +283,8 @@ static const struct MenuAction MultichoiceList_GameCornerTMs[] =
 
 static const struct MenuAction MultichoiceList_GameCornerCoins[] =
 {
-    {COMPOUND_STRING("  50 MONEDAS    ¥1,000")},
-    {COMPOUND_STRING("500 MONEDAS  ¥10,000")},
+    {COMPOUND_STRING("  50 FICHAS    ¥1.000")},
+    {COMPOUND_STRING("500 FICHAS  ¥10.000")},
     {gText_Exit},
 };
 
@@ -817,7 +817,7 @@ static const struct MenuAction MultichoiceList_BerryPlot[] =
 };
 
 static const struct MenuAction sMultichoiceList_BikeShop[] = {
-    {COMPOUND_STRING("BICYCLE{CLEAR_TO 73}{FONT_SMALL}¥1,000,000")},
+    {COMPOUND_STRING("BICI{CLEAR_TO 73}{FONT_SMALL}¥1.000.000")},
     {COMPOUND_STRING("NO, GRACIAS")}
 };
 

@@ -3215,10 +3215,10 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         .height = 8,
         .weight = 180,
         .description = COMPOUND_STRING(
-            "Cramorant's gluttony led it to try\n"
-            "to swallow an Arrokuda whole, which\n"
-            "in turn led to Cramorant getting an\n"
-            "Arrokuda stuck in its throat."),
+            "Su glotonería le llevó a intentar\n"
+            "tragarse un Arrokuda entero, y\n"
+            "ahora lo tiene atascado en\n"
+            "la garganta."),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3272,10 +3272,9 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         .height = 8,
         .weight = 180,
         .description = COMPOUND_STRING(
-            "This Cramorant has accidentally\n"
-            "gotten a Pikachu lodged in its gullet.\n"
-            "Cramorant is choking a little, but it\n"
-            "isn't really bothered."),
+            "Este Cramorant se ha tragado por\n"
+            "accidente un Pikachu. Se atraganta\n"
+            "un poco, pero no parece importarle."),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3918,7 +3917,7 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         .description = COMPOUND_STRING(
             "El calor que emana de un Centiskorch\n"
             "Gigantamax puede desestabilizar las\n"
-            "corrientesde aire. A veces, incluso\n"
+            "corrientes de aire. A veces, incluso\n"
             "puede causar tormentas."),
         .pokemonScale = 275,
         .pokemonOffset = 7,
@@ -5387,10 +5386,10 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         .height = 16,
         .weight = 990,
         .description = COMPOUND_STRING(
-            "Mega Falinks has taken on the\n"
-            "ultimate battle formation, which\n"
-            "can be achieved only if the troopers\n"
-            "and brass have the strongest of bonds."),
+            "Mega-Falinks ha adoptado la formación\n"
+            "de combate definitiva, que solo se\n"
+            "logra si la tropa y su jefe están\n"
+            "unidos por el lazo más fuerte."),
         .frontPic = gMonFrontPic_FalinksMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 1,

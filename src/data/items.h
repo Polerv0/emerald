@@ -3435,9 +3435,9 @@ const struct ItemInfo gItemsInfo[] =
             "de bayas."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3461,9 +3461,9 @@ const struct ItemInfo gItemsInfo[] =
                 "de las bayas."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3487,9 +3487,9 @@ const struct ItemInfo gItemsInfo[] =
                 "de los árboles de bayas."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3513,9 +3513,9 @@ const struct ItemInfo gItemsInfo[] =
                 "de caer."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3539,9 +3539,9 @@ const struct ItemInfo gItemsInfo[] =
                 "bayas cosechadas."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3565,9 +3565,9 @@ const struct ItemInfo gItemsInfo[] =
                 "mutaciones en las bayas."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3591,9 +3591,9 @@ const struct ItemInfo gItemsInfo[] =
                 "secado del suelo blando."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -3617,9 +3617,9 @@ const struct ItemInfo gItemsInfo[] =
                 "también Impulsor."),
     #else
         .description = COMPOUND_STRING(
-            "It appears to be\n"
-            "unsuitable for\n"
-            "the soil."),
+            "Parece que no\n"
+            "sirve para esta\n"
+            "tierra."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
@@ -8465,9 +8465,9 @@ const struct ItemInfo gItemsInfo[] =
             "ataques tipo AGUA."),
     #else
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "slightly boosts\n"
-            "Water-type moves."),
+            "Objeto que, si se\n"
+            "lleva, potencia algo\n"
+            "ataques tipo AGUA."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
@@ -8493,9 +8493,9 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .holdEffectParam = 5,
         .description = COMPOUND_STRING(
-            "A hold item that\n"
-            "slightly cuts the\n"
-            "foe's accuracy."),
+            "Objeto que, si se\n"
+            "lleva, baja algo la\n"
+            "precisión del rival."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
@@ -9457,14 +9457,14 @@ const struct ItemInfo gItemsInfo[] =
             "usada por portador."),
     #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
         .description = COMPOUND_STRING(
-            "Extends a\n"
-            "snowstorm when the\n"
-            "holder summons it."),
+            "Alarga la duración\n"
+            "de la nevada que\n"
+            "invoque el portador."),
     #else
         .description = COMPOUND_STRING(
-            "Extends hail or\n"
-            "snow when the\n"
-            "holder summons it."),
+            "Alarga el granizo\n"
+            "o la nevada que\n"
+            "invoque el portador."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
@@ -9722,9 +9722,9 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
     #else
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "gets Exp. Points\n"
-            "from battles."),
+            "Objeto que, si se\n"
+            "lleva, gana Exp.\n"
+            "en los combates."),
         .price = (I_PRICE == GEN_1) ? 1 : 3000,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
@@ -11146,9 +11146,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 30,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores 30 HP in\n"
-            "battle."),
+            "Objeto que, si se\n"
+            "lleva, cura 30 PS\n"
+            "en combate."),
     #endif
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,

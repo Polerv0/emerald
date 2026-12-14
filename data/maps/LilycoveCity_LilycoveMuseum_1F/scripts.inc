@@ -236,8 +236,8 @@ LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
 	.string "a un antiguo y desconocido idioma.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
-	.string "Hmmm…\n"
-	.string "What works of great magnificence…$"
+	.string "Mmm…\n"
+	.string "¡Qué obras tan magníficas!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
 	.string "Combatir con POKéMON es\n"

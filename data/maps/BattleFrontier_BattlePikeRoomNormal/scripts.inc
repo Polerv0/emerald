@@ -656,19 +656,19 @@ BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell:
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons:
-	.string "Excuse me…\p"
-	.string "Would you care for a battle?\n"
-	.string "I’ll restore your POKéMON if you win.$"
+	.string "Disculpa…\p"
+	.string "¿Te apetece un combate?\n"
+	.string "Si ganas, curaré a tus POKéMON.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe:
-	.string "Very well…\n"
-	.string "Now, shall we?$"
+	.string "Muy bien…\n"
+	.string "¿Empezamos?$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou:
-	.string "I see…\n"
-	.string "How unsporting of you…$"
+	.string "Ya veo…\n"
+	.string "Qué poco deportivo…$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
@@ -678,8 +678,8 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+	.string "Que la fortuna te acompañe.\n"
+	.string "Adiós.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut:
 	.string "¡Eh, tú!\p"
@@ -819,11 +819,11 @@ BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You should thank your lucky stars…\p"
-	.string "Since you have chosen this room,\n"
-	.string "all your POKéMON will be restored…$"
+	.string "Te doy la bienvenida…\p"
+	.string "Ji, ji…\n"
+	.string "Da gracias a tu buena estrella…\p"
+	.string "Como has elegido esta sala,\n"
+	.string "curaré a todos tus POKéMON…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
 	.string "Voy corriendo a buscar a nuestra jefa…$"

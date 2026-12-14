@@ -676,8 +676,8 @@ MauvilleCity_GameCorner_Text_NotEnoughCoins:
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-	.string "There isn’t any room available for\n"
-	.string "placing {STR_VAR_1}.$"
+	.string "No queda sitio para guardar\n"
+	.string "{STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
 	.string "Como quieras… En cualquier caso, si\n"
@@ -692,7 +692,7 @@ MauvilleCity_GameCorner_Text_HereYouGo:
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-	.string "Oh, you can’t carry any more than that.$"
+	.string "Vaya, no puedes llevar más.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
 	.string "Me he equivocado y ahora tengo\n"

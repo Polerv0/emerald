@@ -282,7 +282,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Iluminación"),
         .description =
         #if B_ILLUMINATE_EFFECT >= GEN_9
-            COMPOUND_STRING("Accuracy can't be lowered."),
+            COMPOUND_STRING("Evita que baje precisión."),
         #else
             COMPOUND_STRING("Facilita el encuentro."),
         #endif
@@ -457,9 +457,9 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Más"),
         .description =
         #if B_PLUS_MINUS_INTERACTION >= GEN_5
-            COMPOUND_STRING("Ups Sp. Atk with Minus."),
+            COMPOUND_STRING("Mejora con habilidad Menos."),
         #else
-            COMPOUND_STRING("Plus or Minus ups Sp. Atk."),
+            COMPOUND_STRING("Sube At. Esp. con Más/Menos."),
         #endif
         .aiRating = 0,
     },
@@ -469,9 +469,9 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Menos"),
         .description =
         #if B_PLUS_MINUS_INTERACTION >= GEN_5
-            COMPOUND_STRING("Ups Sp. Atk with Plus."),
+            COMPOUND_STRING("Mejora con habilidad Más."),
         #else
-            COMPOUND_STRING("Plus or Minus ups Sp. Atk."),
+            COMPOUND_STRING("Sube At. Esp. con Más/Menos."),
         #endif
         .aiRating = 0,
     },

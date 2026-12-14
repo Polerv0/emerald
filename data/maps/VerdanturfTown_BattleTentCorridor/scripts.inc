@@ -43,13 +43,13 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which CONTEST are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any CONTEST, for example, a CUTE\n"
-	.string "CONTEST, I don’t think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "POKéMON better.$"
+	.string "¿En qué CONCURSO vas a participar?\n"
+	.string "¿Quieres un consejo?\p"
+	.string "En cualquier CONCURSO, por ejemplo\n"
+	.string "uno de DULZURA, no creo que en la\l"
+	.string "primera ronda solo juzguen la dulzura.\p"
+	.string "Tienes que buscar la manera de\n"
+	.string "criar mejor a tus POKéMON.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
@@ -61,11 +61,11 @@ VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My POKéMON rules!\p"
-	.string "It’s cool, tough yet beautiful, cute,\n"
-	.string "and smart. It’s complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single CONTEST.$"
+	.string "¡Mi POKéMON es el mejor!\p"
+	.string "¡Tiene carisma, dureza, belleza,\n"
+	.string "dulzura e ingenio! ¡Es completo!\p"
+	.string "Ya puestos, voy a por la victoria\n"
+	.string "en todos los CONCURSOS.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:

@@ -35,9 +35,9 @@ FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
 
 @ Unused
 FallarborTown_BattleTentLobby_Text_WhichLevelMode:
-	.string "We offer two levels of challenge,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+	.string "Ofrecemos dos niveles de desafío:\n"
+	.string "Nivel 50 y Nivel Libre.\l"
+	.string "¿Cuál eliges?$"
 
 FallarborTown_BattleTentLobby_Text_SelectThreeMons:
 	.string "Selecciona los tres POKéMON\n"
@@ -149,9 +149,9 @@ VerdanturfTown_BattleTentLobby_Text_ReturnFortified:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
-	.string "There are two levels of difficulty,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice of a challenge?$"
+	.string "Hay dos niveles de dificultad:\n"
+	.string "Nivel 50 y Nivel Libre.\l"
+	.string "¿Qué desafío eliges?$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
 	.string "Qué desgracia…\p"
@@ -244,8 +244,8 @@ SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Level 100?$"
+	.string "¿A qué nivel quieres enfrentarte?\n"
+	.string "¿Nivel 50 o Nivel 100?$"
 
 SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge:
 	.string "Antes de afrontar tu desafío,\n"
@@ -306,16 +306,16 @@ SlateportCity_BattleTentLobby_Text_ReturnPersonalMons:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recibió el premio\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+	.string "Son las reglas del COMBATE con TRUEQUE.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "¿Qué capítulo quieres leer?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
 	.string "En los enfrentamientos de COMBATE\n"
@@ -357,12 +357,12 @@ SlateportCity_BattleTentLobby_Text_ExplainMonRules:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+	.string "Son las reglas de la TIENDA de BATALLA\n"
+	.string "de VERDEGAL.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "¿Qué capítulo quieres leer?$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules:
@@ -389,36 +389,35 @@ VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
-	.string "There are offensive moves that inflict\n"
-	.string "direct damage on the foe.\p"
-	.string "There are defensive moves that are\n"
-	.string "used to prepare for enemy attacks or\l"
-	.string "used to heal HP and so on.\p"
-	.string "There are also other somewhat-odd\n"
-	.string "moves that may enfeeble the foes with\l"
-	.string "stat problems including poison and \l"
-	.string "paralysis.\p"
-	.string "POKéMON will consider using moves in\n"
-	.string "these three categories.$"
+	.string "Existen movimientos ofensivos que\n"
+	.string "infligen un daño directo al enemigo.\p"
+	.string "Hay movimientos defensivos que sirven\n"
+	.string "para prepararse ante ataques enemigos,\l"
+	.string "curar PS, etc.\p"
+	.string "Existen también otros movimientos\n"
+	.string "que pueden alterar el estado del rival\l"
+	.string "con envenenamiento, parálisis, etc.\p"
+	.string "Los POKéMON usarán movimientos\n"
+	.string "de una de estas tres categorías.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
-	.string "When not under command by its TRAINER,\n"
-	.string "a POKéMON may be unable to effectively\l"
-	.string "use certain moves.\p"
-	.string "A POKéMON is not good at using any\n"
-	.string "move that it dislikes.\p"
-	.string "If a POKéMON only knows moves that\n"
-	.string "do not match its nature, it will often\l"
-	.string "be unable to live up to its potential.$"
+	.string "Cuando no está bajo el control de su\n"
+	.string "ENTRENADOR, un POKéMON puede ser\l"
+	.string "incapaz de usar ciertos movimientos.\p"
+	.string "A los POKéMON no les gusta usar\n"
+	.string "movimientos impropios de su naturaleza.\p"
+	.string "Si un POKéMON sólo conoce movimientos\n"
+	.string "ajenos a su naturaleza, es probable que\l"
+	.string "nunca llegue a demostrar su valía.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
-	.string "Depending on its nature, a POKéMON may\n"
-	.string "start using moves that don’t match its\l"
-	.string "nature when it is in trouble.\p"
-	.string "If a POKéMON begins behaving oddly\n"
-	.string "in a pinch, watch it carefully.$"
+	.string "Según su naturaleza, un POKéMON\n"
+	.string "puede usar movimientos poco propios\l"
+	.string "de ella cuando está en apuros.\p"
+	.string "Si un POKéMON hace cosas raras\n"
+	.string "en un aprieto, obsérvalo bien.$"
 
 BattleTentLobby_Text_ExplainLevelRules:
 	.string "En esta TIENDA de BATALLA, los niveles\n"

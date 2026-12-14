@@ -1578,11 +1578,12 @@ ContestHall_Text_PickUpPrizeAtCounterLater:
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
-	.string "I only register four players for\n"
-	.string "POKéMON CONTESTS.\p"
-	.string "If three other players link up, all\n"
-	.string "four may enter the same CONTEST.\p"
-	.string "Would you like to take part?$"
+	.string "Solo inscribo a cuatro jugadores\n"
+	.string "en los CONCURSOS POKéMON.\p"
+	.string "Si se conectan otros tres jugadores,\n"
+	.string "los cuatro pueden participar en el\l"
+	.string "mismo CONCURSO.\p"
+	.string "¿Quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
 	.string "Antes de entrar en un CONCURSO,\n"
@@ -1594,27 +1595,26 @@ LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
-	.string "Would you like to enter a CONTEST?$"
+	.string "¿Quieres entrar en un CONCURSO?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_Explain4PlayerContest:
-	.string "When four players are ready, connect\n"
-	.string "over a Game Link cable, and register\l"
-	.string "with me, please.\p"
-	.string "Please choose the same CONTEST\n"
-	.string "as your fellow contestants.\p"
-	.string "The CONTEST begins as soon as all\n"
-	.string "players register their entry.\p"
-	.string "After that, the usual CONTEST rules\n"
-	.string "apply.$"
+	.string "Cuando estéis los cuatro listos,\n"
+	.string "conectaos con el cable Game Link\l"
+	.string "y venid a inscribiros conmigo.\p"
+	.string "Elegid todos el mismo CONCURSO.\p"
+	.string "El CONCURSO empieza en cuanto\n"
+	.string "todos los jugadores se inscriben.\p"
+	.string "Después, se aplican las reglas\n"
+	.string "habituales de los CONCURSOS.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichContest2:
-	.string "Which CONTEST would you like to enter?$"
+	.string "¿En qué CONCURSO quieres entrar?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
-	.string "Which POKéMON would you like to enter?$"
+	.string "¿Con qué POKéMON quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
 	.string "Transmitiendo… $"
@@ -1637,8 +1637,8 @@ LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
-	.string "We hope you will participate another\n"
-	.string "time.$"
+	.string "Esperamos que participes en alguna\n"
+	.string "otra ocasión.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:

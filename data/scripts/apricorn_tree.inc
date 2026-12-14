@@ -61,14 +61,14 @@ ApricornTree_EventScript_CancelPickingApricorn::
 	end
 
 ApricornTree_Text_Intro:
-	.string "It's an Apricorn Tree!$"
+	.string "¡Es un árbol de Bonguris!$"
 
 ApricornTree_Text_Empty:
-	.string "There are no Apricorns…$"
+	.string "No hay Bonguris…$"
 
 ApricornTree_Text_WantToPick:
-	.string "…It's {STR_VAR_2} {STR_VAR_1}!\n"
-	.string "Do you want to pick the\l"
+	.string "¡Hay {STR_VAR_2} {STR_VAR_1}!\n"
+	.string "¿Quieres coger el\l"
 	.string "{STR_VAR_1}?$"
 
 ApricornTree_Text_PickedTheApricorn:
@@ -76,15 +76,16 @@ ApricornTree_Text_PickedTheApricorn:
 	.string "{STR_VAR_2} {STR_VAR_1}.$"
 
 ApricornTree_Text_PutAwayApricorn:
-	.string "{PLAYER} put away the\n"
-	.string "{STR_VAR_1} in\l"
-	.string "the BAG's {STR_VAR_3} POCKET.$"
+	.string "{PLAYER} guardó\n"
+	.string "{STR_VAR_1} en el\l"
+	.string "BOLSILLO {STR_VAR_3} de la MOCHILA.$"
 
 ApricornTree_Text_PocketFull:
-	.string "The BAG's {STR_VAR_3} POCKET is full.\p"
-	.string "{PLAYER} gave up on the\n"
+	.string "El BOLSILLO {STR_VAR_3} de la\n"
+	.string "MOCHILA está lleno.\p"
+	.string "{PLAYER} dejó el\n"
 	.string "{STR_VAR_1}…$"
 
 ApricornTree_Text_ApricornLeftUnpicked:
-	.string "{PLAYER} gave up on the\n"
+	.string "{PLAYER} dejó el\n"
 	.string "{STR_VAR_1}…$"

@@ -575,12 +575,12 @@ BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
 	.string "con los que quieres combatir.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "POKéMON qualified for the challenge.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your POKéMON.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Un pequeño problema, aventurero!\p"
+	.string "No tienes tres POKéMON que puedan\n"
+	.string "participar en este desafío.\p"
+	.string "Además, recuerda que tus POKéMON\n"
+	.string "no pueden sostener ningún objeto.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "A slight problem, adventurer!\p"
@@ -593,8 +593,8 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd:
-	.string "When you are ready, please have\n"
-	.string "a word with me.$"
+	.string "Cuando estés preparado,\n"
+	.string "ven a hablar conmigo.$"
 
 BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge:
 	.string "Antes de embarcarte en una EXPEDICIÓN\n"
@@ -686,20 +686,20 @@ BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis:
-	.string "As a memento for conquering\n"
-	.string "the BATTLE PYRAMID, please take this.$"
+	.string "Como recuerdo por conquistar\n"
+	.string "la PIRÁMIDE BATALLA, toma esto.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recibió el premio\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
-	.string "…Ah…\n"
-	.string "Your BAG appears to be filled.\p"
-	.string "Please return after you’ve organized\n"
-	.string "your BAG’s contents.$"
+	.string "…Vaya…\n"
+	.string "Parece que tu MOCHILA está llena.\p"
+	.string "Vuelve cuando hayas ordenado\n"
+	.string "lo que llevas en la MOCHILA.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
 	.string "Lo siento por ti…\p"
@@ -712,10 +712,10 @@ BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
-	.string "We have been looking forward to\n"
-	.string "your arrival!\p"
-	.string "Here is your prize for conquering\n"
-	.string "the PYRAMID.$"
+	.string "¡Te estábamos esperando\n"
+	.string "con impaciencia!\p"
+	.string "Aquí tienes tu premio por\n"
+	.string "conquistar la PIRÁMIDE.$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait:
 	.string "Hola…\p"

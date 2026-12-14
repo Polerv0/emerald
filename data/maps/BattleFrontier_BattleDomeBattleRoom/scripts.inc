@@ -1148,15 +1148,15 @@ BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter:
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament Champion!\p"
-	.string "Congratulations!$"
+	.string "¡¡{PLAYER} ha ganado el TORNEO\n"
+	.string "de COMBATES de nivel 50!!\p"
+	.string "¡¡Enhorabuena!!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament Champion!\p"
-	.string "Congratulations!$"
+	.string "¡¡{PLAYER} ha ganado el TORNEO\n"
+	.string "de COMBATES de nivel libre!!\p"
+	.string "¡¡Enhorabuena!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker:
 	.string "¡El encuentro definitivo!\p"

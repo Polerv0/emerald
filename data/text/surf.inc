@@ -6,5 +6,5 @@ gText_PlayerUsedSurf::
 	.string "¡{STR_VAR_1} usó SURF!$"
 
 Text_CurrentTooFast::
-	.string "The current is much too fast!\n"
-	.string "SURF can't be used here…$"
+	.string "¡Esto es una zona de rápidos!\n"
+	.string "¡Aquí no se puede hacer SURF!...$"

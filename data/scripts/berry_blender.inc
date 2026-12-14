@@ -113,8 +113,8 @@ BerryBlender_Text_DontHavePokeblockCase2:
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
-	.string "Oh, hello! Did you want to make some\n"
-	.string "{POKEBLOCK}S with our little group?$"
+	.string "¡Hola! ¿Quieres hacer {POKEBLOCK}S\n"
+	.string "con nuestro grupito?$"
 
 BerryBlender_Text_OhDear:
 	.string "¡Ay, ay!$"

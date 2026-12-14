@@ -21,8 +21,8 @@
 #endif
 
 const u8 gNotDoneYetDescription[] = _(
-    "This move can't be used.\n"
-    "Its effect is in development.");
+    "No se puede usar.\n"
+    "Su efecto está en desarrollo.");
 
 const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 {
@@ -1364,20 +1364,20 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "contrincante."),
         #elif B_DISABLE_TURNS == GEN_2
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 1-7 turns."),
+            "Impide al rival usar su\n"
+            "último mov. de 1 a 7 turnos."),
         #elif B_DISABLE_TURNS == GEN_3
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 2-5 turns."),
+            "Impide al rival usar su\n"
+            "último mov. de 2 a 5 turnos."),
         #elif B_DISABLE_TURNS == GEN_4
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 4-7 turns."),
+            "Impide al rival usar su\n"
+            "último mov. de 4 a 7 turnos."),
         #else
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 4 turns."),
+            "Impide al rival usar su\n"
+            "último mov. durante 4 turnos."),
         #endif
         #if B_UPDATED_MOVE_DATA >= GEN_5
             .accuracy = 100,
@@ -3528,8 +3528,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Charges the foe with speed\n"
-            "to climb waterfalls."),
+            "Carga rápida para subir\n"
+            "cascadas."),
     #endif
         .effect = EFFECT_HIT,
         .power = 80,
@@ -3993,8 +3993,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Searches out weak spots,\n"
-            "then strikes the next turn."),
+            "Busca puntos débiles y\n"
+            "ataca en el turno siguiente."),
     #endif
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = 140,
@@ -4090,8 +4090,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "The foe is hit with a\n"
-            "rhythmic punch."),
+            "Golpea al rival con un\n"
+            "puñetazo rítmico."),
     #endif
         .effect = EFFECT_HIT,
         .power = 70,
@@ -4392,8 +4392,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Hits the foes with an\n"
-            "avalanche of boulders."),
+            "Lanza una avalancha de\n"
+            "pedruscos a los rivales."),
     #endif
         .effect = EFFECT_HIT,
         .power = 75,
@@ -4522,8 +4522,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "A triangular field of energy\n"
-            "is created and launched."),
+            "Crea y dispara un campo\n"
+            "de energía triangular."),
     #endif
         .effect = EFFECT_HIT,
         .power = 80,
@@ -6461,8 +6461,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Spins the body at high\n"
-            "speed to remove traps."),
+            "Gira a gran velocidad\n"
+            "para quitar trampas."),
     #endif
         .effect = EFFECT_RAPID_SPIN,
         .power = B_UPDATED_MOVE_DATA >= GEN_8 ? 50 : 20,
@@ -7594,12 +7594,12 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     #else
         #if B_CHARGE_SPDEF_RAISE >= GEN_5
         .description = COMPOUND_STRING(
-            "Ups the user's next move if\n"
-            "Electric. Also raises Sp. Def."),
+            "Potencia el próximo ataque\n"
+            "eléctrico y sube la Def. Esp."),
         #else
         .description = COMPOUND_STRING(
-            "Charges power to boost the\n"
-            "Electric move used next turn."),
+            "Recarga energía y sube el\n"
+            "ataque eléctrico posterior."),
         #endif
     #endif
         .effect = EFFECT_CHARGE,
@@ -15765,8 +15765,8 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             #endif
         #else
         .description = COMPOUND_STRING(
-            "Super effective on Water-\n"
-            "types."),
+            "Supereficaz contra el\n"
+            "tipo Agua."),
         #endif
         .effect = EFFECT_SUPER_EFFECTIVE_ON_ARG,
         .power = 70,

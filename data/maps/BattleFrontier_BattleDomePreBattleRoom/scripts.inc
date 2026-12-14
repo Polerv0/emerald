@@ -312,24 +312,24 @@ BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete:
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2:
-	.string "Congratulations for getting through\n"
-	.string "the 1st round.\p"
-	.string "The 2nd round is next.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por superar\n"
+	.string "la 1.ª ronda.\p"
+	.string "Ahora viene la 2.ª ronda.\n"
+	.string "¿Estás preparado?$"
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals:
-	.string "Congratulations for advancing\n"
-	.string "to the semifinals.\p"
-	.string "The best four teams meet in this round.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar\n"
+	.string "a las semifinales.\p"
+	.string "En esta ronda se enfrentan los cuatro\n"
+	.string "mejores equipos. ¿Estás preparado?$"
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "You’re one win from the championship.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar\n"
+	.string "a la final.\p"
+	.string "Solo te falta una victoria para\n"
+	.string "ser el campeón. ¿Estás preparado?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer:
 	.string "Éste es el próximo rival de {PLAYER}:$"

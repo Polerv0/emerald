@@ -379,29 +379,30 @@ BerryTree_EventScript_PickBerry_Mutation::
 	end
 
 BerryTree_Text_WantToPick_Mutation:
-	.string "You found {STR_VAR_2} {STR_VAR_1}\n"
-	.string "and 1 {STR_VAR_3}!\p"
-	.string "Do you want to pick them?$"
+	.string "¡Has encontrado {STR_VAR_2} {STR_VAR_1}\n"
+	.string "y 1 {STR_VAR_3}!\p"
+	.string "¿Quieres cogerlas?$"
 
 BerryTree_Text_BerryLeftUnpicked_Mutation:
-	.string "{PLAYER} left the {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3} unpicked.$"
+	.string "{PLAYER} dejó {STR_VAR_1}\n"
+	.string "y {STR_VAR_3} sin coger.$"
 
 BerryTree_Text_BerryPocketFull_Mutation:
-	.string "The BAG's BERRIES POCKET is full.\p"
-	.string "The {STR_VAR_1} and the\n"
-	.string "{STR_VAR_3} couldn't be taken.$"
+	.string "El BOLSILLO de BAYAS de la MOCHILA\n"
+	.string "está lleno.\p"
+	.string "No se han podido coger\n"
+	.string "{STR_VAR_1} ni {STR_VAR_3}.$"
 
 BerryTree_Text_PickedTheBerry_Mutation:
-	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3}.$"
+	.string "{PLAYER} cogió {STR_VAR_2} {STR_VAR_1}\n"
+	.string "y {STR_VAR_3}.$"
 
 BerryTree_Text_PutAwayBerry_Mutation:
-	.string "{PLAYER} put away the {STR_VAR_1}\n"
-	.string "and the {STR_VAR_3} in the BAG's\l"
-	.string "BERRIES POCKET.\p"
-	.string "The soil returned to its soft and\n"
-	.string "loamy state.$"
+	.string "{PLAYER} guardó {STR_VAR_1}\n"
+	.string "y {STR_VAR_3} en el BOLSILLO\l"
+	.string "de BAYAS de la MOCHILA.\p"
+	.string "La tierra volvió a quedar\n"
+	.string "blanda y fértil.$"
 .endif
 
 .if OW_BERRY_MULCH_USAGE == TRUE
@@ -417,8 +418,8 @@ BerryTree_Text_WantToMulch:
 	.string "Put down some fertilizer?$"
 
 BerryTree_Text_ScatteredMulch:
-	.string "{PLAYER} scattered the {STR_VAR_1}\n"
-	.string "on the soft, loamy soil.$"
+	.string "{PLAYER} echó {STR_VAR_1}\n"
+	.string "en la tierra blanda y fértil.$"
 .endif
 
 .if OW_BERRY_WEEDS == TRUE
@@ -440,8 +441,8 @@ BerryTree_EventScript_PullOutWeed::
 	return
 
 BerryTree_Text_WeedIsGrowing:
-	.string "A weed is growing here.\n"
-	.string "Do you want to pull it out?$"
+	.string "Aquí está creciendo una mala hierba.\n"
+	.string "¿Quieres arrancarla?$"
 
 BerryTree_Text_PulledOutTheWeed:
 	.string "{PLAYER} pulled out the weed!$"

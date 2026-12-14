@@ -296,44 +296,44 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner::
 	.string "de COMBATES MÚLTIPLES.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro::
-	.string "I’m {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\n"
-	.string "You can call me {STR_VAR_3}!$"
+	.string "Soy el aprendiz n.º {STR_VAR_2} de\n"
+	.string "{STR_VAR_1}. ¡Llámame {STR_VAR_3}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1::
-	.string "On {STR_VAR_1}’s advice, I brought\n"
-	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
+	.string "Por consejo de {STR_VAR_1}, traigo\n"
+	.string "un {STR_VAR_3} con {STR_VAR_2} y$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Please, let me join you as a tag team.$"
+	.string "un {STR_VAR_2} con {STR_VAR_1}.\p"
+	.string "¡Déjame formar equipo contigo!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept::
-	.string "Thank you!\n"
-	.string "I’ll go register right now.$"
+	.string "¡Gracias!\n"
+	.string "Voy a inscribirnos ahora mismo.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject::
-	.string "I really wanted to form a tag team\n"
-	.string "with you, {PLAYER}…$"
+	.string "Tenía muchas ganas de formar\n"
+	.string "equipo contigo, {PLAYER}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro::
-	.string "I am {STR_VAR_1}’s no. {STR_VAR_2} apprentice.\n"
-	.string "My name is {STR_VAR_3}.$"
+	.string "Soy el aprendiz n.º {STR_VAR_2} de\n"
+	.string "{STR_VAR_1}. Me llamo {STR_VAR_3}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1::
-	.string "I got advice from {STR_VAR_1} and chose\n"
-	.string "one {STR_VAR_3} with {STR_VAR_2} and$"
+	.string "{STR_VAR_1} me aconsejó y elegí\n"
+	.string "un {STR_VAR_3} con {STR_VAR_2} y$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask::
-	.string "one {STR_VAR_2} with {STR_VAR_1}.\p"
-	.string "Please, let’s form a tag team!$"
+	.string "un {STR_VAR_2} con {STR_VAR_1}.\p"
+	.string "¡Formemos equipo, por favor!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept::
-	.string "Thank you very much!\n"
-	.string "I’ll be done with registration quickly!$"
+	.string "¡Muchísimas gracias!\n"
+	.string "¡Enseguida termino la inscripción!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject::
-	.string "{PLAYER}, I was hoping that I could\n"
-	.string "partner up with you…$"
+	.string "{PLAYER}, esperaba poder\n"
+	.string "formar equipo contigo…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro::
 	.string "Hola, me llamo {STR_VAR_3},\n"

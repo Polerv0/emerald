@@ -5,14 +5,14 @@ gText_PkmnTransferredSomeonesPC::
 	.string "“{STR_VAR_1}”.$"
 
 gText_PkmnTransferredLanettesPC::
-	.string "{STR_VAR_2} was transferred to\n"
+	.string "{STR_VAR_2} fue enviado al PC\n"
 #if IS_FRLG
-	.string "BILL'S PC.\p"
+	.string "de BILL.\p"
 #else
-	.string "LANETTE'S PC.\p"
+	.string "de AREDIA.\p"
 #endif
-	.string "It was placed in \n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "Se ha guardado en la CAJA\n"
+	.string "“{STR_VAR_1}”.$"
 
 gText_PkmnTransferredSomeonesPCBoxFull::
 	.string "La CAJA “{STR_VAR_3}” del PC\n"
@@ -21,24 +21,24 @@ gText_PkmnTransferredSomeonesPCBoxFull::
 	.string "“{STR_VAR_1}”.$"
 
 gText_PkmnTransferredLanettesPCBoxFull::
-	.string "BOX “{STR_VAR_3}” on\n"
+	.string "La CAJA “{STR_VAR_3}” del PC\n"
 #if IS_FRLG
-	.string "BILL'S PC was full.\p"
+	.string "de BILL estaba llena.\p"
 #else
-	.string "LANETTE'S PC was full.\p"
+	.string "de AREDIA estaba llena.\p"
 #endif
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "{STR_VAR_2} fue enviado a la CAJA\n"
+	.string "“{STR_VAR_1}”.$"
 
 gText_PkmnSentToPCAfterCatch::
-	.string "{STR_VAR_2} fue enviado\n"
-	.string "a {B_PC_CREATOR_NAME} PC.\p"
-	.string "Fue colcoado en \n"
-	.string "Caja “{STR_VAR_1}”.$"
+	.string "{STR_VAR_2} fue enviado al PC\n"
+	.string "de {B_PC_CREATOR_NAME}.\p"
+	.string "Se ha guardado en la\n"
+	.string "CAJA “{STR_VAR_1}”.$"
 
 gText_PlayerObtainedTheMon::
-	.string "{PLAYER} obtained\n"
-	.string "the {STR_VAR_1}!$"
+	.string "¡{PLAYER} obtuvo\n"
+	.string "el {STR_VAR_1}!$"
 
 gText_NoMoreRoomForPokemon::
 	.string "¡No queda sitio para más POKéMON!\p"

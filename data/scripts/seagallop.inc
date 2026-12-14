@@ -195,5 +195,6 @@ EventScript_SailToSevenIsland::
 	end
 
 Text_AllAboardSeagallopNum::
-	.string "All right!\n"
-	.string "All aboard SEAGALLOP HI-SPEED {STR_VAR_1}!$"
+	.string "¡Muy bien!\n"
+	.string "¡Todos a bordo del SURCAMAR\l"
+	.string "VELOCE {STR_VAR_1}!$"

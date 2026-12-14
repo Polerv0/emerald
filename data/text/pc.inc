@@ -18,4 +18,4 @@ gText_AccessedLanettesPC::
 	.string "Accedió al PC de AREDIA.$"
 
 gText_AccessedBillsPC::
-	.string "Accessed BILL's PC.$"
+	.string "Accedió al PC de BILL.$"

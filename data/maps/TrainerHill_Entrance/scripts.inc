@@ -368,10 +368,10 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "Oh, I’m sorry, but you appear to have\n"
-	.string "only one POKéMON with you.\p"
-	.string "You will need at least two POKéMON\n"
-	.string "to enter this event.$"
+	.string "Lo siento, pero parece que solo\n"
+	.string "llevas un POKéMON.\p"
+	.string "Necesitas al menos dos POKéMON\n"
+	.string "para participar.$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "¡Mmm!\p"
@@ -419,10 +419,10 @@ TrainerHill_Roof_Text_ArriveZippierNextTime:
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "I had the TRAINER HILL built for but\n"
-	.string "one reason and one only!\p"
-	.string "To find the most suitable partner\n"
-	.string "with whom I may form a tag team!$"
+	.string "¡Mandé construir la COLINA\n"
+	.string "ENTRENADOR por un único motivo!\p"
+	.string "¡Encontrar al compañero ideal\n"
+	.string "con quien formar equipo!$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
 	.string "{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3} s$"

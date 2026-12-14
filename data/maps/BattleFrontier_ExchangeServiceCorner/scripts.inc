@@ -353,11 +353,11 @@ BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Elige un premio de esta lista.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
-	.string "You've chosen the {STR_VAR_1}.\n"
-	.string "Is that correct?$"
+	.string "Has elegido: {STR_VAR_1}.\n"
+	.string "¿Es correcto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
 	.string "Estupendo. El envío llegará\n"

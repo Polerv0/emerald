@@ -9,5 +9,5 @@ const u8 gText_MysteryEventRareWord[] = _("Se ha añadido una palabra extraña."
 const u8 gText_MysteryEventSentOver[] = _("¡Se ha enviado {STR_VAR_1}!");
 const u8 gText_MysteryEventFullParty[] = _("Tu equipo está completo.\nNo se puede enviar {STR_VAR_1}.");
 const u8 gText_MysteryEventNewTrainer[] = _("Ha llegado un nuevo ENTRENADOR\na HOENN.");
-const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived in the\nBATTLE TOWER.");
+const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("Ha llegado un nuevo rival\na la TORRE BATALLA.");
 const u8 gText_MysteryEventCantBeUsed[] = _("No se pueden usar estos datos\nen esta versión.");

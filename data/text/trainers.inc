@@ -4803,16 +4803,17 @@ Route134_Text_HudsonPostBattle:
 	.string "así que me tiene preocupado.$"
 
 VSSeeker_Text_BatteryNotChargedNeedXSteps::
-	.string "The battery isn't charged enough.\p"
-	.string "No. of steps required to fully\n"
-	.string "charge the battery: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
+	.string "La batería no está cargada\n"
+	.string "del todo.\p"
+	.string "Los pasos que te faltan para\n"
+	.string "cargarla son: {STR_VAR_1}.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "There are no Trainers within range\n"
-	.string "who can battle…\p"
-	.string "The VS Seeker was turned off.{PAUSE_UNTIL_PRESS}$"
+	.string "No hay ENTRENADORES cerca\n"
+	.string "que puedan combatir…\p"
+	.string "El BUSCAPELEA se ha apagado.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersNotReady::
-	.string "The other Trainers don't appear\n"
-	.string "to be ready for battle.\p"
-	.string "Let's wait till later.{PAUSE_UNTIL_PRESS}$"
+	.string "Parece que los demás ENTRENADORES\n"
+	.string "aún no están listos para combatir.\p"
+	.string "Habrá que esperar un poco.{PAUSE_UNTIL_PRESS}$"

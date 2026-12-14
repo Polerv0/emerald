@@ -390,15 +390,17 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
-	.string "In recognition of your 7-win streak,\n"
-	.string "we award you these Battle Point(s).$"
+	.string "En reconocimiento a tus 7 victorias\n"
+	.string "seguidas, te entregamos estos\l"
+	.string "PUNTOS DE BATALLA.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:
-	.string "Oh, oh, oh!\p"
-	.string "Your Battle Points are maxed.\p"
-	.string "Please come back after using\n"
-	.string "some Battle Points.$"
+	.string "¡Vaya, vaya, vaya!\p"
+	.string "Has llegado al máximo de\n"
+	.string "PUNTOS DE BATALLA.\p"
+	.string "Vuelve cuando hayas gastado\n"
+	.string "algunos PUNTOS DE BATALLA.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume:
 	.string "¡Te estábamos esperando!\p"
@@ -417,7 +419,7 @@ BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recibió el premio\n"
 	.string "{STR_VAR_1}.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
@@ -502,12 +504,13 @@ BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
-	.string "Like, I’m really tough, but I get bored\n"
-	.string "really easily, so I just kept swapping\l"
-	.string "and battling over and over.\p"
-	.string "So anyway, when I kept entering\n"
-	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental POKéMON.$"
+	.string "Yo soy superfuerte, pero me aburro\n"
+	.string "enseguida, así que me pasaba el día\l"
+	.string "cambiando y combatiendo sin parar.\p"
+	.string "Y así, a base de participar en\n"
+	.string "COMBATES CON TRUEQUE, me di cuenta\l"
+	.string "de que cambiaban los POKéMON\l"
+	.string "de alquiler.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
 	.string "Son las reglas del COMBATE con TRUEQUE.$"

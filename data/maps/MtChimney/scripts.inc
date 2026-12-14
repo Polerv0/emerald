@@ -731,10 +731,10 @@ MtChimney_Text_OhFineThen:
 	.string "Bueno. Tú te lo pierdes…$"
 
 MtChimney_Text_MeteoriteFittedOnMachine:
-	.string "A METEORITE is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "The machine seems to be storing\n"
-	.string "energy in the METEORITE.$"
+	.string "Hay un METEORITO dentro de\n"
+	.string "una extraña máquina…\p"
+	.string "Parece que la máquina está almacenando\n"
+	.string "energía dentro del METEORITO.$"
 
 MtChimney_Text_RemoveTheMeteorite:
 	.string "Hay un METEORITO dentro de\n"

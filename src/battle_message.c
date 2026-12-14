@@ -173,8 +173,8 @@ const u8 *const gPokeblockWasTooXStringTable[FLAVOR_COUNT] =
 };
 
 static const u8 sText_Someones[] = _("alguien");
-static const u8 sText_Lanettes[] = _("Aredia"); //no decapitalize until it is everywhere
-static const u8 sText_Bills[] = _("BILL's");
+static const u8 sText_Lanettes[] = _("AREDIA"); //no decapitalize until it is everywhere
+static const u8 sText_Bills[] = _("BILL");
 static const u8 sText_EnigmaBerry[] = _("Baya Enigma"); //no decapitalize until it is everywhere
 static const u8 sText_BerrySuffix[] = _("Baya"); //no decapitalize until it is everywhere
 const u8 gText_EmptyString3[] = _("");
@@ -1475,7 +1475,7 @@ const u8 gText_WhatWillWallyDo[] = _("¿¿Qué debería hacer\nBlasco?");
 const u8 gText_LinkStandby[] = _("{PAUSE 16}Esperando conexión…");
 const u8 gText_BattleMenu[] = _("Lucha{CLEAR_TO 56}Mochila\nPokémon{CLEAR_TO 56}Huida");
 const u8 gText_SafariZoneMenu[] = _("Ball{CLEAR_TO 56}Pokécubo\n+ Cerca{CLEAR_TO 56}Huida");
-const u8 gText_SafariZoneMenuFrlg[] = _("{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN");
+const u8 gText_SafariZoneMenuFrlg[] = _("{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}CEBO\nROCA{CLEAR_TO 56}HUIR");
 const u8 gText_MoveInterfacePP[] = _("PP ");
 const u8 gText_MoveInterfaceType[] = _("Tipo/");
 const u8 gText_MoveInterfacePPType[] = _("{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}PP\nTYPE/");
@@ -3534,7 +3534,7 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst, u32 dstSize)
                 if (HasAnyBattleFlags(BATTLE_TYPE_CATCH_TUTORIAL))
                 {
                     if (IS_FRLG)
-                        textStart = StringCopy(textStart, COMPOUND_STRING("The old man"));
+                        textStart = StringCopy(textStart, COMPOUND_STRING("El anciano"));
                     else
                         textStart = StringCopy(textStart, COMPOUND_STRING("BLASCO"));
                 }

@@ -294,13 +294,13 @@ static const u8 sText_BattleInfo_DetailRButtonGlyph[] = _("{R_BUTTON}");
 
 static const u8 *const sBattleInfoDetailStatLabels[B_INFO_DETAIL_STAT_ROW_COUNT] =
 {
-    COMPOUND_STRING("Attack"),
-    COMPOUND_STRING("Defense"),
+    COMPOUND_STRING("Ataque"),
+    COMPOUND_STRING("Defensa"),
     COMPOUND_STRING("At. Esp."),
     COMPOUND_STRING("Def. Esp."),
-    COMPOUND_STRING("Speed"),
-    COMPOUND_STRING("Accuracy"),
-    COMPOUND_STRING("Evasion"),
+    COMPOUND_STRING("Velocidad"),
+    COMPOUND_STRING("Precisión"),
+    COMPOUND_STRING("Evasión"),
 };
 
 static const enum Stat sBattleInfoDetailStatIds[B_INFO_DETAIL_STAT_ROW_COUNT] =
@@ -324,484 +324,484 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
 {
     [INFO_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the damage dealt by Fire-type moves by 50% and halves the damage dealt by Water-type moves.")
+        COMPOUND_STRING("Sol intenso"),
+        COMPOUND_STRING("Aumenta un 50% el daño de los movimientos de tipo Fuego y reduce a la mitad el de los de tipo Agua.")
     },
     [INFO_RAIN] =
     {
-        COMPOUND_STRING("Rain"),
-        COMPOUND_STRING("Boosts the damage dealt by Water-type moves by 50% and halves the damage dealt by Fire-type moves.")
+        COMPOUND_STRING("Lluvia"),
+        COMPOUND_STRING("Aumenta un 50% el daño de los movimientos de tipo Agua y reduce a la mitad el de los de tipo Fuego.")
     },
     [INFO_SANDSTORM] =
     {
         COMPOUND_STRING("Tormenta arena"),
-        COMPOUND_STRING("Pokémon that are not Rock, Ground, or Steel types take damage equal to 1/16 of their max HP at the end of every turn. Boosts the Sp. Def stats of Rock-type Pokémon by 50%.")
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Roca, Tierra o Acero pierden 1/16 de sus PS máximos al final de cada turno. Aumenta un 50% la Def. Esp. de los Pokémon de tipo Roca.")
     },
     [INFO_SNOW] =
     {
-        COMPOUND_STRING("Snow"),
-        COMPOUND_STRING("Boosts the Defense stats of Ice-type Pokémon by 50%.")
+        COMPOUND_STRING("Nieve"),
+        COMPOUND_STRING("Aumenta un 50% la Defensa de los Pokémon de tipo Hielo.")
     },
     [INFO_ELECTRIC_TERRAIN] =
     {
         COMPOUND_STRING("Campo eléctrico"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Electric-type moves boosted by 30% and they cannot fall asleep.")
+        COMPOUND_STRING("Los Pokémon en el suelo potencian un 30% sus movimientos de tipo Eléctrico y no pueden dormirse.")
     },
     [INFO_GRASSY_TERRAIN] =
     {
         COMPOUND_STRING("Campo hierba"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Grass-type moves boosted by 30% and they have 1/16 of their max HP restored at the end of every turn.")
+        COMPOUND_STRING("Los Pokémon en el suelo potencian un 30% sus movimientos de tipo Planta y recuperan 1/16 de sus PS máximos al final de cada turno.")
     },
     [INFO_MISTY_TERRAIN] =
     {
         COMPOUND_STRING("Campo niebla"),
-        COMPOUND_STRING("Halves the damage dealt by Dragon-type moves used against Pokémon on the ground. Pokémon on the ground are also immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("Reduce a la mitad el daño de los movimientos de tipo Dragón contra Pokémon en el suelo, que además son inmunes a los problemas de estado y a la confusión.")
     },
     [INFO_TRICK_ROOM] =
     {
         COMPOUND_STRING("Espacio raro"),
-        COMPOUND_STRING("Pokémon with lower Speed stats move first.")
+        COMPOUND_STRING("Los Pokémon con menos Velocidad atacan primero.")
     },
     [INFO_MAGIC_ROOM] =
     {
         COMPOUND_STRING("Zona mágica"),
-        COMPOUND_STRING("Most held items do not work.")
+        COMPOUND_STRING("La mayoría de los objetos equipados no surten efecto.")
     },
     [INFO_WONDER_ROOM] =
     {
         COMPOUND_STRING("Zona extraña"),
-        COMPOUND_STRING("Pokémon's Defense and Sp. Def stats are swapped.")
+        COMPOUND_STRING("Se intercambian la Defensa y la Def. Esp. de los Pokémon.")
     },
     [INFO_CRITICAL_HIT_BOOST] =
     {
-        COMPOUND_STRING("Critical Hit Boost"),
-        COMPOUND_STRING("The Pokémon's attacks are more likely to be critical hits.")
+        COMPOUND_STRING("Crítico aumentado"),
+        COMPOUND_STRING("Los ataques del Pokémon tienen más probabilidad de ser golpes críticos.")
     },
     [INFO_CONFUSION] =
     {
-        COMPOUND_STRING("Confused"),
-        COMPOUND_STRING("For 1-4 turns, the Pokémon has a 1-in-3 chance of hurting itself.")
+        COMPOUND_STRING("Confusión"),
+        COMPOUND_STRING("Durante 1-4 turnos, el Pokémon tiene una probabilidad de 1 entre 3 de herirse a sí mismo.")
     },
     [INFO_INFATUATION] =
     {
-        COMPOUND_STRING("Infatuation"),
-        COMPOUND_STRING("The Pokémon has a 50% chance of being unable to use its moves while the Pokémon that gave it the Infatuated status is on the field.")
+        COMPOUND_STRING("Enamoramiento"),
+        COMPOUND_STRING("El Pokémon tiene un 50% de probabilidad de no poder atacar mientras esté en el campo el Pokémon que lo enamoró.")
     },
     [INFO_NIGHTMARE] =
     {
         COMPOUND_STRING("Pesadilla"),
-        COMPOUND_STRING("The Pokémon will lose HP each turn as long as it is sleeping.")
+        COMPOUND_STRING("El Pokémon pierde PS cada turno mientras esté dormido.")
     },
     [INFO_DROWSY] =
     {
-        COMPOUND_STRING("Drowsy"),
-        COMPOUND_STRING("The Pokémon will fall asleep at the end of the next turn after becoming drowsy.")
+        COMPOUND_STRING("Somnolencia"),
+        COMPOUND_STRING("El Pokémon se dormirá al final del turno siguiente a quedar somnoliento.")
     },
     [INFO_ENCORE] =
     {
-        COMPOUND_STRING("Encore"),
-        COMPOUND_STRING("The Pokémon can only use {STR_VAR_1}.")
+        COMPOUND_STRING("Otra vez"),
+        COMPOUND_STRING("El Pokémon solo puede usar {STR_VAR_1}.")
     },
     [INFO_NO_ABILITY] =
     {
-        COMPOUND_STRING("No Ability"),
-        COMPOUND_STRING("The Pokémon's Ability loses its effect.")
+        COMPOUND_STRING("Sin habilidad"),
+        COMPOUND_STRING("La habilidad del Pokémon deja de surtir efecto.")
     },
     [INFO_TORMENT] =
     {
-        COMPOUND_STRING("Unable to Repeat"),
-        COMPOUND_STRING("The Pokémon cannot use the same move twice in a row.")
+        COMPOUND_STRING("Sin repetir"),
+        COMPOUND_STRING("El Pokémon no puede usar el mismo movimiento dos veces seguidas.")
     },
     [INFO_TAILWIND] =
     {
         COMPOUND_STRING("Viento afín"),
-        COMPOUND_STRING("Doubles the Pokémon's Speed stat.")
+        COMPOUND_STRING("Duplica la Velocidad del Pokémon.")
     },
     [INFO_LUCKY_CHANT] =
     {
         COMPOUND_STRING("Conjuro"),
-        COMPOUND_STRING("The opponent's moves won't result in a critical hit.")
+        COMPOUND_STRING("Los movimientos del rival no asestarán golpes críticos.")
     },
     [INFO_GRUDGE] =
     {
-        COMPOUND_STRING("Grudge"),
-        COMPOUND_STRING("If the Pokémon faints as a result of a move, the PP of that move will be reduced to 0.")
+        COMPOUND_STRING("Rabia"),
+        COMPOUND_STRING("Si el Pokémon se debilita por un movimiento, los PP de ese movimiento bajan a 0.")
     },
     [INFO_HEALING_PREVENTED] =
     {
-        COMPOUND_STRING("Healing Prevented"),
-        COMPOUND_STRING("The Pokémon is unable to restore HP through moves, Abilities, or held items.")
+        COMPOUND_STRING("Anticura"),
+        COMPOUND_STRING("El Pokémon no puede recuperar PS con movimientos, habilidades ni objetos equipados.")
     },
     [INFO_IDENTIFIED] =
     {
         COMPOUND_STRING("-"),
-        COMPOUND_STRING("The Pokémon will be hit by certain moves that usually wouldn't affect it. If the Pokémon's evasiveness has been boosted, the benefits will be ignored when it is attacked.")
+        COMPOUND_STRING("Ciertos movimientos que normalmente no le afectarían alcanzan al Pokémon. Si su evasión ha aumentado, no se tiene en cuenta al atacarlo.")
     },
     [INFO_MOVE_DISABLED] =
     {
-        COMPOUND_STRING("Move Disabled"),
-        COMPOUND_STRING("{STR_VAR_1} cannot be used.")
+        COMPOUND_STRING("Movimiento anulado"),
+        COMPOUND_STRING("No se puede usar {STR_VAR_1}.")
     },
     [INFO_CANT_ESCAPE] =
     {
-        COMPOUND_STRING("Can't Escape"),
-        COMPOUND_STRING("The Pokémon cannot be switched out of battle.")
+        COMPOUND_STRING("Sin escapatoria"),
+        COMPOUND_STRING("El Pokémon no puede ser cambiado durante el combate.")
     },
     [INFO_LOCK_ON] =
     {
         COMPOUND_STRING("Fijar blanco"),
-        COMPOUND_STRING("On the next turn after gaining the Locked On status, the Pokémon's move will not miss if targeting the Pokémon that was locked onto.")
+        COMPOUND_STRING("En el turno siguiente, el movimiento del Pokémon no fallará contra el Pokémon fijado.")
     },
     [INFO_EMBARGO] =
     {
         COMPOUND_STRING("Embargo"),
-        COMPOUND_STRING("The Pokémon cannot use its held item and no items can be used on it.")
+        COMPOUND_STRING("El Pokémon no puede usar su objeto equipado ni se pueden usar objetos con él.")
     },
     [INFO_CHARGE] =
     {
-        COMPOUND_STRING("Electric Boost"),
-        COMPOUND_STRING("The power of the next Electric-type move used by the Pokémon will be doubled.")
+        COMPOUND_STRING("Carga"),
+        COMPOUND_STRING("Se duplica la potencia del próximo movimiento de tipo Eléctrico que use el Pokémon.")
     },
     [INFO_GRAVITY] =
     {
-        COMPOUND_STRING("Gravity"),
-        COMPOUND_STRING("Boosts the accuracy of moves by 67%. Pokémon such as Flying types or ones with the Levitate Ability become grounded. Moves that involve flying or leaping cannot be used.")
+        COMPOUND_STRING("Gravedad"),
+        COMPOUND_STRING("Aumenta un 67% la precisión de los movimientos. Los Pokémon de tipo Volador o con Levitación quedan en el suelo. No se pueden usar movimientos de vuelo o salto.")
     },
     [INFO_MIST] =
     {
-        COMPOUND_STRING("Mist"),
-        COMPOUND_STRING("The Pokémon's stats won't be lowered.")
+        COMPOUND_STRING("Neblina"),
+        COMPOUND_STRING("Las características del Pokémon no pueden bajar.")
     },
     [INFO_SAFEGUARD] =
     {
         COMPOUND_STRING("Velo sagrado"),
-        COMPOUND_STRING("The Pokémon is immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("El Pokémon es inmune a los problemas de estado y a la confusión.")
     },
     [INFO_STEALTH_ROCK] =
     {
         COMPOUND_STRING("Trampa rocas"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage differs depending on the Pokémon's type matchup with the Rock type.")
+        COMPOUND_STRING("Los Pokémon que entren al combate pierden 1/8 de sus PS máximos, según su eficacia frente al tipo Roca.")
     },
     [INFO_STOCKPILING] =
     {
-        COMPOUND_STRING("Stockpiling"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def stats are boosted by 1 stage for each time it has used Stockpile.")
+        COMPOUND_STRING("Reserva"),
+        COMPOUND_STRING("La Defensa y la Def. Esp. del Pokémon suben 1 nivel por cada Reserva usada.")
     },
     [INFO_TAUNT] =
     {
-        COMPOUND_STRING("Taunted"),
-        COMPOUND_STRING("The Pokémon can use only attacks.")
+        COMPOUND_STRING("Mofa"),
+        COMPOUND_STRING("El Pokémon solo puede usar movimientos de ataque.")
     },
     [INFO_TELEKINESIS] =
     {
         COMPOUND_STRING("Telequinesis"),
-        COMPOUND_STRING("Moves used against the Pokémon will hit without fail, except for one-hit KO moves. Also, Ground-type moves won't hit the Pokémon.")
+        COMPOUND_STRING("Los movimientos contra el Pokémon no fallan, salvo los fulminantes. Los movimientos de tipo Tierra no le afectan.")
     },
     [INFO_MAGNET_RISE] =
     {
         COMPOUND_STRING("Levitón"),
-        COMPOUND_STRING("The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.")
+        COMPOUND_STRING("El Pokémon flota sobre el suelo y es inmune a los movimientos de tipo Tierra, Púas, Púas tóxicas y Red viscosa.")
     },
     [INFO_TOXIC_SPIKES] =
     {
         COMPOUND_STRING("Púas tóxicas"),
-        COMPOUND_STRING("Pokémon that switch into battle will be poisoned or, if 2 layers of Toxic Spikes are set, badly poisoned. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Los Pokémon que entren al combate se envenenan, o se envenenan gravemente si hay 2 capas. No afecta a los de tipo Volador o con Levitación.")
     },
     [INFO_MUD_SPORT] =
     {
         COMPOUND_STRING("Chapoteolodo"),
-        COMPOUND_STRING("The power of Electric-type moves will be halved.")
+        COMPOUND_STRING("Se reduce a la mitad la potencia de los movimientos de tipo Eléctrico.")
     },
     [INFO_WISH] =
     {
-        COMPOUND_STRING("Wish"),
-        COMPOUND_STRING("At the end of the next turn after the Wish status is activated, the HP of the Pokémon in the affected spot will be restored by 1/2 of the max HP of the Pokémon that caused the status.")
+        COMPOUND_STRING("Deseo"),
+        COMPOUND_STRING("Al final del turno siguiente, el Pokémon en esa posición recupera la mitad de los PS máximos del Pokémon que pidió el deseo.")
     },
     [INFO_STICKY_WEB] =
     {
         COMPOUND_STRING("Red viscosa"),
-        COMPOUND_STRING("Pokémon that switch into battle will have their Speed stats lowered by 1 stage. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Los Pokémon que entren al combate ven bajar 1 nivel su Velocidad. No afecta a los de tipo Volador o con Levitación.")
     },
     [INFO_INGRAIN] =
     {
-        COMPOUND_STRING("Ingrained"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("Arraigo"),
+        COMPOUND_STRING("El Pokémon recupera 1/16 de sus PS máximos al final de cada turno.")
     },
     [INFO_CURSE] =
     {
-        COMPOUND_STRING("Cursed"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("Maldición"),
+        COMPOUND_STRING("El Pokémon pierde 1/4 de sus PS máximos al final de cada turno.")
     },
     [INFO_TRICK_OR_TREAT] =
     {
-        COMPOUND_STRING("Trick-or-Treating"),
-        COMPOUND_STRING("The Pokémon gains the Ghost type.")
+        COMPOUND_STRING("Halloween"),
+        COMPOUND_STRING("El Pokémon adquiere el tipo Fantasma.")
     },
     [INFO_LIGHT_SCREEN] =
     {
         COMPOUND_STRING("Pantalla luz"),
-        COMPOUND_STRING("Halves the damage taken from special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Reduce a la mitad el daño de los movimientos especiales. En combates dobles, lo reduce en 1/3.")
     },
     [INFO_REFLECT] =
     {
-        COMPOUND_STRING("Reflect"),
-        COMPOUND_STRING("Halves the damage taken from physical moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Reflejo"),
+        COMPOUND_STRING("Reduce a la mitad el daño de los movimientos físicos. En combates dobles, lo reduce en 1/3.")
     },
     [INFO_IMPRISON] =
     {
-        COMPOUND_STRING("Sealing Off"),
-        COMPOUND_STRING("Any moves known by the Pokémon that caused this status cannot be used by its opponents.")
+        COMPOUND_STRING("Cerca"),
+        COMPOUND_STRING("Los rivales no pueden usar los movimientos que conoce el Pokémon que usó Cerca.")
     },
     [INFO_PERISHING] =
     {
-        COMPOUND_STRING("Perishing"),
-        COMPOUND_STRING("The Pokémon will faint 3 turns after gaining the Perishing status.")
+        COMPOUND_STRING("Canto mortal"),
+        COMPOUND_STRING("El Pokémon se debilitará 3 turnos después de oír Canto mortal.")
     },
     [INFO_SPIKES] =
     {
-        COMPOUND_STRING("Spikes"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage will increase if 2 layers of Spikes are set, and again if 3 layers are set. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("Púas"),
+        COMPOUND_STRING("Los Pokémon que entren al combate pierden 1/8 de sus PS máximos; más con 2 capas y aún más con 3. No afecta a los de tipo Volador o con Levitación.")
     },
     [INFO_WATER_SPORT] =
     {
         COMPOUND_STRING("Hidrochorro"),
-        COMPOUND_STRING("The power of Fire-type moves will be halved.")
+        COMPOUND_STRING("Se reduce a la mitad la potencia de los movimientos de tipo Fuego.")
     },
     [INFO_DESTINY_BOND] =
     {
-        COMPOUND_STRING("Destiny Bound"),
-        COMPOUND_STRING("If the Pokémon is knocked out by an opponent, that opponent will also be knocked out.")
+        COMPOUND_STRING("Mismo destino"),
+        COMPOUND_STRING("Si un rival debilita al Pokémon, ese rival también se debilitará.")
     },
     [INFO_FORESTS_CURSE] =
     {
         COMPOUND_STRING("Condena silvana"),
-        COMPOUND_STRING("The Pokémon gains the Grass type.")
+        COMPOUND_STRING("El Pokémon adquiere el tipo Planta.")
     },
     [INFO_LEECH_SEED] =
     {
-        COMPOUND_STRING("Leech Seeded"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. Whichever Pokémon is in the spot of the Pokémon that caused the Leech Seeded status has its HP restored by the same amount.")
+        COMPOUND_STRING("Drenadoras"),
+        COMPOUND_STRING("El Pokémon pierde 1/8 de sus PS máximos al final de cada turno, y el Pokémon en la posición de quien lo sembró recupera esa misma cantidad.")
     },
     [INFO_BOUND] =
     {
-        COMPOUND_STRING("Bound"),
-        COMPOUND_STRING("For 4-5 turns, the Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. It cannot be switched out of battle.")
+        COMPOUND_STRING("Atrapado"),
+        COMPOUND_STRING("Durante 4-5 turnos, el Pokémon pierde 1/8 de sus PS máximos al final de cada turno y no puede ser cambiado.")
     },
     [INFO_BIDE] =
     {
-        COMPOUND_STRING("Bide"),
-        COMPOUND_STRING("The Pokémon endures attacks for two turns, then strikes back to inflict double the damage it has taken.")
+        COMPOUND_STRING("Venganza"),
+        COMPOUND_STRING("El Pokémon aguanta ataques durante dos turnos y luego devuelve el doble del daño recibido.")
     },
     [INFO_RAMPAGING] =
     {
-        COMPOUND_STRING("Rampaging"),
-        COMPOUND_STRING("For 2-3 turns, the Pokémon continues its attack and is unable to take any other actions. After that, it becomes confused.")
+        COMPOUND_STRING("Arrebato"),
+        COMPOUND_STRING("Durante 2-3 turnos, el Pokémon sigue atacando sin poder hacer otra cosa. Después, se confunde.")
     },
     [INFO_BADLY_POISONED] =
     {
-        COMPOUND_STRING("Badly Poisoned"),
-        COMPOUND_STRING("The Pokémon takes increasing poison damage at the end of every turn, starting at 1/16 of the Pokémon's max HP, then 2/16, then 3/16, and so on. If the Pokémon switches out and reenters battle, the damage restarts at 1/16 of its max HP.")
+        COMPOUND_STRING("Gravemente envenenado"),
+        COMPOUND_STRING("El daño por veneno aumenta cada turno: 1/16 de los PS máximos, luego 2/16, 3/16, etc. Si el Pokémon se cambia y vuelve, el daño empieza de nuevo en 1/16.")
     },
     [INFO_FUTURE_ATTACK] =
     {
-        COMPOUND_STRING("Future Attack"),
-        COMPOUND_STRING("The Pokémon in the targeted spot will take damage 2 turns after the Future Attack status is activated.")
+        COMPOUND_STRING("Ataque futuro"),
+        COMPOUND_STRING("El Pokémon en la posición elegida recibirá daño 2 turnos después.")
     },
     [INFO_UPROAR] =
     {
-        COMPOUND_STRING("Uproar"),
-        COMPOUND_STRING("For 3 turns, the Pokémon continues its attack and is unable to take any other actions. During this time, no Pokémon on the field can fall asleep.")
+        COMPOUND_STRING("Alboroto"),
+        COMPOUND_STRING("Durante 3 turnos, el Pokémon sigue atacando sin poder hacer otra cosa. Mientras tanto, ningún Pokémon puede dormirse.")
     },
     [INFO_AQUA_RING] =
     {
         COMPOUND_STRING("Acua aro"),
-        COMPOUND_STRING("The Pokémon has 1/16 of its max HP restored at the end of every turn.")
+        COMPOUND_STRING("El Pokémon recupera 1/16 de sus PS máximos al final de cada turno.")
     },
     [INFO_AUTOTOMIZE] =
     {
         COMPOUND_STRING("Aligerar"),
-        COMPOUND_STRING("The Pokémon's weight is reduced, and its Speed is sharply increased.")
+        COMPOUND_STRING("El peso del Pokémon se reduce y su Velocidad aumenta mucho.")
     },
     [INFO_SMACK_DOWN] =
     {
-        COMPOUND_STRING("Landed"),
-        COMPOUND_STRING("The Pokémon is now grounded and can be affected by Ground-type moves.")
+        COMPOUND_STRING("En el suelo"),
+        COMPOUND_STRING("El Pokémon está en el suelo y le afectan los movimientos de tipo Tierra.")
     },
     [INFO_FAIRY_LOCK] =
     {
-        COMPOUND_STRING("Fairy Locked"),
-        COMPOUND_STRING("No Pokémon on the field can be switched out of battle until the end of the next turn after the Fairy Locked status is activated.")
+        COMPOUND_STRING("Cerrojo feérico"),
+        COMPOUND_STRING("Ningún Pokémon puede ser cambiado hasta el final del turno siguiente.")
     },
     [INFO_RAINBOW] =
     {
-        COMPOUND_STRING("Rainbow"),
-        COMPOUND_STRING("The additional effects of moves are more likely to occur.")
+        COMPOUND_STRING("Arcoíris"),
+        COMPOUND_STRING("Los efectos secundarios de los movimientos son más probables.")
     },
     [INFO_SWAMP] =
     {
-        COMPOUND_STRING("Swamp"),
-        COMPOUND_STRING("Speed is reduced by 75% in swampy conditions.")
+        COMPOUND_STRING("Pantano"),
+        COMPOUND_STRING("La Velocidad se reduce un 75% en el pantano.")
     },
     [INFO_SEA_OF_FIRE] =
     {
-        COMPOUND_STRING("Sea of Fire"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn.")
+        COMPOUND_STRING("Mar de llamas"),
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Fuego reciben daño cada turno.")
     },
     [INFO_EXTREMELY_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Extremely Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the power of Fire-type moves and protects Pokémon from Water-type moves.")
+        COMPOUND_STRING("Sol abrasador"),
+        COMPOUND_STRING("Potencia los movimientos de tipo Fuego y protege de los de tipo Agua.")
     },
     [INFO_HEAVY_RAIN] =
     {
-        COMPOUND_STRING("Heavy Rain"),
-        COMPOUND_STRING("Boosts the power of Water-type moves and protects Pokémon from Fire-type moves.")
+        COMPOUND_STRING("Diluvio"),
+        COMPOUND_STRING("Potencia los movimientos de tipo Agua y protege de los de tipo Fuego.")
     },
     [INFO_STRONG_WINDS] =
     {
-        COMPOUND_STRING("Strong Winds"),
-        COMPOUND_STRING("The power of moves that are super effective against Flying-type Pokémon is decreased.")
+        COMPOUND_STRING("Turbulencias"),
+        COMPOUND_STRING("Se reduce la potencia de los movimientos supereficaces contra el tipo Volador.")
     },
     [INFO_PSYCHIC_TERRAIN] =
     {
         COMPOUND_STRING("Campo psíquico"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Psychic-type moves boosted by 30% and they are immune to priority moves.")
+        COMPOUND_STRING("Los Pokémon en el suelo potencian un 30% sus movimientos de tipo Psíquico y son inmunes a los movimientos con prioridad.")
     },
     [INFO_THROAT_CHOP] =
     {
-        COMPOUND_STRING("Throat Chopped"),
-        COMPOUND_STRING("The Pokémon cannot use any sound-based moves for 2 turns.")
+        COMPOUND_STRING("Golpe mordaza"),
+        COMPOUND_STRING("El Pokémon no puede usar movimientos de sonido durante 2 turnos.")
     },
     [INFO_AURORA_VEIL] =
     {
         COMPOUND_STRING("Velo aurora"),
-        COMPOUND_STRING("Halves the damage taken from physical and special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("Reduce a la mitad el daño de los movimientos físicos y especiales. En combates dobles, lo reduce en 1/3.")
     },
     [INFO_LASER_FOCUS] =
     {
         COMPOUND_STRING("Aguzar"),
-        COMPOUND_STRING("The next move used will always result in a critical hit.")
+        COMPOUND_STRING("El próximo movimiento asestará siempre un golpe crítico.")
     },
     [INFO_TAR_SHOT] =
     {
         COMPOUND_STRING("Alquitranazo"),
-        COMPOUND_STRING("The Pokémon has been made weaker to Fire-type moves.")
+        COMPOUND_STRING("El Pokémon se ha vuelto más débil ante los movimientos de tipo Fuego.")
     },
     [INFO_OCTOLOCK] =
     {
         COMPOUND_STRING("Octopresa"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both lowered with each passing turn.")
+        COMPOUND_STRING("La Defensa y la Def. Esp. del Pokémon bajan cada turno.")
     },
     [INFO_WIDE_OPEN] =
     {
-        COMPOUND_STRING("Wide Open"),
-        COMPOUND_STRING("Opponents’ moves will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("Indefenso"),
+        COMPOUND_STRING("Los movimientos rivales no fallarán contra el Pokémon y causarán el doble de daño.")
     },
     // G-Max effects
     [INFO_G_MAX_WILDFIRE] =
     {
         COMPOUND_STRING("Gigallamarada"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn for four turns.")
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Fuego reciben daño cada turno durante cuatro turnos.")
     },
     [INFO_G_MAX_VOLCALITH] =
     {
         COMPOUND_STRING("Gigarroca ígnea"),
-        COMPOUND_STRING("Pokémon that are not Rock types will take damage every turn for four turns.")
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Roca reciben daño cada turno durante cuatro turnos.")
     },
     [INFO_G_MAX_STEELSURGE] =
     {
         COMPOUND_STRING("Gigatrampa acero"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage.")
+        COMPOUND_STRING("Los Pokémon que entren al combate reciben daño.")
     },
     [INFO_G_MAX_VINE_LASH] =
     {
         COMPOUND_STRING("Gigalianas"),
-        COMPOUND_STRING("Pokémon that are not Grass types will take damage every turn for four turns.")
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Planta reciben daño cada turno durante cuatro turnos.")
     },
     [INFO_G_MAX_CANNONADE] =
     {
         COMPOUND_STRING("Gigacañonazo"),
-        COMPOUND_STRING("Pokémon that are not Water types will take damage every turn for four turns.")
+        COMPOUND_STRING("Los Pokémon que no sean de tipo Agua reciben daño cada turno durante cuatro turnos.")
     },
     [INFO_FOG] =
     {
-        COMPOUND_STRING("Fog"),
-        COMPOUND_STRING("All moves are less accurate, apart from moves that are always sure to hit.")
+        COMPOUND_STRING("Niebla"),
+        COMPOUND_STRING("Todos los movimientos son menos precisos, salvo los que nunca fallan.")
     },
     [INFO_SALT_CURE] =
     {
-        COMPOUND_STRING("Salt Cured"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/16 of its max HP at the end of every turn. If the Pokémon is a Steel type or Water type, it takes damage equal to 1/8 of its max HP instead.")
+        COMPOUND_STRING("En salazón"),
+        COMPOUND_STRING("El Pokémon pierde 1/16 de sus PS máximos al final de cada turno, o 1/8 si es de tipo Acero o Agua.")
     },
     [INFO_SYRUPY] =
     {
-        COMPOUND_STRING("Syrupy"),
-        COMPOUND_STRING("The Pokémon's Speed stat is lowered by 1 stage at the end of every turn.")
+        COMPOUND_STRING("Almibarado"),
+        COMPOUND_STRING("La Velocidad del Pokémon baja 1 nivel al final de cada turno.")
     },
     [INFO_GOING_ALL_OUT] =
     {
-        COMPOUND_STRING("Going All Out"),
-        COMPOUND_STRING("The Pokémon's Attack and Sp. Atk are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("A por todas"),
+        COMPOUND_STRING("El Ataque y el Ataque Especial del Pokémon aumentan gracias a los ánimos de su Entrenador.")
     },
     [INFO_HANGING_TOUGH] =
     {
-        COMPOUND_STRING("Hanging Tough"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("Aguantando"),
+        COMPOUND_STRING("La Defensa y la Def. Esp. del Pokémon aumentan gracias a los ánimos de su Entrenador.")
     },
     [INFO_BATTLE_STATE_112] =
     {
         COMPOUND_STRING("-"),
-        COMPOUND_STRING("No description.")
+        COMPOUND_STRING("Sin descripción.")
     },
     [INFO_RECHARGING] =
     {
-        COMPOUND_STRING("Recharging"),
-        COMPOUND_STRING("The Pokémon cannot take any actions for 1 turn.")
+        COMPOUND_STRING("Recuperándose"),
+        COMPOUND_STRING("El Pokémon no puede hacer nada durante 1 turno.")
     },
     [INFO_CHARGING] =
     {
-        COMPOUND_STRING("Charging"),
-        COMPOUND_STRING("The Pokémon spends 1 turn charging before using a move.")
+        COMPOUND_STRING("Cargando"),
+        COMPOUND_STRING("El Pokémon pasa 1 turno cargando antes de usar un movimiento.")
     },
     [INFO_SKY_HIGH] =
     {
-        COMPOUND_STRING("Sky-High"), // Fly, Bounce, Sky Drop
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, excluding moves such as Thunder, Hurricane, and Smack Down. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("En el aire"), // Fly, Bounce, Sky Drop
+        COMPOUND_STRING("No le alcanzan la mayoría de los movimientos, salvo algunos como Trueno, Vendaval o Antiaéreo. No le afectan los campos.")
     },
     [INFO_SUBMERGED] =
     {
-        COMPOUND_STRING("Submerged"), // Dive
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Surf and Whirlpool will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("Bajo el agua"), // Dive
+        COMPOUND_STRING("No le alcanzan la mayoría de los movimientos, pero Surf y Torbellino le alcanzan con el doble de daño. No le afectan los campos.")
     },
     [INFO_UNDERGROUND] =
     {
-        COMPOUND_STRING("Underground"), // Dig
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Earthquake will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("Bajo tierra"), // Dig
+        COMPOUND_STRING("No le alcanzan la mayoría de los movimientos, pero Terremoto le alcanza con el doble de daño. No le afectan los campos.")
     },
     [INFO_CONCEALED] =
     {
-        COMPOUND_STRING("Concealed"), // Shadow Force, Phantom Force
-        COMPOUND_STRING("The Pokémon cannot be hit by moves and is unaffected by the terrain.")
+        COMPOUND_STRING("Oculto"), // Shadow Force, Phantom Force
+        COMPOUND_STRING("No le alcanza ningún movimiento y no le afectan los campos.")
     },
     [INFO_MINIMIZED] =
     {
-        COMPOUND_STRING("Minimized"),
-        COMPOUND_STRING("Moves such as Supercell Slam, Body Slam, Dragon Rush, Flying Press, Heat Crash, and Heavy Slam will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("Reducido"),
+        COMPOUND_STRING("Movimientos como Voltiocastigo, Golpe cuerpo, Carga dragón, Plancha voladora, Golpe calor y Cuerpo pesado no fallarán y causarán el doble de daño.")
     },
     [INFO_ATK_DEF_SWAPPED] =
     {
-        COMPOUND_STRING("Atk/Def Swapped"), // Power Trick
-        COMPOUND_STRING("The Pokémon's Attack and Defense stats are swapped.")
+        COMPOUND_STRING("Atq/Def cambiados"), // Power Trick
+        COMPOUND_STRING("Se intercambian el Ataque y la Defensa del Pokémon.")
     },
     [INFO_FLASH_FIRE] =
     {
         COMPOUND_STRING("Absorbe fuego"),
-        COMPOUND_STRING("Boosts the power of the Pokémon's Fire-type moves by 50%.")
+        COMPOUND_STRING("Aumenta un 50% la potencia de los movimientos de tipo Fuego del Pokémon.")
     },
     [INFO_MICLE_BERRY] =
     {
         COMPOUND_STRING("Baya Lagro"),
-        COMPOUND_STRING("Boosts the accuracy of the Pokémon's next move by 20%.")
+        COMPOUND_STRING("Aumenta un 20% la precisión del próximo movimiento del Pokémon.")
     },
 };
 
@@ -1810,7 +1810,7 @@ static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
     PrintTextOnWindow(&text);
 
     enum Item heldItem = gBattleMons[battler].item;
-    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("None");
+    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("Nada");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 43;
@@ -1821,11 +1821,11 @@ static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 static void PrintAbilityText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 56;
-    text.string = COMPOUND_STRING("Ability");
+    text.string = COMPOUND_STRING("Habilidad");
     PrintTextOnWindow(&text);
 
     enum Ability ability = gBattleMons[battler].ability;
-    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("None");
+    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("Nada");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 66;
@@ -1917,7 +1917,7 @@ static void Detail_DisplayGimmickIndicator(struct PrintText text)
         text.font = FONT_SMALL_NARROWER;
         text.left = 2;
         text.top = 14;
-        text.string = COMPOUND_STRING("Tera\nType:");
+        text.string = COMPOUND_STRING("Tipo\nTera:");
         PrintTextOnWindow(&text);
         Detail_RefreshTeraTypeIndicator();
     }
@@ -2658,7 +2658,7 @@ static void Detail_DisplayRow(u32 windowId, u32 row, u32 index, u32 fractionYOff
         {
         case INFO_PERISHING:
             str = ConvertIntToDecimalStringN(str, duration.remaining, STR_CONV_MODE_LEFT_ALIGN, 1);
-            StringCopy(str, COMPOUND_STRING(" turns"));
+            StringCopy(str, COMPOUND_STRING(" turnos"));
             break;
         case INFO_STOCKPILING:
         case INFO_TOXIC_SPIKES:
@@ -2729,7 +2729,7 @@ static void Detail_RefreshEffectsWindow(void)
             6, 2, 0, 0,
             sTextColor_BattleInfo_Default,
             TEXT_SKIP_DRAW,
-            COMPOUND_STRING("Active States and Effects")
+            COMPOUND_STRING("Estados y efectos activos")
         );
 
     if (sData->activeEffectsCount != 0)
@@ -2839,22 +2839,22 @@ static void Detail_SetDescriptionPlaceholder(enum BattleInfoLabels label)
     switch (label)
     {
     case INFO_ENCORE:
-        StringCopy(gStringVar1, COMPOUND_STRING("its last move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("su último movimiento"));
         break;
     case INFO_MOVE_DISABLED:
-        StringCopy(gStringVar1, COMPOUND_STRING("A move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Un movimiento"));
         break;
     case INFO_G_MAX_WILDFIRE:
-        StringCopy(gStringVar1, COMPOUND_STRING("Fire"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Fuego"));
         break;
     case INFO_G_MAX_VOLCALITH:
-        StringCopy(gStringVar1, COMPOUND_STRING("Rock"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Roca"));
         break;
     case INFO_G_MAX_VINE_LASH:
-        StringCopy(gStringVar1, COMPOUND_STRING("Grass"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Planta"));
         break;
     case INFO_G_MAX_CANNONADE:
-        StringCopy(gStringVar1, COMPOUND_STRING("Water"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Agua"));
         break;
     default:
         StringCopy(gStringVar1, COMPOUND_STRING(""));

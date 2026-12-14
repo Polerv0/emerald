@@ -3,7 +3,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_HIGHLY_APPEALING] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Quite the appealing move."),
+        .description = COMPOUND_STRING("Resulta muy llamativo."),
         #else
         .description = COMPOUND_STRING("Resulta muy llamativo."),
         #endif
@@ -143,7 +143,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_SHIFT_JUDGE_ATTENTION] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Makes audience expect\nlittle of other contestants."),
+        .description = COMPOUND_STRING("El público espera poco\nde los demás participantes."),
         #else
         .description = COMPOUND_STRING("Hace que el JUEZ deje de\nprestar atención al resto."),
         #endif
@@ -295,7 +295,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_QUALITY_DEPENDS_ON_TIMING] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Effectiveness varies\ndepending on when it is used."),
+        .description = COMPOUND_STRING("Su efecto varía según\nel momento en que se use."),
         #else
         .description = COMPOUND_STRING("El impacto que tenga varía\nsegún cuándo se use."),
         #endif
@@ -351,7 +351,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_NEXT_APPEAL_EARLIER] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Causes the user to move\nearlier on the next turn."),
+        .description = COMPOUND_STRING("El usuario actuará antes\nen el siguiente turno."),
         #else
         .description = COMPOUND_STRING("En la siguiente ronda, deja\nque te exhibas antes."),
         #endif
@@ -363,7 +363,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_NEXT_APPEAL_LATER] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Causes the user to move\nlater on the next turn."),
+        .description = COMPOUND_STRING("El usuario actuará después\nen el siguiente turno."),
         #else
         .description = COMPOUND_STRING("En la siguiente ronda, deja\nque te exhibas más tarde."),
         #endif

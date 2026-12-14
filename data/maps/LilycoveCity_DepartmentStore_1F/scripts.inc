@@ -168,16 +168,17 @@ LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn’t it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren’t possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn’t before.\p"
-	.string "I think it’s going to be exciting!$"
+	.string "La comunicación inalámbrica es\n"
+	.string "muy divertida, ¿verdad?\p"
+	.string "Creo que permite hacer cosas que\n"
+	.string "antes eran imposibles.\p"
+	.string "Por ejemplo, ahora puedes\n"
+	.string "intercambiar con más gente.\p"
+	.string "¡Va a ser emocionante!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+	.string "Quiero que todo el mundo sepa lo\n"
+	.string "divertida que es la comunicación\l"
+	.string "inalámbrica.$"
 

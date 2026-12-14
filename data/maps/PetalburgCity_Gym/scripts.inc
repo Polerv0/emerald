@@ -1530,8 +1530,7 @@ PetalburgCity_Gym_Text_EnterSpeedRoom:
 
 @ Unused
 PetalburgCity_Gym_Text_DoorAppearsLocked2:
-	.string "This door appears to be locked\n"
-	.string "right now…$"
+	.string "Parece que esta puerta está cerrada…$"
 
 PetalburgCity_Gym_Text_EnterAccuracyRoom:
 	.string "En el cartel pone: “SALA\n"

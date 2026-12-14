@@ -157,7 +157,7 @@ struct TrainerClass
 struct TypeInfo
 {
     u8 name[TYPE_NAME_LENGTH + 1];
-    u8 generic[17];
+    u8 generic[28]; // "un ataque de tipo Eléctrico" + EOS; cabe en gBattleTextBuff3
     u8 palette;
     u16 zMove;
     u16 maxMove;

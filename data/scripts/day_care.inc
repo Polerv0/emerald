@@ -309,8 +309,8 @@ Route117_Text_FriendlyWithOtherTrainersMon:
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "Si quieres recoger a tu POKéMON,\n"
+	.string "habla con mi mujer.$"
 
 Route117_Text_YourMonsAreDoingFine:
 	.string "¡Ah, eres tú! Tu {STR_VAR_1} y el\n"

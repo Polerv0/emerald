@@ -924,7 +924,7 @@ BattleFrontier_BattleTowerLobby_EventScript_ExitRules::
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom:
-	.string "I’ll direct you to your BATTLE ROOM now.$"
+	.string "Te acompañaré a la SALA DE COMBATE.$"
 
 BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting:
 	.string "Huy, qué pena…\p"
@@ -941,8 +941,9 @@ BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize:
-	.string "For beating seven TRAINERS in a row,\n"
-	.string "you have earned this fabulous prize!\p"
+	.string "Por vencer a siete ENTRENADORES\n"
+	.string "seguidos, ¡has ganado este\l"
+	.string "fabuloso premio!\p"
 	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
@@ -951,9 +952,10 @@ BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom:
-	.string "Oh, your BAG appears to be full.\p"
-	.string "Please make room in your BAG, then come\n"
-	.string "see me.$"
+	.string "Vaya, parece que tu MOCHILA\n"
+	.string "está llena.\p"
+	.string "Haz sitio en tu MOCHILA y vuelve\n"
+	.string "a hablar conmigo.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying:
 	.string "¡Gracias por participar!\p"
@@ -1038,21 +1040,19 @@ BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction:
-	.string "Welcome to the BATTLE TOWER\n"
-	.string "DOUBLE BATTLE CORNER!\p"
-	.string "Unfortunately, the BATTLE ROOMS\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "¡Te damos la bienvenida al RINCÓN\n"
+	.string "de COMBATES DOBLES de la TORRE!\p"
+	.string "Por desgracia, las SALAS DE COMBATE\n"
+	.string "aún están en obras.\p"
+	.string "Vuelve cuando hayan terminado.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction:
-	.string "Welcome to the BATTLE TOWER\n"
-	.string "MULTI BATTLE CORNER!\p"
-	.string "Unfortunately, the BATTLE ROOMS\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "¡Te damos la bienvenida al RINCÓN\n"
+	.string "de COMBATES MÚLTIPLES de la TORRE!\p"
+	.string "Por desgracia, las SALAS DE COMBATE\n"
+	.string "aún están en obras.\p"
+	.string "Vuelve cuando hayan terminado.$"
 
 BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge:
 	.string "Esperamos que vuelvas\n"
@@ -1092,7 +1092,7 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd:
-	.string "Please come see me when you are ready.$"
+	.string "Vuelve cuando estés preparado.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:

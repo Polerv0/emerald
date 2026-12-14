@@ -52,8 +52,8 @@ gText_AwaitingLinkup::
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
-	.string "Your progress must be saved before\n"
-	.string "linking. Is it okay to save?$"
+	.string "Hay que guardar la partida antes\n"
+	.string "de conectarse. ¿Quieres guardar?$"
 
 CableClub_Text_PleaseEnter:
 	.string "Adelante.$"
@@ -194,19 +194,19 @@ CableClub_Text_CanMixRecords::
 
 @ Unused
 CableClub_Text_GuideToVariousServices:
-	.string "A guide to the WIRELESS CLUB’s\n"
-	.string "various services.$"
+	.string "Guía de los servicios del\n"
+	.string "CLUB INALÁMBRICO.$"
 
 CableClub_Text_CancelSelectedItem::
 	.string "Cancelar la selección.$"
 
 @ Unused
 CableClub_Text_WhichBattleMode:
-	.string "Which battle mode would you like?$"
+	.string "¿Qué modo de combate quieres?$"
 
 @ Unused
 CableClub_Text_ReturnsToPreviousStep:
-	.string "Returns to the previous step.$"
+	.string "Vuelve al paso anterior.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
 	.string "Para usar el MACHACABAYAS,\n"
@@ -296,8 +296,8 @@ MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Are you leaving now?\n"
-	.string "Do come again!$"
+	.string "¿Ya te vas?\n"
+	.string "¡Vuelve cuando quieras!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
 	.string "Creo que no tienes POKéMON\n"
@@ -321,8 +321,8 @@ MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Could you retry this from the start\n"
-	.string "again, please?$"
+	.string "¿Puedes volver a intentarlo\n"
+	.string "desde el principio?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
 	.string "Ésta es la ZONA DIRECTA del CLUB\n"

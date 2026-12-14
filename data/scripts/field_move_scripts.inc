@@ -478,12 +478,12 @@ EventScript_EndRockClimb::
 	end
 
 Text_WantToRockClimb:
-	.string "The cliff is steep.\n"
-	.string "Would you like to use Rock Climb?$"
+	.string "El acantilado es muy escarpado.\n"
+	.string "¿Quieres usar TREPARROCAS?$"
 
 Text_MonUsedRockClimb:
 	.string "{STR_VAR_1} used Rock Climb!$"
 
 Text_CantRockClimb:
-	.string "The cliff is steep.\n"
-	.string "A Pokémon may be able to climb it.$"
+	.string "El acantilado es muy escarpado.\n"
+	.string "Un POKéMON podría escalarlo.$"

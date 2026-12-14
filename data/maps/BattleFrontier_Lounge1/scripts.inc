@@ -232,9 +232,9 @@ BattleFrontier_Lounge1_Text_NoTimeForMyAdvice:
 
 @ Unused
 BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending:
-	.string "Yes, what is it now?\p"
-	.string "I have business that needs tending!\n"
-	.string "Save it for next time!$"
+	.string "¿Y ahora qué pasa?\p"
+	.string "¡Tengo asuntos que atender!\n"
+	.string "¡Déjalo para la próxima vez!$"
 
 BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
 	.string "Mmm… ¿Te intrigan las habilidades\n"

@@ -1,6 +1,7 @@
 MoveRelearner_Text_WouldLearnNewMoves:
-	.string "Hi, I'm the Move Relearner.\n"
-	.string "Would you like to learn new moves?$"
+	.string "Hola, soy el Recordador de\n"
+	.string "movimientos. ¿Quieres aprender\l"
+	.string "movimientos nuevos?$"
 
 MoveRelearner_Text_LevelUpMoves:
 	.string "Level Up Moves$"
@@ -18,7 +19,7 @@ MoveRelearner_Text_SeeYa:
 	.string "See ya!$"
 
 MoveRelearner_Text_AnythingElse:
-	.string "Is there anything else I may do for you?$"
+	.string "¿Puedo hacer algo más por ti?$"
 
 MoveRelearner_Text_ChoosePkmn:
 	.string "Please choose your Pokémon.$"
@@ -27,13 +28,14 @@ MoveRelearner_Text_HaveNoPkmn:
 	.string "You have no Pokémon.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Sorry…\n"
-	.string "But an Egg can't learn moves.$"
+	.string "Lo siento…\n"
+	.string "Un HUEVO no puede aprender\n"
+	.string "movimientos.$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+	.string "Lo siento…\p"
+	.string "Parece que no hay ningún movimiento\n"
+	.string "que pueda enseñarle a ese POKéMON.$"
 
 MoveRelearner_Text_LevelUpMoveLWR::
 	.string "level up move$"
@@ -54,5 +56,5 @@ MoveRelearner_Text_WhichXmoveShouldTeach:
 	.string "Which {STR_VAR_3} should I teach?$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "Thank you for using our services.\n"
-	.string "Please come again!$"
+	.string "Gracias por usar nuestros servicios.\n"
+	.string "¡Vuelve cuando quieras!$"

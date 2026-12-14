@@ -293,8 +293,8 @@ PlayersHouse_2F_Text_Notebook:
 	.string "Las demás páginas están en blanco…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER} miró con atención el\n"
+	.string "mapa de la región de {REGION}.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
 	.string "Es una consola Nintendo GameCube.\p"

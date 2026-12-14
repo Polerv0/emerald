@@ -36,21 +36,21 @@ gText_PlayerFoundItems::
 	.string "{PLAYER} encontró {STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PutCoinsAwayInCoinCase::
-	.string "{PLAYER} put the COINS away in\n"
-	.string "the COIN CASE.$"
+	.string "{PLAYER} puso las FICHAS\n"
+	.string "en el MONEDERO.$"
 
 gText_FoundXCoins::
-	.string "{PLAYER} found\n"
+	.string "¡{PLAYER} encontró\n"
 	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_FoundXItems::
-	.string "{PLAYER} found\n"
-	.string "{STR_VAR_1} {STR_VAR_2}(s)!$"
+	.string "{PLAYER} encontró estas unidades\n"
+	.string "de {STR_VAR_2}: ¡{STR_VAR_1}!$"
 
 gText_CoinCaseIsFull::
-	.string "Too bad!\n"
-	.string "The COIN CASE is full…$"
+	.string "¡Vaya!\n"
+	.string "¡Tienes el MONEDERO lleno!...$"
 
 gText_NothingToPutThemIn::
-	.string "Too bad!\n"
-	.string "There's nothing to put them in…$"
+	.string "¡Vaya!\n"
+	.string "¡No tienes MONEDERO!...$"

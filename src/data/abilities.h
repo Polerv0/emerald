@@ -12,7 +12,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STENCH] =
     {
         .name = _("Hedor"),
-        .description = COMPOUND_STRING("Moves may cause flinching."),
+        .description = COMPOUND_STRING("Aleja a Pokémon salvajes."),
         .aiRating = 1,
     },
 
@@ -80,7 +80,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_VOLT_ABSORB] =
     {
         .name = _("Absorbe electr."),
-        .description = COMPOUND_STRING("Restores if hit by Electric."),
+        .description = COMPOUND_STRING("Cambia electricidad por PS."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -88,7 +88,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WATER_ABSORB] =
     {
         .name = _("Absorbe agua"),
-        .description = COMPOUND_STRING("Restores HP if hit by Water."),
+        .description = COMPOUND_STRING("Convierte agua en PS."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -116,14 +116,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_COMPOUND_EYES] =
     {
         .name = _("Ojo compuesto"),
-        .description = COMPOUND_STRING("Boosts accuracy."),
+        .description = COMPOUND_STRING("Aumenta la precisión."),
         .aiRating = 7,
     },
 
     [ABILITY_INSOMNIA] =
     {
         .name = _("Insomnio"),
-        .description = COMPOUND_STRING("Prevents sleep."),
+        .description = COMPOUND_STRING("Evita el quedarse dormido."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -131,14 +131,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_COLOR_CHANGE] =
     {
         .name = _("Cambio color"),
-        .description = COMPOUND_STRING("Changes type to foe's move."),
+        .description = COMPOUND_STRING("Cambia tipo al ataque rival."),
         .aiRating = 2,
     },
 
     [ABILITY_IMMUNITY] =
     {
         .name = _("Inmunidad"),
-        .description = COMPOUND_STRING("Prevents poisoning."),
+        .description = COMPOUND_STRING("Evita el envenenamiento."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -162,7 +162,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_OWN_TEMPO] =
     {
         .name = _("Ritmo propio"),
-        .description = COMPOUND_STRING("Prevents confusion."),
+        .description = COMPOUND_STRING("Evita la confusión."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -170,7 +170,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SUCTION_CUPS] =
     {
         .name = _("Ventosas"),
-        .description = COMPOUND_STRING("Can't be forced to switch."),
+        .description = COMPOUND_STRING("Fija el cuerpo con firmeza."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -178,21 +178,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_INTIMIDATE] =
     {
         .name = _("Intimidación"),
-        .description = COMPOUND_STRING("Lowers foes' Atk on entry."),
+        .description = COMPOUND_STRING("Baja el ataque del rival."),
         .aiRating = 7,
     },
 
     [ABILITY_SHADOW_TAG] =
     {
         .name = _("Sombra trampa"),
-        .description = COMPOUND_STRING("Prevents the foes' escape."),
+        .description = COMPOUND_STRING("Evita que el enemigo huya."),
         .aiRating = 10,
     },
 
     [ABILITY_ROUGH_SKIN] =
     {
         .name = _("Piel tosca"),
-        .description = COMPOUND_STRING("Damages foe on contact."),
+        .description = COMPOUND_STRING("Hiere al tacto."),
         .aiRating = 6,
     },
 
@@ -217,7 +217,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EFFECT_SPORE] =
     {
         .name = _("Efecto espora"),
-        .description = COMPOUND_STRING("Contact may psn/slp/par."),
+        .description = COMPOUND_STRING("Deja esporas al contacto."),
         .aiRating = 4,
     },
 
@@ -231,7 +231,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_CLEAR_BODY] =
     {
         .name = _("Cuerpo puro"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .description = COMPOUND_STRING("Evita bajón de estadísticas."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -266,14 +266,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SWIFT_SWIM] =
     {
         .name = _("Nado rápido"),
-        .description = COMPOUND_STRING("Boosts Speed in rain."),
+        .description = COMPOUND_STRING("Con lluvia, sube velocidad."),
         .aiRating = 6,
     },
 
     [ABILITY_CHLOROPHYLL] =
     {
         .name = _("Clorofila"),
-        .description = COMPOUND_STRING("Boosts Speed in sunlight."),
+        .description = COMPOUND_STRING("Con Sol, sube la velocidad."),
         .aiRating = 6,
     },
 
@@ -293,7 +293,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TRACE] =
     {
         .name = _("Rastro"),
-        .description = COMPOUND_STRING("Copies a foe's Ability."),
+        .description = COMPOUND_STRING("Copia habilidad especial."),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE, //B_UPDATED_ABILITY_DATA >= GEN_4
@@ -309,14 +309,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_POISON_POINT] =
     {
         .name = _("Punto tóxico"),
-        .description = COMPOUND_STRING("May poison foe on contact."),
+        .description = COMPOUND_STRING("Envenena al contacto."),
         .aiRating = 4,
     },
 
     [ABILITY_INNER_FOCUS] =
     {
         .name = _("Foco interno"),
-        .description = COMPOUND_STRING("Prevents flinching."),
+        .description = COMPOUND_STRING("Evita el retroceso."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -337,7 +337,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WATER_VEIL] =
     {
         .name = _("Velo agua"),
-        .description = COMPOUND_STRING("Prevents burns."),
+        .description = COMPOUND_STRING("Evita las quemaduras."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -374,14 +374,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PRESSURE] =
     {
         .name = _("Presión"),
-        .description = COMPOUND_STRING("Raises foe's PP usage."),
+        .description = COMPOUND_STRING("Baja los PP del enemigo."),
         .aiRating = 5,
     },
 
     [ABILITY_THICK_FAT] =
     {
         .name = _("Sebo"),
-        .description = COMPOUND_STRING("Halves Fire and Ice damage."),
+        .description = COMPOUND_STRING("Protege del frío y calor."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -396,7 +396,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FLAME_BODY] =
     {
         .name = _("Cuerpo llama"),
-        .description = COMPOUND_STRING("May burn foe on contact."),
+        .description = COMPOUND_STRING("Quema al contacto."),
         .aiRating = 4,
     },
 
@@ -410,7 +410,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_KEEN_EYE] =
     {
         .name = _("Vista lince"),
-        .description = COMPOUND_STRING("Accuracy can't be lowered."),
+        .description = COMPOUND_STRING("Evita que baje precisión."),
         .aiRating = 1,
         .breakable = TRUE,
     },
@@ -418,7 +418,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HYPER_CUTTER] =
     {
         .name = _("Corte fuerte"),
-        .description = COMPOUND_STRING("Attack can't be lowered."),
+        .description = COMPOUND_STRING("Evita que baje el ataque."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -441,7 +441,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_HUSTLE] =
     {
         .name = _("Entusiasmo"),
-        .description = COMPOUND_STRING("Trades accuracy for power."),
+        .description = COMPOUND_STRING("Cambia precisión por ataque."),
         .aiRating = 7,
     },
 
@@ -479,7 +479,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FORECAST] =
     {
         .name = _("Predicción"),
-        .description = COMPOUND_STRING("Changes with the weather."),
+        .description = COMPOUND_STRING("Cambia con el clima."),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeTraced = B_UPDATED_ABILITY_DATA >= GEN_4,
@@ -489,7 +489,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STICKY_HOLD] =
     {
         .name = _("Viscosidad"),
-        .description = COMPOUND_STRING("Held item can't be removed."),
+        .description = COMPOUND_STRING("Evita el robo de objetos."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -504,7 +504,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GUTS] =
     {
         .name = _("Agallas"),
-        .description = COMPOUND_STRING("Boosts Attack if statused."),
+        .description = COMPOUND_STRING("Sube el ataque si sufre."),
         .aiRating = 6,
     },
 
@@ -554,7 +554,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ROCK_HEAD] =
     {
         .name = _("Cabeza roca"),
-        .description = COMPOUND_STRING("Prevents recoil damage."),
+        .description = COMPOUND_STRING("Evita volver a ser golpeado."),
         .aiRating = 5,
     },
 
@@ -568,14 +568,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ARENA_TRAP] =
     {
         .name = _("Trampa arena"),
-        .description = COMPOUND_STRING("Prevents foes from fleeing."),
+        .description = COMPOUND_STRING("Evita la huida."),
         .aiRating = 9,
     },
 
     [ABILITY_VITAL_SPIRIT] =
     {
         .name = _("Espíritu vital"),
-        .description = COMPOUND_STRING("Prevents sleep."),
+        .description = COMPOUND_STRING("Evita quedarse dormido."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -583,7 +583,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WHITE_SMOKE] =
     {
         .name = _("Humo blanco"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .description = COMPOUND_STRING("Evita que baje la habilidad."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -613,7 +613,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TANGLED_FEET] =
     {
         .name = _("Tumbos"),
-        .description = COMPOUND_STRING("Boosts evasion if confused."),
+        .description = COMPOUND_STRING("Sube evasión si está confundido."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -665,7 +665,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ANGER_POINT] =
     {
         .name = _("Irascible"),
-        .description = COMPOUND_STRING("Maxes Attack when crit."),
+        .description = COMPOUND_STRING("Golpe crítico sube ataque."),
         .aiRating = 4,
     },
 
@@ -703,7 +703,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_DOWNLOAD] =
     {
         .name = _("Descarga"),
-        .description = COMPOUND_STRING("Ups offense based on foe."),
+        .description = COMPOUND_STRING("Ajusta ataque favorablemente."),
         .aiRating = 7,
     },
 
@@ -717,7 +717,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_POISON_HEAL] =
     {
         .name = _("Antídoto"),
-        .description = COMPOUND_STRING("Restores HP if poisoned."),
+        .description = COMPOUND_STRING("Recupera PS con veneno."),
         .aiRating = 8,
     },
 
@@ -752,7 +752,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_QUICK_FEET] =
     {
         .name = _("Pies rápidos"),
-        .description = COMPOUND_STRING("Boosts Speed if statused."),
+        .description = COMPOUND_STRING("Sube velocidad con estado."),
         .aiRating = 5,
     },
 
@@ -787,7 +787,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STALL] =
     {
         .name = _("Rezagado"),
-        .description = COMPOUND_STRING("Always last to use moves."),
+        .description = COMPOUND_STRING("Ejecuta ataques el último."),
         .aiRating = -1,
     },
 
@@ -823,14 +823,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SUPER_LUCK] =
     {
         .name = _("Afortunado"),
-        .description = COMPOUND_STRING("Raises critical-hit ratio."),
+        .description = COMPOUND_STRING("Los críticos aciertan más."),
         .aiRating = 3,
     },
 
     [ABILITY_AFTERMATH] =
     {
         .name = _("Detonación"),
-        .description = COMPOUND_STRING("Fainting damages the foe."),
+        .description = COMPOUND_STRING("Ser vencido daña al rival."),
         .aiRating = 5,
     },
 
@@ -844,7 +844,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FOREWARN] =
     {
         .name = _("Alerta"),
-        .description = COMPOUND_STRING("Determines a foe's move."),
+        .description = COMPOUND_STRING("Dice ataque rival fuerte."),
         .aiRating = 2,
     },
 
@@ -874,7 +874,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SLOW_START] =
     {
         .name = _("Inicio lento"),
-        .description = COMPOUND_STRING("Takes 5 turns to get going."),
+        .description = COMPOUND_STRING("Tarda poco en prepararse."),
         .aiRating = -2,
     },
 
@@ -941,7 +941,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FRISK] =
     {
         .name = _("Cacheo"),
-        .description = COMPOUND_STRING("Checks a foe's held item."),
+        .description = COMPOUND_STRING("Puede ver el objeto rival."),
         .aiRating = 3,
     },
 
@@ -985,14 +985,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PICKPOCKET] =
     {
         .name = _("Hurto"),
-        .description = COMPOUND_STRING("Steals foe's item if hit."),
+        .description = COMPOUND_STRING("Roba el objeto al rival."),
         .aiRating = 3,
     },
 
     [ABILITY_SHEER_FORCE] =
     {
         .name = _("Potencia bruta"),
-        .description = COMPOUND_STRING("Trades effects for power."),
+        .description = COMPOUND_STRING("Cambia efecto por potencia."),
         .aiRating = 8,
     },
 
@@ -1007,7 +1007,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_UNNERVE] =
     {
         .name = _("Nerviosismo"),
-        .description = COMPOUND_STRING("Foes can't eat Berries."),
+        .description = COMPOUND_STRING("Rival no puede comer baya."),
         .aiRating = 3,
     },
 
@@ -1028,7 +1028,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_CURSED_BODY] =
     {
         .name = _("Cuerpo maldito"),
-        .description = COMPOUND_STRING("Contact may disable move."),
+        .description = COMPOUND_STRING("Anula ataques al contacto."),
         .aiRating = 4,
     },
 
@@ -1042,7 +1042,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FRIEND_GUARD] =
     {
         .name = _("Compiescolta"),
-        .description = COMPOUND_STRING("Reduces damage to allies."),
+        .description = COMPOUND_STRING("Reduce el daño a aliados."),
         .aiRating = 0,
         .breakable = TRUE,
     },
@@ -1050,7 +1050,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_WEAK_ARMOR] =
     {
         .name = _("Armadura frágil"),
-        .description = COMPOUND_STRING("Hits change Def and Speed."),
+        .description = COMPOUND_STRING("Sube velocidad si sufre daño físico."),
         .aiRating = 2,
     },
 
@@ -1081,14 +1081,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TOXIC_BOOST] =
     {
         .name = _("Ímpetu tóxico"),
-        .description = COMPOUND_STRING("Boosts Attack if poisoned."),
+        .description = COMPOUND_STRING("Sube ataque si es envenenado."),
         .aiRating = 6,
     },
 
     [ABILITY_FLARE_BOOST] =
     {
         .name = _("Ímpetu ardiente"),
-        .description = COMPOUND_STRING("Boosts Sp. Atk if burned."),
+        .description = COMPOUND_STRING("Sube ataque si está quemado."),
         .aiRating = 5,
     },
 
@@ -1130,21 +1130,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_POISON_TOUCH] =
     {
         .name = _("Toque tóxico"),
-        .description = COMPOUND_STRING("Contact moves may poison."),
+        .description = COMPOUND_STRING("Envenena al contacto."),
         .aiRating = 4,
     },
 
     [ABILITY_REGENERATOR] =
     {
         .name = _("Regeneración"),
-        .description = COMPOUND_STRING("Restores HP upon switch."),
+        .description = COMPOUND_STRING("Cura al cambio."),
         .aiRating = 8,
     },
 
     [ABILITY_BIG_PECKS] =
     {
         .name = _("Sacapecho"),
-        .description = COMPOUND_STRING("Defense can't be lowered."),
+        .description = COMPOUND_STRING("Impide bajón de defensa."),
         .aiRating = 1,
         .breakable = TRUE,
     },
@@ -1167,7 +1167,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ANALYTIC] =
     {
         .name = _("Cálculo final"),
-        .description = COMPOUND_STRING("Boosts power if last to act."),
+        .description = COMPOUND_STRING("Ser último sube potencia."),
         .aiRating = 5,
     },
 
@@ -1184,7 +1184,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_IMPOSTER] =
     {
         .name = _("Impostor"),
-        .description = COMPOUND_STRING("Transforms into the foe."),
+        .description = COMPOUND_STRING("Se transforma en el rival."),
         .aiRating = 9,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE,
@@ -1207,7 +1207,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MOXIE] =
     {
         .name = _("Autoestima"),
-        .description = COMPOUND_STRING("Raises Attack after KOs."),
+        .description = COMPOUND_STRING("Debilitar sube el ataque."),
         .aiRating = 7,
     },
 
@@ -1221,7 +1221,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_RATTLED] =
     {
         .name = _("Cobardía"),
-        .description = COMPOUND_STRING("Raises Speed when scared."),
+        .description = COMPOUND_STRING("Sube velocidad con susto."),
         .aiRating = 3,
     },
 
@@ -1258,7 +1258,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_IRON_BARBS] =
     {
         .name = _("Punta acero"),
-        .description = COMPOUND_STRING("Damages foe on contact."),
+        .description = COMPOUND_STRING("Hiere al contacto."),
         .aiRating = 6,
     },
 
@@ -1278,7 +1278,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_VICTORY_STAR] =
     {
         .name = _("Tinovictoria"),
-        .description = COMPOUND_STRING("Boosts allies' accuracy."),
+        .description = COMPOUND_STRING("Sube precisión del equipo."),
         .aiRating = 6,
     },
 
@@ -1299,7 +1299,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_AROMA_VEIL] =
     {
         .name = _("Velo aroma"),
-        .description = COMPOUND_STRING("Allies can't be move-bound."),
+        .description = COMPOUND_STRING("Previene límite de ataques."),
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -1307,7 +1307,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_FLOWER_VEIL] =
     {
         .name = _("Velo flor"),
-        .description = COMPOUND_STRING("Mist for Grass-type allies."),
+        .description = COMPOUND_STRING("Protege al tipo Planta."),
         .aiRating = 0,
         .breakable = TRUE,
     },
@@ -1322,7 +1322,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PROTEAN] =
     {
         .name = _("Mutatipo"),
-        .description = COMPOUND_STRING("Changes type to used move."),
+        .description = COMPOUND_STRING("Cambia tipo al ataque usado."),
         .aiRating = 8,
     },
 
@@ -1337,14 +1337,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MAGICIAN] =
     {
         .name = _("Mago"),
-        .description = COMPOUND_STRING("Steals the foe's held item."),
+        .description = COMPOUND_STRING("Roba objeto rival."),
         .aiRating = 3,
     },
 
     [ABILITY_BULLETPROOF] =
     {
         .name = _("Antibalas"),
-        .description = COMPOUND_STRING("Blocks ball and bomb moves."),
+        .description = COMPOUND_STRING("Evita algunos proyectiles."),
         .breakable = TRUE,
         .aiRating = 7,
     },
@@ -1359,7 +1359,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STRONG_JAW] =
     {
         .name = _("Mandíbula fuerte"),
-        .description = COMPOUND_STRING("Boosts biting moves."),
+        .description = COMPOUND_STRING("Potencia mordiscos."),
         .aiRating = 6,
     },
 
@@ -1373,7 +1373,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SWEET_VEIL] =
     {
         .name = _("Velo dulce"),
-        .description = COMPOUND_STRING("Protects allies from sleep."),
+        .description = COMPOUND_STRING("Previene sueño de equipo."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -1416,7 +1416,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SYMBIOSIS] =
     {
         .name = _("Simbiosis"),
-        .description = COMPOUND_STRING("Passes held item to ally."),
+        .description = COMPOUND_STRING("Pasa objeto a aliado."),
         .aiRating = 0,
     },
 
@@ -1437,7 +1437,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GOOEY] =
     {
         .name = _("Baba"),
-        .description = COMPOUND_STRING("Contact lowers foe's Speed."),
+        .description = COMPOUND_STRING("Baja velocidad al contacto."),
         .aiRating = 5,
     },
 
@@ -1503,7 +1503,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STAMINA] =
     {
         .name = _("Firmeza"),
-        .description = COMPOUND_STRING("Raises Defense when hit."),
+        .description = COMPOUND_STRING("Sube defensa con cada golpe."),
         .aiRating = 6,
     },
 
@@ -1551,14 +1551,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_STAKEOUT] =
     {
         .name = _("Vigilante"),
-        .description = COMPOUND_STRING("Stronger on foe's switch in."),
+        .description = COMPOUND_STRING("Duplica daño si cambian."),
         .aiRating = 6,
     },
 
     [ABILITY_WATER_BUBBLE] =
     {
         .name = _("Pompa"),
-        .description = COMPOUND_STRING("Guards from Fire and burns."),
+        .description = COMPOUND_STRING("Protege de Fuego y quemaduras."),
         .aiRating = 8,
         .breakable = TRUE,
     },
@@ -1573,7 +1573,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_BERSERK] =
     {
         .name = _("Cólera"),
-        .description = COMPOUND_STRING("Boosts Sp. Atk at half HP."),
+        .description = COMPOUND_STRING("Sube ataque especial si pocos PS."),
         .aiRating = 5,
     },
 
@@ -1709,21 +1709,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_INNARDS_OUT] =
     {
         .name = _("Revés"),
-        .description = COMPOUND_STRING("Damages the foe if KO'd."),
+        .description = COMPOUND_STRING("Hiere al agresor al KO."),
         .aiRating = 5,
     },
 
     [ABILITY_DANCER] =
     {
         .name = _("Pareja de baile"),
-        .description = COMPOUND_STRING("Dances along with others."),
+        .description = COMPOUND_STRING("Copia bailes."),
         .aiRating = 5,
     },
 
     [ABILITY_BATTERY] =
     {
         .name = _("Batería"),
-        .description = COMPOUND_STRING("Boosts ally's Sp. Atk."),
+        .description = COMPOUND_STRING("Sube ataque especial aliado."),
         .aiRating = 0,
     },
 
@@ -1753,7 +1753,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TANGLING_HAIR] =
     {
         .name = _("Rizos rebeldes"),
-        .description = COMPOUND_STRING("Contact lowers foe's Speed."),
+        .description = COMPOUND_STRING("Baja velococidad al contacto."),
         .aiRating = 5,
     },
 
@@ -1778,7 +1778,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_BEAST_BOOST] =
     {
         .name = _("Ultraimpulso"),
-        .description = COMPOUND_STRING("Raises best stat after KOs."),
+        .description = COMPOUND_STRING("KO sube mejor estadística."),
         .aiRating = 7,
     },
 
@@ -1798,35 +1798,35 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ELECTRIC_SURGE] =
     {
         .name = _("Electrogénesis"),
-        .description = COMPOUND_STRING("Makes the field electrified."),
+        .description = COMPOUND_STRING("Pone Campo Eléctrico."),
         .aiRating = 8,
     },
 
     [ABILITY_PSYCHIC_SURGE] =
     {
         .name = _("Psicogénesis"),
-        .description = COMPOUND_STRING("Makes the field weird."),
+        .description = COMPOUND_STRING("Pone Campo Psíquico."),
         .aiRating = 8,
     },
 
     [ABILITY_MISTY_SURGE] =
     {
         .name = _("Nebulogénesis"),
-        .description = COMPOUND_STRING("Makes the field misty."),
+        .description = COMPOUND_STRING("Pone Campo de Niebla."),
         .aiRating = 8,
     },
 
     [ABILITY_GRASSY_SURGE] =
     {
         .name = _("Herbogénesis"),
-        .description = COMPOUND_STRING("Makes the field grassy."),
+        .description = COMPOUND_STRING("Pone Campo de Hierba."),
         .aiRating = 8,
     },
 
     [ABILITY_FULL_METAL_BODY] =
     {
         .name = _("Guardia metálica"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .description = COMPOUND_STRING("Previene reducción de estadísticas."),
         .aiRating = 4,
     },
 
@@ -1878,7 +1878,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_LIBERO] =
     {
         .name = _("Líbero"),
-        .description = COMPOUND_STRING("Changes type to used move."),
+        .description = COMPOUND_STRING("Cambia tipo al ataque usado."),
     },
 
     [ABILITY_BALL_FETCH] =
@@ -1891,7 +1891,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_COTTON_DOWN] =
     {
         .name = _("Pelusa"),
-        .description = COMPOUND_STRING("Lowers others' Speed if hit."),
+        .description = COMPOUND_STRING("Baja velocidad al contacto."),
         .aiRating = 3,
     },
 
@@ -1913,7 +1913,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GULP_MISSILE] =
     {
         .name = _("Tragamisil"),
-        .description = COMPOUND_STRING("Spits when hit after Dive."),
+        .description = COMPOUND_STRING("Escupe presa si es golpeado."),
         .aiRating = 3,
         .cantBeSwapped = B_UPDATED_ABILITY_DATA < GEN_9,
         .cantBeCopied = B_UPDATED_ABILITY_DATA < GEN_9,
@@ -1940,7 +1940,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PUNK_ROCK] =
     {
         .name = _("Punk rock"),
-        .description = COMPOUND_STRING("Boosts and resists sound."),
+        .description = COMPOUND_STRING("Sube y resiste sonido."),
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -2033,7 +2033,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GORILLA_TACTICS] =
     {
         .name = _("Monotema"),
-        .description = COMPOUND_STRING("Ups Attack and locks move."),
+        .description = COMPOUND_STRING("Sube ataque pero solo 1 movimiento."),
         .aiRating = 4,
     },
 
@@ -2051,7 +2051,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PASTEL_VEIL] =
     {
         .name = _("Velo Pastel"),
-        .description = COMPOUND_STRING("Allies can't be poisoned."),
+        .description = COMPOUND_STRING("Protege equipo del veneno."),
         .aiRating = 4,
         .breakable = TRUE,
     },
@@ -2105,21 +2105,21 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_CHILLING_NEIGH] =
     {
         .name = _("Relincho blanco"),
-        .description = COMPOUND_STRING("Raises Attack after KOs."),
+        .description = COMPOUND_STRING("KOs suben ataque."),
         .aiRating = 7,
     },
 
     [ABILITY_GRIM_NEIGH] =
     {
         .name = _("Relincho negro"),
-        .description = COMPOUND_STRING("Raises Sp. Atk after KOs."),
+        .description = COMPOUND_STRING("KOs suben ataque especial."),
         .aiRating = 7,
     },
 
     [ABILITY_AS_ONE_ICE_RIDER] =
     {
         .name = _("Unidad ecuestre"),
-        .description = COMPOUND_STRING("Unnerve and Chilling Neigh."),
+        .description = COMPOUND_STRING("Nerviosismo + Relincho negro."),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2131,7 +2131,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_AS_ONE_SHADOW_RIDER] =
     {
         .name = _("Unidad ecuestre"),
-        .description = COMPOUND_STRING("Unnerve and Grim Neigh."),
+        .description = COMPOUND_STRING("Nerviosismo + Relincho blanco."),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2172,7 +2172,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_PURIFYING_SALT] =
     {
         .name = _("Sal purificadora"),
-        .description = COMPOUND_STRING("Guards from status & Ghost."),
+        .description = COMPOUND_STRING("Protección de sales puras."),
         .aiRating = 6,
         .breakable = TRUE,
     },
@@ -2196,7 +2196,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GUARD_DOG] =
     {
         .name = _("Perro guardián"),
-        .description = COMPOUND_STRING("Raises Atk if intimidated."),
+        .description = COMPOUND_STRING("Imposible de intimidar."),
         .aiRating = 5,
         .breakable = TRUE,
     },
@@ -2231,7 +2231,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_COMMANDER] =
     {
         .name = _("Comandar"),
-        .description = COMPOUND_STRING("Commands from ally Dondozo."),
+        .description = COMPOUND_STRING("Da órdenes a Dondozo."),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2241,7 +2241,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ELECTROMORPHOSIS] =
     {
         .name = _("Dinamo"),
-        .description = COMPOUND_STRING("Becomes charged when hit."),
+        .description = COMPOUND_STRING("Se recarga al contacto."),
         .aiRating = 5,
     },
 
@@ -2270,7 +2270,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_GOOD_AS_GOLD] =
     {
         .name = _("Cuerpo áureo"),
-        .description = COMPOUND_STRING("Immunity to status moves."),
+        .description = COMPOUND_STRING("Evita movimientos de estado."),
         .aiRating = 8,
         .breakable = TRUE,
     },
@@ -2310,7 +2310,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ORICHALCUM_PULSE] =
     {
         .name = _("Latido oricalco"),
-        .description = COMPOUND_STRING("Summons sun and ups Atk."),
+        .description = COMPOUND_STRING("Invoca el Sol en combate."),
         .aiRating = 8,
     },
 
@@ -2324,7 +2324,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_OPPORTUNIST] =
     {
         .name = _("Oportunista"),
-        .description = COMPOUND_STRING("Copies a foe's stat boost."),
+        .description = COMPOUND_STRING("Copia cambios de estadísticas rivales."),
         .aiRating = 5,
     },
 
@@ -2374,7 +2374,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EARTH_EATER] =
     {
         .name = _("Geofagia"),
-        .description = COMPOUND_STRING("Restores if hit by Ground."),
+        .description = COMPOUND_STRING("Come Tierra para curarse."),
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -2382,14 +2382,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MYCELIUM_MIGHT] =
     {
         .name = _("Poder fúngico"),
-        .description = COMPOUND_STRING("Status moves can't fail."),
+        .description = COMPOUND_STRING("Movimientos de estado no fallan."),
         .aiRating = 2,
     },
 
     [ABILITY_HOSPITALITY] =
     {
         .name = _("Hospitalidad"),
-        .description = COMPOUND_STRING("Restores ally's HP on entry."),
+        .description = COMPOUND_STRING("Recupera PS de aliados."),
         .aiRating = 5,
     },
 
@@ -2448,14 +2448,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TOXIC_CHAIN] =
     {
         .name = _("Cadena tóxica"),
-        .description = COMPOUND_STRING("Attacks may badly poison."),
+        .description = COMPOUND_STRING("Ataques pueden envenenar."),
         .aiRating = 8,
     },
 
     [ABILITY_SUPERSWEET_SYRUP] =
     {
         .name = _("Néctar dulce"),
-        .description = COMPOUND_STRING("Lowers foes' evasion once."),
+        .description = COMPOUND_STRING("Baja la evasion rival."),
         .aiRating = 5,
     },
 
@@ -2486,7 +2486,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_TERAFORM_ZERO] =
     {
         .name = _("Teraformación 0"),
-        .description = COMPOUND_STRING("Zeroes weather and terrain."),
+        .description = COMPOUND_STRING("Elimina clima y terreno."),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2518,7 +2518,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_EELEVATE] =
     {
         .name = _("Eelevate"),
-        .description = COMPOUND_STRING("Levitate and Beast Boost."),
+        .description = COMPOUND_STRING("Levitación y Ultraimpulso."),
     },
 
     [ABILITY_314] =
@@ -2548,13 +2548,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SPICY_SPRAY] =
     {
         .name = _("Spicy Spray"),
-        .description = COMPOUND_STRING("Burns the foe when damaged."),
+        .description = COMPOUND_STRING("Quema al rival que le dañe."),
     },
 
     [ABILITY_AURA_GUARD] =
     {
         .name = _("Aura Guard"),
-        .description = COMPOUND_STRING("Halves damage from contact."),
+        .description = COMPOUND_STRING("Mitad de daño por contacto."),
     },
 
     [ABILITY_SPECIAL_ORDER] =

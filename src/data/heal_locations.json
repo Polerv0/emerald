@@ -429,6 +429,14 @@
       "y": 32,
       "respawn_map": "MAP_KANTO_FUCHSIA_CITY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_KANTO_FUCHSIA_CITY_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_CINNABAR_ISLAND",
+      "map": "MAP_KANTO_CINNABAR_ISLAND",
+      "x": 14,
+      "y": 12,
+      "respawn_map": "MAP_KANTO_CINNABAR_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_CINNABAR_ISLAND_POKEMON_CENTER_1F_NURSE"
     }
   ]
 }

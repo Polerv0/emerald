@@ -19941,4 +19941,405 @@ Nature: Modest
 - Earth Power
 - Stealth Rock
 
+=== TRAINER_KANTO_TONY ===
+Name: TONY
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Starmie
+Level: 68
+
+Kingdra
+Level: 69
+
+Cloyster
+Level: 68
+
+=== TRAINER_KANTO_DOUGLAS ===
+Name: DOUGLAS
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Golduck
+Level: 68
+
+Poliwrath
+Level: 69
+
+Seaking
+Level: 68
+
+=== TRAINER_KANTO_AXLE ===
+Name: AXLE
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Tentacruel
+Level: 68
+
+Kingler
+Level: 69
+
+Dewgong
+Level: 68
+
+=== TRAINER_KANTO_CONNIE ===
+Name: CONNIE
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Milotic
+Level: 69
+
+Vaporeon
+Level: 70
+
+Lapras
+Level: 69
+
+=== TRAINER_KANTO_MELISSA ===
+Name: MELISSA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Seaking
+Level: 69
+
+Starmie
+Level: 70
+
+Azumarill
+Level: 69
+
+=== TRAINER_KANTO_DEAN ===
+Name: DEAN
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 69
+
+Kingdra
+Level: 70
+
+Tentacruel
+Level: 69
+
+=== TRAINER_KANTO_BARRY ===
+Name: BARRY
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Cloyster
+Level: 70
+
+Slowbro
+Level: 71
+
+Walrein
+Level: 70
+
+=== TRAINER_KANTO_TIFFANY ===
+Name: TIFFANY
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Dewgong
+Level: 70
+
+Lapras
+Level: 71
+
+Cloyster
+Level: 70
+
+=== TRAINER_KANTO_RONALD ===
+Name: RONALD
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 70
+
+Seaking
+Level: 71
+
+Octillery
+Level: 70
+
+=== TRAINER_KANTO_SPENCER ===
+Name: SPENCER
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Tentacruel
+Level: 70
+
+Golduck
+Level: 71
+
+Floatzel
+Level: 70
+
+=== TRAINER_KANTO_LIL ===
+Name: LIL
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Starmie
+Level: 70
+
+Vaporeon
+Level: 71
+
+Primarina
+Level: 70
+
+=== TRAINER_KANTO_NOLAN ===
+Name: NOLAN
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Kingler
+Level: 70
+
+Gyarados
+Level: 71
+
+Whiscash
+Level: 70
+
+=== TRAINER_KANTO_JACK ===
+Name: JACK
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 70
+
+Kingdra
+Level: 71
+
+Gyarados
+Level: 70
+
+=== TRAINER_KANTO_ROLAND ===
+Name: ROLAND
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Cloyster
+Level: 71
+
+Tentacruel
+Level: 72
+
+Swampert
+Level: 71
+
+=== TRAINER_KANTO_QUINN ===
+Name: QUINN
+Class: Burglar Frlg
+Pic: Burglar Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 72
+
+Ninetales
+Level: 73
+
+Houndoom
+Level: 72
+
+=== TRAINER_KANTO_AVERY ===
+Name: AVERY
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magmar
+Level: 72
+
+Rapidash
+Level: 73
+
+Camerupt
+Level: 72
+
+=== TRAINER_KANTO_RAMON ===
+Name: RAMON
+Class: Burglar Frlg
+Pic: Burglar Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Charizard
+Level: 75
+
+=== TRAINER_KANTO_DEREK ===
+Name: DEREK
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 73
+
+Torkoal
+Level: 74
+
+Flareon
+Level: 73
+
+=== TRAINER_KANTO_ZAC ===
+Name: ZAC
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magmortar
+Level: 73
+
+Arcanine
+Level: 74
+
+Typhlosion
+Level: 73
+
+=== TRAINER_KANTO_BLAINE ===
+Name: BLAINE
+Class: Leader
+Pic: Leader Blaine Frlg
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Pink
+
+Ninetales @ Heat Rock
+Level: 74
+Ability: Drought
+Nature: Timid
+- Flamethrower
+- Solar Beam
+- Nasty Plot
+- Extrasensory
+
+Arcanine @ Choice Band
+Level: 75
+Ability: Intimidate
+Nature: Adamant
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Magmortar @ Life Orb
+Level: 75
+Ability: Flame Body
+Nature: Modest
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Psychic
+
+Houndoom @ Focus Sash
+Level: 76
+Ability: Flash Fire
+Nature: Timid
+- Dark Pulse
+- Flamethrower
+- Nasty Plot
+- Sludge Bomb
+
+Volcarona @ Heavy-Duty Boots
+Level: 76
+Ability: Flame Body
+Nature: Timid
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+Delphox @ Delphoxite
+Level: 78
+Ability: Magician
+Nature: Timid
+- Mystical Fire
+- Psyshock
+- Focus Blast
+- Nasty Plot
+
 /* KANTO_ENTRENADORES_FIN */

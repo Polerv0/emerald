@@ -1234,6 +1234,14 @@
     "KantoFuchsiaCity",
     "KantoFuchsiaCity_PokemonCenter_1F",
     "KantoFuchsiaCity_Mart",
-    "KantoFuchsiaCity_Gym"
+    "KantoFuchsiaCity_Gym",
+    "KantoRoute19",
+    "KantoRoute20",
+    "KantoRoute21_North",
+    "KantoRoute21_South",
+    "KantoCinnabarIsland",
+    "KantoCinnabarIsland_PokemonCenter_1F",
+    "KantoCinnabarIsland_Mart",
+    "KantoCinnabarIsland_Gym"
   ]
 }

@@ -522,7 +522,7 @@ static void PrintInstructionsOnWindow(struct PokemonSpriteVisualizer *data)
     enum Species species = IsSpeciesEnabled(data->modifyArrows.currValue) ? SanitizeSpeciesId(data->modifyArrows.currValue) : SPECIES_NONE;
 
     u8 textBottom[] = _("BACK:\nFRONT:\nBG:$");
-    u8 textBottomForms[] = _("BACK:\nFRONT:\nBG:\nFORMS:$");
+    u8 textBottomForms[] = _("BACK:\nFRONT:\nBG:\nFORMAS:$");
 
     u8 textL[] = _("{L_BUTTON}");
     u8 textR[] = _("{R_BUTTON}");

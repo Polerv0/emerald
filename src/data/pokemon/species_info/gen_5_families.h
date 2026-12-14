@@ -26,14 +26,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Victini"),
         .cryId = CRY_VICTINI,
         .natDexNum = NATIONAL_DEX_VICTINI,
-        .categoryName = _("Victory"),
+        .categoryName = _("Victoria"),
         .height = 4,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "This Pokémon brings victory.\n"
-            "It is said that Trainers with Victini\n"
-            "always win, regardless of the type\n"
-            "of encounter."),
+            "Pokémon que atrae la victoria. Dicen\n"
+			"que el Entrenador que lo lleve saldrá\n"
+			"vencedor de cualquier batalla."),
         .pokemonScale = 491,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -98,14 +97,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Snivy"),
         .cryId = CRY_SNIVY,
         .natDexNum = NATIONAL_DEX_SNIVY,
-        .categoryName = _("Grass Snake"),
+        .categoryName = _("Serp. Hierba"),
         .height = 6,
         .weight = 81,
         .description = COMPOUND_STRING(
-            "It is very intelligent and calm.\n"
-            "Being exposed to lots of sunlight makes\n"
-            "its movements swifter. When they are\n"
-            "not feeling well, their tails droop."),
+            "Sintetiza la luz del sol que recoge\n"
+			"con su cola. Esta se le queda abatida\n"
+			"cuando le faltan las energías."),
         .pokemonScale = 422,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -167,14 +165,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Servine"),
         .cryId = CRY_SERVINE,
         .natDexNum = NATIONAL_DEX_SERVINE,
-        .categoryName = _("Grass Snake"),
+        .categoryName = _("Serp. Hierba"),
         .height = 8,
         .weight = 160,
         .description = COMPOUND_STRING(
-            "When it gets dirty, its leaves can't be\n"
-            "used in photosynthesis, so it always keeps\n"
-            "clean. They avoid attacks by sinking into\n"
-            "the shadows of thick foliage."),
+            "Se oculta a la sombra de la vegetación\n"
+			"para evitar enfrentamientos. Usa con\n"
+			"destreza el látigo para contraatacar."),
         .pokemonScale = 366,
         .pokemonOffset = 9,
         .trainerScale = 257,
@@ -239,14 +236,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Serperior"),
         .cryId = CRY_SERPERIOR,
         .natDexNum = NATIONAL_DEX_SERPERIOR,
-        .categoryName = _("Regal"),
+        .categoryName = _("Realeza"),
         .height = 33,
         .weight = 630,
         .description = COMPOUND_STRING(
-            "They raise their heads to intimidate foes,\n"
-            "but only give it their all when fighting\n"
-            "powerful opponents who are not fazed\n"
-            "by the glare from its noble eyes."),
+            "Detiene los movimientos del rival con una\n"
+			"sola mirada. Expande la energía solar\n"
+			"dentro de su cuerpo."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 405,
@@ -310,14 +306,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Tepig"),
         .cryId = CRY_TEPIG,
         .natDexNum = NATIONAL_DEX_TEPIG,
-        .categoryName = _("Fire Pig"),
+        .categoryName = _("Cerdo fuego"),
         .height = 5,
         .weight = 99,
         .description = COMPOUND_STRING(
-            "It loves to eat roasted berries, but\n"
-            "sometimes it gets too excited and burns\n"
-            "them to a crisp. It blows fire through\n"
-            "its nose."),
+            "Evita con agilidad los ataques enemigos.\n"
+			"Lanza bolas de fuego por su hocico y\n"
+			"tuesta bayas del bosque para comer."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -381,14 +376,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Pignite"),
         .cryId = CRY_PIGNITE,
         .natDexNum = NATIONAL_DEX_PIGNITE,
-        .categoryName = _("Fire Pig"),
+        .categoryName = _("Cerdo fuego"),
         .height = 10,
         .weight = 555,
         .description = COMPOUND_STRING(
-            "The more it eats, the more fuel it has\n"
-            "to make the fire in its stomach stronger.\n"
-            "When it is angered, the intensity of the\n"
-            "flame increases."),
+            "Cuando las llamas de su interior se\n"
+			"avivan, aumenta su velocidad y agilidad.\n"
+			"Emite humo si está en peligro."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
@@ -450,14 +444,13 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Emboar"),
         .cryId = CRY_EMBOAR,
         .natDexNum = NATIONAL_DEX_EMBOAR,
-        .categoryName = _("Fire Pig"),
+        .categoryName = _("Cerdo fuego"),
         .height = 16,
         .weight = 1500,
         .description = COMPOUND_STRING(
-            "It is adept at using many different moves.\n"
-            "It can throw a fire punch by setting its\n"
-            "fists on fire with its fiery chin.\n"
-            "It cares deeply about its friends."),
+            "El hecho de que su barba prenda en llamas\n"
+			"es indicio de que tiene ganas de luchar.\n"
+			"Domina numerosos movimientos."),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 296,
@@ -747,7 +740,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Samurott"),
         .cryId = CRY_SAMUROTT,
         .natDexNum = NATIONAL_DEX_SAMUROTT,
-        .categoryName = _("Formidable"),
+        .categoryName = _("Majestuoso"),
         .height = 15,
         .weight = 946,
         .description = COMPOUND_STRING(
@@ -3071,7 +3064,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Timburr"),
         .cryId = CRY_TIMBURR,
         .natDexNum = NATIONAL_DEX_TIMBURR,
-        .categoryName = _("Muscular"),
+        .categoryName = _("Músculoso"),
         .height = 6,
         .weight = 125,
         .description = COMPOUND_STRING(
@@ -5070,7 +5063,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Darumaka"),
         .cryId = CRY_DARUMAKA,
         .natDexNum = NATIONAL_DEX_DARUMAKA,
-        .categoryName = _("Zen Charm"),
+        .categoryName = _("Daruma"),
         .height = 6,
         .weight = 375,
         .description = COMPOUND_STRING(
@@ -5210,7 +5203,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Darmanitan"),
         .cryId = CRY_DARMANITAN,
         .natDexNum = NATIONAL_DEX_DARMANITAN,
-        .categoryName = _("Blazing"),
+        .categoryName = _("Candente"),
         .height = 13,
         .weight = 929,
         .description = COMPOUND_STRING(
@@ -7996,7 +7989,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Deerling"),
         .cryId = CRY_DEERLING,
         .natDexNum = NATIONAL_DEX_DEERLING,
-        .categoryName = _("Season"),
+        .categoryName = _("Estacional"),
         .height = 6,
         .weight = 195,
         .description = COMPOUND_STRING(
@@ -8062,7 +8055,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Deerling"),
         .cryId = CRY_DEERLING,
         .natDexNum = NATIONAL_DEX_DEERLING,
-        .categoryName = _("Season"),
+        .categoryName = _("Estacional"),
         .height = 6,
         .weight = 195,
         .description = COMPOUND_STRING(
@@ -8128,7 +8121,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Deerling"),
         .cryId = CRY_DEERLING,
         .natDexNum = NATIONAL_DEX_DEERLING,
-        .categoryName = _("Season"),
+        .categoryName = _("Estacional"),
         .height = 6,
         .weight = 195,
         .description = COMPOUND_STRING(
@@ -8194,7 +8187,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .speciesName = _("Deerling"),
         .cryId = CRY_DEERLING,
         .natDexNum = NATIONAL_DEX_DEERLING,
-        .categoryName = _("Season"),
+        .categoryName = _("Estacional"),
         .height = 6,
         .weight = 195,
         .description = COMPOUND_STRING(

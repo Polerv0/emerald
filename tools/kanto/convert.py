@@ -276,7 +276,11 @@ def replace_between(path, begin, end, content, anchor_after=None, anchor_before=
 def write_trainers():
     ids, party = '', ''
     first = 866
+    # Nombres oficiales en español (Rojo Fuego europeo, pokefirered rama pret_europe)
+    nombres = json.load(open(os.path.join(os.path.dirname(__file__), 'nombres_es.json'), encoding='utf-8'))
     for n, (const, text) in enumerate(K.TRAINERS):
+        if const in nombres:
+            text = re.sub(r'^Name: .*$', 'Name: ' + nombres[const], text, count=1, flags=re.M)
         ids += f'#define {const:<36}{first + n}\n'
         party += text.strip('\n') + '\n\n'
     count = first + len(K.TRAINERS)

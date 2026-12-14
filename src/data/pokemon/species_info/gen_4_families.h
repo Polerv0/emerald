@@ -26,14 +26,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Turtwig"),
         .cryId = CRY_TURTWIG,
         .natDexNum = NATIONAL_DEX_TURTWIG,
-        .categoryName = _("Tiny Leaf"),
+        .categoryName = _("Hojita"),
         .height = 4,
         .weight = 102,
         .description = COMPOUND_STRING(
-            "The shell on its back is made of soil. \n"
-            "On a very healthy Turtwig, the shell \n"
-            "should feel moist. The leaf on its head\n"
-            "wilts if it is thirsty."),
+            "La concha de su espalda es de tierra\n"
+			"y se endurece cuando bebe agua.\n"
+			"Vive cerca de los lagos."),
         .pokemonScale = 491,
         .pokemonOffset = 20,
         .trainerScale = 256,
@@ -96,14 +95,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Grotle"),
         .cryId = CRY_GROTLE,
         .natDexNum = NATIONAL_DEX_GROTLE,
-        .categoryName = _("Grove"),
+        .categoryName = _("Arboleda"),
         .height = 11,
         .weight = 970,
         .description = COMPOUND_STRING(
-            "A Grotle that lives in the forest is said\n"
-            "to have its own secret springwater well. \n"
-            "It carries fellow Pokémon there on \n"
-            "its back."),
+            "Vive en los bosques cerca del agua.\n"
+			"Por el día, sale a que les dé el sol\n"
+			"a las plantas de su espalda."),
         .pokemonScale = 320,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -172,14 +170,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Torterra"),
         .cryId = CRY_TORTERRA,
         .natDexNum = NATIONAL_DEX_TORTERRA,
-        .categoryName = _("Continent"),
+        .categoryName = _("Continente"),
         .height = 22,
         .weight = 3100,
         .description = COMPOUND_STRING(
-            "Some Pokémon are born on a Torterra's\n"
-            "back and spend their entire life there.\n"
-            "Ancient people imagined that beneath \n"
-            "the ground, a gigantic Torterra dwelled."),
+            "Algunos Pokémon nacen en la espalda\n"
+			"de un Torterra y pasan allí toda\n"
+			"su vida."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -241,14 +238,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Chimchar"),
         .cryId = CRY_CHIMCHAR,
         .natDexNum = NATIONAL_DEX_CHIMCHAR,
-        .categoryName = _("Chimp"),
+        .categoryName = _("Chimpancé"),
         .height = 5,
         .weight = 62,
         .description = COMPOUND_STRING(
-            "Its fiery rear end is fueled by gas made\n"
-            "in its belly. Before going to sleep,\n"
-            "Chimchar extinguish the flame on their\n"
-            "tails to prevent fires."),
+            "Escala acantilados escarpados con\n"
+			"agilidad. Vive en las montañas\n"
+			"y su fuego se apaga cuando duerme."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -315,14 +311,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Monferno"),
         .cryId = CRY_MONFERNO,
         .natDexNum = NATIONAL_DEX_MONFERNO,
-        .categoryName = _("Playful"),
+        .categoryName = _("Juguetón"),
         .height = 9,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "It carefully controls the intensity of\n"
-            "the flame on its tail, so as to keep its\n"
-            "foes at an adequate distance.\n"
-            "Its fiery tail is but one weapon."),
+            "Controla hábilmente la intensidad\n"
+			"del fuego de su cola para mantener\n"
+			"al enemigo a una distancia ideal."),
         .pokemonScale = 338,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -393,14 +388,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Infernape"),
         .cryId = CRY_INFERNAPE,
         .natDexNum = NATIONAL_DEX_INFERNAPE,
-        .categoryName = _("Flame"),
+        .categoryName = _("Llama"),
         .height = 12,
         .weight = 550,
         .description = COMPOUND_STRING(
-            "Its crown of fire is indicative of its\n"
-            "fiery nature. It uses a special kind of\n"
-            "martial arts involving all of its limbs to\n"
-            "take on any opponent."),
+            "Utiliza movimientos en combate únicos\n"
+			"con fuego en manos y pies. Se enfrenta a\n"
+			"cualquier enemigo."),
         .pokemonScale = 282,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -466,14 +460,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Piplup"),
         .cryId = CRY_PIPLUP,
         .natDexNum = NATIONAL_DEX_PIPLUP,
-        .categoryName = _("Penguin"),
+        .categoryName = _("Pingüino"),
         .height = 4,
         .weight = 52,
         .description = COMPOUND_STRING(
-            "A poor walker, it often falls down. However,\n"
-            "its strong pride makes it puff up its chest\n"
-            "without a care. It's difficult to bond with\n"
-            "since it won't listen to its Trainer."),
+            "Es muy orgulloso, por lo que odia aceptar\n"
+			"comida de la gente. Su grueso plumón\n"
+			"le protege del frío."),
         .pokemonScale = 491,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -539,14 +532,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Prinplup"),
         .cryId = CRY_PRINPLUP,
         .natDexNum = NATIONAL_DEX_PRINPLUP,
-        .categoryName = _("Penguin"),
+        .categoryName = _("Pingüino"),
         .height = 8,
         .weight = 230,
         .description = COMPOUND_STRING(
-            "Because every Prinplup considers itself\n"
-            "to be the most important, they can never\n"
-            "form a group. It searches for prey in\n"
-            "icy seas."),
+            "Los golpes de sus alas pueden partir\n"
+			"los árboles más gruesos. Busca\n"
+			"sus presas en aguas heladas."),
         .pokemonScale = 366,
         .pokemonOffset = 10,
         .trainerScale = 257,
@@ -623,14 +615,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Empoleon"),
         .cryId = CRY_EMPOLEON,
         .natDexNum = NATIONAL_DEX_EMPOLEON,
-        .categoryName = _("Emperor"),
+        .categoryName = _("Emperador"),
         .height = 17,
         .weight = 845,
         .description = COMPOUND_STRING(
-            "The three horns that extend from its\n"
-            "beak attest to its power. It avoids\n"
-            "unnecessary disputes, but it will decimate\n"
-            "anything that threatens its pride."),
+            "Los tres cuernos de su pico son muestra\n"
+			"de su fuerza. El líder es el que tiene\n"
+			"los cuernos más grandes.\n"),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -696,14 +687,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Starly"),
         .cryId = CRY_STARLY,
         .natDexNum = NATIONAL_DEX_STARLY,
-        .categoryName = _("Starling"),
+        .categoryName = _("Estornino"),
         .height = 3,
         .weight = 20,
         .description = COMPOUND_STRING(
-            "They flock around mountains and fields,\n"
-            "chasing after bug Pokémon. However,\n"
-            "they bicker if the group grows too big.\n"
-            "Their singing is noisy and annoying."),
+            "Son débiles individualmente, por eso\n"
+			"forman grupos. Pero, si el grupo\n"
+			"crece demasiado, se pelean."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -781,14 +771,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Staravia"),
         .cryId = CRY_STARAVIA,
         .natDexNum = NATIONAL_DEX_STARAVIA,
-        .categoryName = _("Starling"),
+        .categoryName = _("Estornino"),
         .height = 6,
         .weight = 155,
         .description = COMPOUND_STRING(
-            "Recognizing their own weakness, they\n"
-            "maintain huge flocks. Fierce scuffles\n"
-            "break out between various flocks.\n"
-            "When alone, a Staravia cries noisily."),
+            "Son conscientes de su debilidad, así que\n"
+			"siempre viven en grupo. Si se encuentran\n"
+			"solos, lloran a gritos."),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -869,14 +858,13 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Staraptor"),
         .cryId = CRY_STARAPTOR,
         .natDexNum = NATIONAL_DEX_STARAPTOR,
-        .categoryName = _("Predator"),
+        .categoryName = _("Depredador"),
         .height = 12,
         .weight = 249,
         .description = COMPOUND_STRING(
-            "When Staravia evolve into Staraptor,\n"
-            "they leave the flock to live alone. It has\n"
-            "a savage nature. It will courageously\n"
-            "challenge foes that are much larger."),
+            "Al evolucionar a Staraptor deja su\n"
+			"bandada y pasa a vivir en soledad.\n"
+			"Sus alas son inmensas."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -1186,7 +1174,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Kricketot"),
         .cryId = CRY_KRICKETOT,
         .natDexNum = NATIONAL_DEX_KRICKETOT,
-        .categoryName = _("Cricket"),
+        .categoryName = _("Grillo"),
         .height = 3,
         .weight = 22,
         .description = COMPOUND_STRING(
@@ -1620,7 +1608,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cranidos"),
         .cryId = CRY_CRANIDOS,
         .natDexNum = NATIONAL_DEX_CRANIDOS,
-        .categoryName = _("Head Butt"),
+        .categoryName = _("Cabezazo"),
         .height = 9,
         .weight = 315,
         .description = COMPOUND_STRING(
@@ -1759,7 +1747,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shieldon"),
         .cryId = CRY_SHIELDON,
         .natDexNum = NATIONAL_DEX_SHIELDON,
-        .categoryName = _("Shield"),
+        .categoryName = _("Escudo"),
         .height = 5,
         .weight = 570,
         .description = COMPOUND_STRING(
@@ -1897,7 +1885,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Larva"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
@@ -1966,7 +1954,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Larva"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
@@ -2035,7 +2023,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Larva"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
@@ -2105,7 +2093,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Wormadam"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Larva"),
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
@@ -2171,7 +2159,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Wormadam"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Larva"),
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
@@ -2623,7 +2611,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Buizel"),
         .cryId = CRY_BUIZEL,
         .natDexNum = NATIONAL_DEX_BUIZEL,
-        .categoryName = _("Sea Weasel"),
+        .categoryName = _("Nutria Mar."),
         .height = 7,
         .weight = 295,
         .description = COMPOUND_STRING(
@@ -2865,7 +2853,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cherrim"),
         .cryId = CRY_CHERRIM,
         .natDexNum = NATIONAL_DEX_CHERRIM,
-        .categoryName = _("Blossom"),
+        .categoryName = _("Floración"),
         .height = 5,
         .weight = 93,
         .description = COMPOUND_STRING(
@@ -3011,7 +2999,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shellos"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Babosa Mar."),
         .height = 3,
         .weight = 63,
         .description = COMPOUND_STRING(
@@ -3077,7 +3065,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shellos"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Babosa Mar."),
         .height = 3,
         .weight = 63,
         .description = COMPOUND_STRING(
@@ -3143,7 +3131,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Gastrodon"),
         .cryId = CRY_GASTRODON,
         .natDexNum = NATIONAL_DEX_GASTRODON,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Babosa Mar."),
         .height = 9,
         .weight = 299,
         .description = COMPOUND_STRING(
@@ -3419,7 +3407,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Buneary"),
         .cryId = CRY_BUNEARY,
         .natDexNum = NATIONAL_DEX_BUNEARY,
-        .categoryName = _("Rabbit"),
+        .categoryName = _("Conejo"),
         .height = 4,
         .weight = 55,
         .description = COMPOUND_STRING(
@@ -3487,7 +3475,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Lopunny"),
         .cryId = CRY_LOPUNNY,
         .natDexNum = NATIONAL_DEX_LOPUNNY,
-        .categoryName = _("Rabbit"),
+        .categoryName = _("Conejo"),
         .height = 12,
         .weight = 333,
         .description = COMPOUND_STRING(
@@ -3774,7 +3762,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Stunky"),
         .cryId = CRY_STUNKY,
         .natDexNum = NATIONAL_DEX_STUNKY,
-        .categoryName = _("Skunk"),
+        .categoryName = _("Mofeta"),
         .height = 4,
         .weight = 192,
         .description = COMPOUND_STRING(

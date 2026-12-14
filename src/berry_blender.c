@@ -258,12 +258,12 @@ static const u8 sText_WasMade[] = _(" was made!");
 
 static const u8 *const sBlenderOpponentsNames[] =
 {
-    [BLENDER_MISTER] = COMPOUND_STRING("MISTER"),
-    [BLENDER_LADDIE] = COMPOUND_STRING("LADDIE"),
-    [BLENDER_LASSIE] = COMPOUND_STRING("LASSIE"),
-    [BLENDER_MASTER] = COMPOUND_STRING("MASTER"),
-    [BLENDER_DUDE]   = COMPOUND_STRING("DUDE"),
-    [BLENDER_MISS]   = COMPOUND_STRING("MISS"),
+    [BLENDER_MISTER] = COMPOUND_STRING("Señor"),
+    [BLENDER_LADDIE] = COMPOUND_STRING("Señora"),
+    [BLENDER_LASSIE] = COMPOUND_STRING("Señorita"),
+    [BLENDER_MASTER] = COMPOUND_STRING("Maestro"),
+    [BLENDER_DUDE]   = COMPOUND_STRING("Pibe"),
+    [BLENDER_MISS]   = COMPOUND_STRING("Dama"),
 };
 
 static const u8 sText_CommunicationStandby[] = _("Communication standby…");

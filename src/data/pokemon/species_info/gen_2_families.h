@@ -26,14 +26,14 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Chikorita"),
         .cryId = CRY_CHIKORITA,
         .natDexNum = NATIONAL_DEX_CHIKORITA,
-        .categoryName = _("Leaf"),
+        .categoryName = _("Hoja"),
         .height = 9,
         .weight = 64,
         .description = COMPOUND_STRING(
-            "It waves its leaf around to keep foes\n"
-            "at bay. However, a sweet fragrance also\n"
-            "wafts from the leaf, creating a friendly\n"
-            "atmosphere that becalms the battlers."),
+            "Al luchar, agita la hoja de la cabeza para\n"
+			"impresionar al rival, pero también libera\n"
+			"una suave fragancia que apacigua los\n"
+			"ánimos y crea un ambiente amistoso."),
         .pokemonScale = 512,
         .pokemonOffset = 20,
         .trainerScale = 256,
@@ -96,14 +96,14 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Bayleef"),
         .cryId = CRY_BAYLEEF,
         .natDexNum = NATIONAL_DEX_BAYLEEF,
-        .categoryName = _("Leaf"),
+        .categoryName = _("Hoja"),
         .height = 12,
         .weight = 158,
         .description = COMPOUND_STRING(
-            "A Bayleef's neck is ringed by curled-up\n"
-            "leaves. Inside each leaf is a small tree\n"
-            "shoot. The fragrance of this shoot\n"
-            "makes people peppy."),
+            "Tiene un collar de hojas alrededor del\n"
+			"cuello y un brote de un árbol en cada\n"
+			"una de ellas. La fragancia que desprenden\n"
+			"estos brotes anima a la gente."),
         .pokemonScale = 296,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -170,14 +170,14 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Meganium"),
         .cryId = CRY_MEGANIUM,
         .natDexNum = NATIONAL_DEX_MEGANIUM,
-        .categoryName = _("Herb"),
+        .categoryName = _("Hierba"),
         .height = 18,
         .weight = 1005,
         .description = COMPOUND_STRING(
-            "The fragrance of a Meganium's flower\n"
-            "soothes and calms emotions. In battle,\n"
-            "it gives off more of its becalming scent\n"
-            "to blunt the foe's fighting spirit."),
+            "La fragancia de su flor aplaca y suaviza\n"
+			"los ánimos. Al luchar, libera más cantidad\n"
+			"de esencia calmante para anular el\n"
+			"espíritu de combate de su oponente."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 277,
@@ -384,7 +384,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Quilava"),
         .cryId = CRY_QUILAVA,
         .natDexNum = NATIONAL_DEX_QUILAVA,
-        .categoryName = _("Volcano"),
+        .categoryName = _("Volcán"),
         .height = 9,
         .weight = 190,
         .description = COMPOUND_STRING(
@@ -598,7 +598,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Totodile"),
         .cryId = CRY_TOTODILE,
         .natDexNum = NATIONAL_DEX_TOTODILE,
-        .categoryName = _("Big Jaw"),
+        .categoryName = _("Fauces"),
         .height = 6,
         .weight = 95,
         .description = COMPOUND_STRING(
@@ -672,7 +672,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Croconaw"),
         .cryId = CRY_CROCONAW,
         .natDexNum = NATIONAL_DEX_CROCONAW,
-        .categoryName = _("Big Jaw"),
+        .categoryName = _("Fauces"),
         .height = 11,
         .weight = 250,
         .description = COMPOUND_STRING(
@@ -2713,7 +2713,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Hoppip"),
         .cryId = CRY_HOPPIP,
         .natDexNum = NATIONAL_DEX_HOPPIP,
-        .categoryName = _("Cottonweed"),
+        .categoryName = _("Algadón"),
         .height = 4,
         .weight = 5,
         .description = COMPOUND_STRING(
@@ -4627,7 +4627,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Dunsparce"),
         .cryId = CRY_DUNSPARCE,
         .natDexNum = NATIONAL_DEX_DUNSPARCE,
-        .categoryName = _("Land Snake"),
+        .categoryName = _("Serptierra"),
         .height = 15,
         .weight = 140,
         .description = COMPOUND_STRING(
@@ -5599,7 +5599,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .speciesName = _("Sneasel"),
         .cryId = CRY_SNEASEL,
         .natDexNum = NATIONAL_DEX_SNEASEL,
-        .categoryName = _("Sharp Claw"),
+        .categoryName = _("Garra-Filo"),
         .height = 9,
         .weight = 280,
         .description = COMPOUND_STRING(

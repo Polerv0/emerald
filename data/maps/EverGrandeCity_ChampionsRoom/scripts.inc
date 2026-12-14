@@ -248,47 +248,46 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "CAMPEÓN de la región de HOENN…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
-	.string "MAY: {PLAYER}{KUN}!\p"
-	.string "Here's some advice before you challenge\n"
-	.string "the CHAMPION…$"
+	.string "AURA: ¡{PLAYER}{KUN}!\p"
+	.string "Te voy a dar un consejo antes de que\n"
+	.string "te enfrentes al CAMPEÓN, ¿te parece?$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
-	.string "MAY: Huh?\n"
-	.string "What, what, what?\p"
+	.string "AURA: ¿Eh? ¿Qué ha pasado? ¿Qué?\p"
 	.string "{PLAYER}{KUN}…\n"
-	.string "Could it be that…\l"
-	.string "It's already over?$"
+	.string "¿Entonces ya está?\l"
+	.string "¿Lo has logrado?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
-	.string "BRENDAN: {PLAYER}!\p"
-	.string "How would you like some advice before\n"
-	.string "you challenge the CHAMPION?…$"
+	.string "BRUNO: ¡{PLAYER}!\p"
+	.string "¿Quieres que te dé algún consejo\n"
+	.string "antes de enfrentarte al CAMPEÓN?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
-	.string "BRENDAN: {PLAYER}…\p"
-	.string "Are you trying to tell me…\n"
-	.string "You've beaten the CHAMPION?$"
+	.string "BRUNO: {PLAYER}…\p"
+	.string "Pero… ¿me estás diciendo…?\n"
+	.string "¿Que has vencido al CAMPEÓN?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
-	.string "PROF. BIRCH: See?\n"
-	.string "What did I tell you, {RIVAL}?\p"
-	.string "Didn't I tell you that you don't need\n"
-	.string "to worry about {PLAYER}{KUN}?\p"
-	.string "… … … … … … … …\n"
-	.string "{PLAYER}{KUN}, you've finally done it.\p"
-	.string "When I heard that you defeated your\n"
-	.string "own father at the PETALBURG GYM,\l"
-	.string "I thought perhaps you had a chance…\p"
-	.string "But to think you've actually become\n"
-	.string "the CHAMPION!\p"
-	.string "Ah, yes!\p"
-	.string "What became of your POKéDEX?\n"
-	.string "Here, let me see.$"
+	.string "PROF. ABEDUL: ¿Lo ves?\n"
+	.string "¿Qué te había dicho, {RIVAL}?\p"
+	.string "¿No te dije que no tenías que\n"
+	.string "preocuparte por {PLAYER}{KUN}?\p"
+	.string "Si yo lo sabía…\n"
+	.string "{PLAYER}{KUN}, lo has logrado.\p"
+	.string "Cuando oí que habías derrotado\n"
+	.string "a tu propio padre en el GIMNASIO\l"
+	.string "de PETALIA, vi tu potencial…\p"
+	.string "¡Y ahora te has hecho\n"
+	.string "con el CAMPEONATO!\p"
+	.string "¡Qué orgulloso estoy!\p"
+	.string "¿Dónde tienes la POKéDEX?\n"
+	.string "A ver, déjame ver…$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
-	.string "PROF. BIRCH: Anyways,\n"
-	.string "congratulations!\p"
-	.string "Now, go proudly into the final room!$"
+	.string "PROF. ABEDUL: Pues eso, ¡felicidades!\p"
+	.string "Ya puedes entrar con orgullo\n"
+	.string "en la última sala.$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
 	.string "MÁXIMO: {PLAYER}…\p"
@@ -304,18 +303,15 @@ EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
 	.string "el PROF. ABEDUL.$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "MAY: Groan…\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "I'm just joking! That's okay!\n"
-	.string "That's the rule!\p"
-	.string "{PLAYER}{KUN}!\n"
-	.string "Honestly, congratulations!$"
+	.string "AURA: ¿Y por qué?\p"
+	.string "Brrrrr…\p"
+	.string "Bueno, vale, las reglas son las reglas…\p"
+	.string "¡{PLAYER}{KUN}!\n"
+	.string "¡Felicidades de corazón!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
-	.string "BRENDAN: Whaaaat?! … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "It can't be helped if that's the rule.\p"
-	.string "{PLAYER}, way to go!\n"
-	.string "Congratulations!$"
+	.string "BRUNO: Pero yo quiero entrar…\p"
+	.string "En fin, si son las reglas…\p"
+	.string "¡{PLAYER}, adelante!\n"
+	.string "¡Mi más sincera enhorabuena!$"
 

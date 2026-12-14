@@ -349,6 +349,22 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_VIRIDIAN_CITY",
+      "map": "MAP_KANTO_VIRIDIAN_CITY",
+      "x": 26,
+      "y": 27,
+      "respawn_map": "MAP_KANTO_VIRIDIAN_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_VIRIDIAN_CITY_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_PEWTER_CITY",
+      "map": "MAP_KANTO_PEWTER_CITY",
+      "x": 17,
+      "y": 26,
+      "respawn_map": "MAP_KANTO_PEWTER_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_PEWTER_CITY_POKEMON_CENTER_1F_NURSE"
     }
   ]
 }

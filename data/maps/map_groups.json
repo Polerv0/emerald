@@ -1165,6 +1165,23 @@
   "gMapGroup_KantoPostgame": [
     "KantoPalletTown",
     "KantoRoute1",
-    "KantoOaksLab"
+    "KantoOaksLab",
+    "KantoViridianCity",
+    "KantoViridianCity_PokemonCenter_1F",
+    "KantoViridianCity_Mart",
+    "KantoViridianCity_House",
+    "KantoViridianCity_School",
+    "KantoRoute2",
+    "KantoRoute2_House",
+    "KantoRoute2_EastBuilding",
+    "KantoRoute2_ForestSouthEntrance",
+    "KantoRoute2_ForestNorthEntrance",
+    "KantoViridianForest",
+    "KantoPewterCity",
+    "KantoPewterCity_PokemonCenter_1F",
+    "KantoPewterCity_Mart",
+    "KantoPewterCity_House1",
+    "KantoPewterCity_House2",
+    "KantoPewterCity_Gym"
   ]
 }

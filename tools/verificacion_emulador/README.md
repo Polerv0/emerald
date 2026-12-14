@@ -6,7 +6,7 @@ Herramientas para comprobar mapas y escenas sin jugar a mano.
   Compilar: `sudo apt install libmgba-dev libpng-dev && gcc -O2 -o run run.c -lmgba -lpng`
 - `mkverify.sh MAPA X Y`: crea `verify.gba`, una build temporal en la que "NUEVA PARTIDA"
   salta la intro y aparece directamente en `MAPA` (x, y), con texto rápido y la Liga ya ganada.
-  Restaura los archivos al terminar. **No usar esa ROM para jugar.**
+  Lleva un MEWTWO de nivel 100 para probar combates. Restaura los archivos al terminar. **No usar esa ROM para jugar.**
 
 Formato del guion (una orden por línea):
 

@@ -17746,3 +17746,251 @@ Nature: Timid
 - Dragon Pulse
 - Focus Blast
 - Giga Drain
+
+/* KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py) */
+=== TRAINER_KANTO_RICK ===
+Name: RICK
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Beedrill
+Level: 50
+Ability: Swarm
+Nature: Jolly
+- Poison Jab
+- U-turn
+- Drill Run
+- Agility
+
+Butterfree
+Level: 50
+Ability: Compound Eyes
+Nature: Timid
+- Sleep Powder
+- Bug Buzz
+- Air Slash
+- Quiver Dance
+
+=== TRAINER_KANTO_DOUG ===
+Name: DOUG
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Parasect
+Level: 51
+Ability: Dry Skin
+Nature: Adamant
+- Spore
+- X-Scissor
+- Seed Bomb
+- Leech Life
+
+Venomoth
+Level: 51
+Ability: Tinted Lens
+Nature: Timid
+- Bug Buzz
+- Sludge Bomb
+- Quiver Dance
+- Sleep Powder
+
+Ledian
+Level: 50
+Ability: Iron Fist
+Nature: Jolly
+- Mach Punch
+- Ice Punch
+- Thunder Punch
+- U-turn
+
+=== TRAINER_KANTO_SAMMY ===
+Name: SAMMY
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Vivillon
+Level: 52
+Ability: Compound Eyes
+Nature: Timid
+- Hurricane
+- Bug Buzz
+- Sleep Powder
+- Quiver Dance
+
+Galvantula
+Level: 52
+Ability: Compound Eyes
+Nature: Timid
+- Thunder
+- Bug Buzz
+- Sticky Web
+- Volt Switch
+
+=== TRAINER_KANTO_ANTHONY ===
+Name: ANTHONY
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Pinsir
+Level: 52
+Ability: Moxie
+Nature: Jolly
+- X-Scissor
+- Close Combat
+- Stone Edge
+- Swords Dance
+
+Scizor
+Level: 53
+Ability: Technician
+Nature: Adamant
+- Bullet Punch
+- X-Scissor
+- Aerial Ace
+- Swords Dance
+
+=== TRAINER_KANTO_CHARLIE ===
+Name: CHARLIE
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Ribombee
+Level: 52
+Ability: Shield Dust
+Nature: Timid
+- Moonblast
+- Bug Buzz
+- Quiver Dance
+- Stun Spore
+
+Orbeetle
+Level: 52
+Ability: Swarm
+Nature: Calm
+- Psychic
+- Bug Buzz
+- Light Screen
+- Reflect
+
+Heracross
+Level: 53
+Ability: Guts
+Nature: Jolly
+- Megahorn
+- Close Combat
+- Stone Edge
+- Facade
+
+=== TRAINER_KANTO_LIAM ===
+Name: LIAM
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Sudowoodo
+Level: 54
+Ability: Rock Head
+Nature: Adamant
+- Head Smash
+- Wood Hammer
+- Sucker Punch
+- Earthquake
+
+Lycanroc
+Level: 55
+Ability: Sand Rush
+Nature: Jolly
+- Stone Edge
+- Close Combat
+- Psychic Fangs
+- Accelerock
+
+Carbink
+Level: 54
+Ability: Sturdy
+Nature: Bold
+- Moonblast
+- Stealth Rock
+- Power Gem
+- Reflect
+
+=== TRAINER_KANTO_BROCK ===
+Name: BROCK
+Class: Leader
+Pic: Leader Brock Frlg
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Golem @ Custap Berry
+Level: 58
+Ability: Sturdy
+Nature: Adamant
+- Stealth Rock
+- Stone Edge
+- Earthquake
+- Explosion
+
+Omastar @ White Herb
+Level: 58
+Ability: Swift Swim
+Nature: Modest
+- Shell Smash
+- Hydro Pump
+- Ice Beam
+- Earth Power
+
+Kabutops @ Life Orb
+Level: 59
+Ability: Swift Swim
+Nature: Adamant
+- Stone Edge
+- Waterfall
+- Aqua Jet
+- Swords Dance
+
+Rhyperior @ Weakness Policy
+Level: 60
+Ability: Solid Rock
+Nature: Adamant
+- Rock Wrecker
+- Earthquake
+- Megahorn
+- Ice Punch
+
+Aerodactyl @ Aerodactylite
+Level: 62
+Ability: Unnerve
+Nature: Jolly
+- Stone Edge
+- Earthquake
+- Fire Fang
+- Dual Wingbeat
+
+/* KANTO_ENTRENADORES_FIN */

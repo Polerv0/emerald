@@ -15,6 +15,11 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
+      "map": "MAP_KANTO_VIRIDIAN_CITY",
+      "offset": -12,
+      "direction": "up"
+    },
+    {
       "map": "MAP_KANTO_PALLET_TOWN",
       "offset": 0,
       "direction": "down"
@@ -33,51 +38,10 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "KantoRoute1_EventScript_Boy",
       "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 11,
-      "y": 1,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "KantoRoute1_EventScript_Worker",
-      "flag": "0"
     }
   ],
   "warp_events": [],
-  "coord_events": [
-    {
-      "type": "trigger",
-      "x": 10,
-      "y": 1,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "0",
-      "script": "KantoRoute1_EventScript_ViridianClosed"
-    },
-    {
-      "type": "trigger",
-      "x": 12,
-      "y": 1,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "0",
-      "script": "KantoRoute1_EventScript_ViridianClosed"
-    },
-    {
-      "type": "trigger",
-      "x": 13,
-      "y": 1,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "0",
-      "script": "KantoRoute1_EventScript_ViridianClosed"
-    }
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",

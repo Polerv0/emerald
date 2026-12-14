@@ -36646,6 +36646,144 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE2",
+          "base_label": "gKantoRoute2",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_BUTTERFREE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_BEEDRILL"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_FURRET"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_NIDOKING"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_TAUROS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_VIRIDIAN_FOREST",
+          "base_label": "gKantoViridianForest",
+          "land_mons": {
+            "encounter_rate": 8,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_BUTTERFREE"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_BEEDRILL"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_LEDIAN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_ARIADOS"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_PIKACHU"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_VIVILLON"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_SCYTHER"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_RAICHU"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_HERACROSS"
+              }
+            ]
+          }
         }
       ]
     },

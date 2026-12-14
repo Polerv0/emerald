@@ -877,11 +877,21 @@
 // Kanto (postgame)
 #define TRAINER_ADRIAN                      865 // Campeón de la Liga de Kanto
 
+// KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py)
+#define TRAINER_KANTO_RICK                  866
+#define TRAINER_KANTO_DOUG                  867
+#define TRAINER_KANTO_SAMMY                 868
+#define TRAINER_KANTO_ANTHONY               869
+#define TRAINER_KANTO_CHARLIE               870
+#define TRAINER_KANTO_LIAM                  871
+#define TRAINER_KANTO_BROCK                 872
+// KANTO_ENTRENADORES_FIN
+
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     866
+#define TRAINERS_COUNT_EMERALD     873
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

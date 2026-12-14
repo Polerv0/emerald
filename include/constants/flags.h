@@ -57,15 +57,15 @@
 #define FLAG_TERA_ORB_CHARGED 0x23 // Orbe Teracristal cargado (B_FLAG_TERA_ORB_CHARGED)
 #define FLAG_RECEIVED_KANTO_STARTER    0x24 // Kanto (postgame): inicial de Oak recibido
 #define FLAG_VISITED_KANTO    0x25 // Kanto (postgame): primer viaje hecho
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
-#define FLAG_UNUSED_0x02D    0x2D // Unused Flag
-#define FLAG_UNUSED_0x02E    0x2E // Unused Flag
+#define FLAG_KANTO_BADGE01_GET    0x26 // Kanto (postgame)
+#define FLAG_KANTO_BADGE02_GET    0x27 // Kanto (postgame)
+#define FLAG_KANTO_BADGE03_GET    0x28 // Kanto (postgame)
+#define FLAG_KANTO_BADGE04_GET    0x29 // Kanto (postgame)
+#define FLAG_KANTO_BADGE05_GET    0x2A // Kanto (postgame)
+#define FLAG_KANTO_BADGE06_GET    0x2B // Kanto (postgame)
+#define FLAG_KANTO_BADGE07_GET    0x2C // Kanto (postgame)
+#define FLAG_KANTO_BADGE08_GET    0x2D // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_AERODACTYLITE    0x2E // Kanto (postgame)
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
 #define FLAG_UNUSED_0x030    0x30 // Unused Flag
 #define FLAG_UNUSED_0x031    0x31 // Unused Flag
@@ -1267,13 +1267,13 @@
 #define FLAG_UNUSED_0x4BD                                           0x4BD // Unused Flag
 #define FLAG_UNUSED_0x4BE                                           0x4BE // Unused Flag
 #define FLAG_UNUSED_0x4BF                                           0x4BF // Unused Flag
-#define FLAG_UNUSED_0x4C0                                           0x4C0 // Unused Flag
-#define FLAG_UNUSED_0x4C1                                           0x4C1 // Unused Flag
-#define FLAG_UNUSED_0x4C2                                           0x4C2 // Unused Flag
-#define FLAG_UNUSED_0x4C3                                           0x4C3 // Unused Flag
-#define FLAG_UNUSED_0x4C4                                           0x4C4 // Unused Flag
-#define FLAG_UNUSED_0x4C5                                           0x4C5 // Unused Flag
-#define FLAG_UNUSED_0x4C6                                           0x4C6 // Unused Flag
+#define FLAG_KANTO_ITEM_VIRIDIAN_CITY_ULTRA_BALL 0x4C0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE2_PP_UP 0x4C1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE2_MAX_REVIVE 0x4C2 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_VIRIDIAN_FOREST_ULTRA_BALL 0x4C3 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_VIRIDIAN_FOREST_FULL_HEAL 0x4C4 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_VIRIDIAN_FOREST_MAX_POTION 0x4C5 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_VIRIDIAN_FOREST_RARE_CANDY 0x4C6 // Kanto (postgame)
 #define FLAG_UNUSED_0x4C7                                           0x4C7 // Unused Flag
 #define FLAG_UNUSED_0x4C8                                           0x4C8 // Unused Flag
 #define FLAG_UNUSED_0x4C9                                           0x4C9 // Unused Flag

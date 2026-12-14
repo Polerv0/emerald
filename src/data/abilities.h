@@ -284,7 +284,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         #if B_ILLUMINATE_EFFECT >= GEN_9
             COMPOUND_STRING("Accuracy can't be lowered."),
         #else
-            COMPOUND_STRING("Encounter rate increases."),
+            COMPOUND_STRING("Facilita el encuentro."),
         #endif
         .aiRating = 0,
         .breakable = TRUE,

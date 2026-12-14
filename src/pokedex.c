@@ -684,25 +684,25 @@ static const u8 sText_TenDashes[] = _("----------");
 
 static const u8 sText_UnkHeight[] = _("{CLEAR_TO 12}??'??”");
 static const u8 sText_UnkHeightMetric[] = _("???.? m");
-static const u8 sText_UnkWeight[] = _("????.? lbs.");
+static const u8 sText_UnkWeight[] = _("???,? kg");
 static const u8 sText_UnkWeightMetric[] = _("???.? kg.");
-static const u8 sText_PokedexRegistration[] = _("POKéDEX registration completed.");
+static const u8 sText_PokedexRegistration[] = _("Registro de Pokédex completo.");
 static const u8 sText_HTHeight[] = _("HT");
 static const u8 sText_WTWeight[] = _("WT");
-static const u8 sText_SearchingPleaseWait[] = _("Searching…\nPlease wait.");
-static const u8 sText_SearchCompleted[] = _("Search completed.");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching POKéMON were found.");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for POKéMON based on\nselected parameters.");
-static const u8 sText_SwitchPokedexListings[] = _("Switch POKéDEX listings.");
-static const u8 sText_ReturnToPokedex[] = _("Return to the POKéDEX.");
-static const u8 sText_SelectPokedexMode[] = _("Select the POKéDEX mode.");
-static const u8 sText_SelectPokedexListingMode[] = _("Select the POKéDEX listing mode.");
-static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted POKéMON only.");
-static const u8 sText_ListByBodyColor[] = _("List by body color.\nSpotted POKéMON only.");
-static const u8 sText_ListByType[] = _("List by type.\nOwned POKéMON only.");
-static const u8 sText_ExecuteSearchSwitch[] = _("Execute search/switch.");
+static const u8 sText_SearchingPleaseWait[] = _("Buscando…\nEspera un instante.");
+static const u8 sText_SearchCompleted[] = _("Búsqueda realizada.");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("No se encontraron Pokémon coincidentes.");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Buscar Pokémon según los\nparámetros seleccionados.");
+static const u8 sText_SwitchPokedexListings[] = _("Cambiar el orden de la Pokédex.");
+static const u8 sText_ReturnToPokedex[] = _("Volver a la Pokédex.");
+static const u8 sText_SelectPokedexMode[] = _("Elegir el modo de la Pokédex.");
+static const u8 sText_SelectPokedexListingMode[] = _("Elegir el modo de ordenar la Pokédex.");
+static const u8 sText_ListByFirstLetter[] = _("Ordenar por la inicial del nombre.\nPokémon capturados y avistados.");
+static const u8 sText_ListByBodyColor[] = _("Ordenar por colores.\nPokémon capturados y avistados.");
+static const u8 sText_ListByType[] = _("Ordenar por tipo.\nSólo Pokémon capturados.");
+static const u8 sText_ExecuteSearchSwitch[] = _("Realizar la búsqueda.");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("DON'T SPECIFY.");
+static const u8 sText_DexSearchDontSpecify[] = _("Cualquiera");
 static const u8 sText_DexSearchTypeNone[] = _("NONE");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
@@ -1181,19 +1181,19 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    [DEX_MODE_HOENN]    = {COMPOUND_STRING("HOENN region's POKéDEX"),   COMPOUND_STRING("HOENN DEX")},
-    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("National edition POKéDEX"), COMPOUND_STRING("NATIONAL DEX")},
+    [DEX_MODE_HOENN]    = {COMPOUND_STRING("Pokédex de la región de Hoenn"),   COMPOUND_STRING("Dex Hoenn")},
+    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("Edición nacional de Pokédex"), COMPOUND_STRING("Dex Nacional")},
     {},
 };
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("POKéMON are listed according to their\nnumber."),               COMPOUND_STRING("NUMERICAL MODE")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned POKéMON are listed\nalphabetically."),        COMPOUND_STRING("A TO Z MODE")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nheaviest to the lightest."), COMPOUND_STRING("HEAVIEST MODE")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nlightest to the heaviest."), COMPOUND_STRING("LIGHTEST MODE")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned POKéMON are listed from the\ntallest to the smallest."),  COMPOUND_STRING("TALLEST MODE")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("SMALLEST MODE")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("Pokémon ordenados según \nsu numeración."),               COMPOUND_STRING("Numérico")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Pokémon capturados y avistados \nordenados alfabéticamente."),        COMPOUND_STRING("Alfabético")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Pokémon capturados ordenados\nde mayor a menor peso."), COMPOUND_STRING("Más pesados")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Pokémon capturados ordenados\nde menor a mayor peso."), COMPOUND_STRING("Más ligeros")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("Pokémon capturados ordenados\nde mayor a menor altura."),  COMPOUND_STRING("Más altos")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("Pokémon capturados ordenados\nde menor a mayor altura."),  COMPOUND_STRING("Más bajos")},
     {},
 };
 

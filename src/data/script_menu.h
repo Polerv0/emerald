@@ -33,9 +33,9 @@ static const struct MenuAction MultichoiceList_ContestType[] =
     {gText_Exit},
 };
 
-const u8 gText_Decoration2[] = _("DECORATION");
-const u8 gText_PackUp[] = _("PACK UP");
-const u8 gText_Registry[] = _("REGISTRY");
+const u8 gText_Decoration2[] = _("Decoración");
+const u8 gText_PackUp[] = _("Recoger");
+const u8 gText_Registry[] = _("Registro");
 
 static const struct MenuAction MultichoiceList_BasePCWithRegistry[] =
 {
@@ -294,7 +294,7 @@ static const struct MenuAction MultichoiceList_HowsFishing[] =
     {COMPOUND_STRING("Mejorable")},
 };
 
-const u8 gText_LilycoveCity[] = _("LILYCOVE CITY");
+const u8 gText_LilycoveCity[] = _("Ciudad Calagua");
 
 static const struct MenuAction MultichoiceList_SSTidalSlateportWithBF[] =
 {
@@ -332,10 +332,10 @@ static const struct MenuAction MultichoiceList_Floors[] =
     {gText_Exit},
 };
 
-const u8 gText_RedShard[] = _("RED SHARD");
-const u8 gText_YellowShard[] = _("YELLOW SHARD");
-const u8 gText_BlueShard[] = _("BLUE SHARD");
-const u8 gText_GreenShard[] = _("GREEN SHARD");
+const u8 gText_RedShard[] = _("Parte Roja");
+const u8 gText_YellowShard[] = _("Par. Amarilla");
+const u8 gText_BlueShard[] = _("Parte Azul");
+const u8 gText_GreenShard[] = _("Parte Verde");
 
 static const struct MenuAction MultichoiceList_ShardsR[] =
 {
@@ -445,8 +445,8 @@ static const struct MenuAction MultichoiceList_ShardsRYBG[] =
 };
 
 const u8 gText_Opponent[] = _("OPPONENT");
-const u8 gText_Tourney_Tree[] = _("TOURNEY TREE");
-const u8 gText_ReadyToStart[] = _("READY TO START");
+const u8 gText_Tourney_Tree[] = _("Ver la tabla");
+const u8 gText_ReadyToStart[] = _("Empezar");
 const u8 gText_Record2[] = _("RECORD");
 const u8 gText_Rest[] = _("REST");
 const u8 gText_Retire[] = _("RETIRE");
@@ -476,8 +476,8 @@ static const struct MenuAction MultichoiceList_Tent[] =
     {COMPOUND_STRING("TIENDA AZUL")},
 };
 
-const u8 gText_TradeCenter[] = _("TRADE CENTER");
-const u8 gText_Colosseum[] = _("COLOSSEUM");
+const u8 gText_TradeCenter[] = _("Centro de cambio");
+const u8 gText_Colosseum[] = _("Coliseo");
 const u8 gText_RecordCorner[] = _("RECORD CORNER");
 
 static const struct MenuAction MultichoiceList_LinkServicesNoBerry[] =
@@ -655,10 +655,10 @@ static const struct MenuAction MultichoiceList_FrontierPassInfo[] =
     {gText_Exit},
 };
 
-const u8 gText_BattleRules[] = _("BATTLE RULES");
-const u8 gText_JudgeMind[] = _("JUDGE: MIND");
-const u8 gText_JudgeSkill[] = _("JUDGE: SKILL");
-const u8 gText_JudgeBody[] = _("JUDGE: BODY");
+const u8 gText_BattleRules[] = _("Lo básico");
+const u8 gText_JudgeMind[] = _("Mente");
+const u8 gText_JudgeSkill[] = _("Habilidad");
+const u8 gText_JudgeBody[] = _("Cuerpo");
 
 static const struct MenuAction MultichoiceList_BattleArenaRules[] =
 {
@@ -686,10 +686,10 @@ static const struct MenuAction MultichoiceList_BattleDomeRules[] =
     {gText_Exit},
 };
 
-const u8 gText_BasicRules[] = _("BASIC RULES");
-const u8 gText_SwapPartners[] = _("SWAP: PARTNER");
-const u8 gText_SwapNumber[] = _("SWAP: NUMBER");
-const u8 gText_SwapNotes[] = _("SWAP: NOTES");
+const u8 gText_BasicRules[] = _("Lo básico");
+const u8 gText_SwapPartners[] = _("Quién trueca");
+const u8 gText_SwapNumber[] = _("Qué se trueca");
+const u8 gText_SwapNotes[] = _("El trueque");
 
 static const struct MenuAction MultichoiceList_BattleFactoryRules[] =
 {
@@ -728,7 +728,7 @@ static const struct MenuAction MultichoiceList_BattlePikeRules[] =
     {gText_Exit},
 };
 
-const u8 gText_GoOn[] = _("GO ON");
+const u8 gText_GoOn[] = _("Adelante");
 
 static const struct MenuAction MultichoiceList_GoOnRecordRestRetire[] =
 {
@@ -1304,23 +1304,23 @@ const u8 *const gStdStrings[] =
     [STDSTRING_SMART] = gText_Smart,
     [STDSTRING_TOUGH] = gText_Tough,
     [STDSTRING_NORMAL] = gText_Normal,
-    [STDSTRING_SUPER] = COMPOUND_STRING("SUPER"),
-    [STDSTRING_HYPER] = COMPOUND_STRING("HYPER"),
-    [STDSTRING_MASTER] = COMPOUND_STRING("MASTER"),
-    [STDSTRING_COOL2] = COMPOUND_STRING("COOL"),
-    [STDSTRING_BEAUTY2] = COMPOUND_STRING("BEAUTY"),
-    [STDSTRING_CUTE2] = COMPOUND_STRING("CUTE"),
-    [STDSTRING_SMART2] = COMPOUND_STRING("SMART"),
-    [STDSTRING_TOUGH2] = COMPOUND_STRING("TOUGH"),
-    [STDSTRING_ITEMS] = COMPOUND_STRING("ITEMS"),
-    [STDSTRING_KEYITEMS] = COMPOUND_STRING("KEY ITEMS"),
-    [STDSTRING_POKEBALLS] = COMPOUND_STRING("POKé BALLS"),
-    [STDSTRING_TMHMS] = COMPOUND_STRING("TMs & HMs"),
-    [STDSTRING_BERRIES] = COMPOUND_STRING("BERRIES"),
-    [STDSTRING_SINGLE] = COMPOUND_STRING("SINGLE"),
-    [STDSTRING_DOUBLE] = COMPOUND_STRING("DOUBLE"),
-    [STDSTRING_MULTI] = COMPOUND_STRING("MULTI"),
-    [STDSTRING_MULTI_LINK] = COMPOUND_STRING("MULTI-LINK"),
+    [STDSTRING_SUPER] = COMPOUND_STRING("Alto"),
+    [STDSTRING_HYPER] = COMPOUND_STRING("Avanz."),
+    [STDSTRING_MASTER] = COMPOUND_STRING("Exper."),
+    [STDSTRING_COOL2] = COMPOUND_STRING("Carisma"),
+    [STDSTRING_BEAUTY2] = COMPOUND_STRING("Belleza"),
+    [STDSTRING_CUTE2] = COMPOUND_STRING("Dulzura"),
+    [STDSTRING_SMART2] = COMPOUND_STRING("Ingenio"),
+    [STDSTRING_TOUGH2] = COMPOUND_STRING("Dureza"),
+    [STDSTRING_ITEMS] = COMPOUND_STRING("Objetos"),
+    [STDSTRING_KEYITEMS] = COMPOUND_STRING("Obj. clave"),
+    [STDSTRING_POKEBALLS] = COMPOUND_STRING("Balls"),
+    [STDSTRING_TMHMS] = COMPOUND_STRING("MT / MO"),
+    [STDSTRING_BERRIES] = COMPOUND_STRING("Bayas"),
+    [STDSTRING_SINGLE] = COMPOUND_STRING("Individual"),
+    [STDSTRING_DOUBLE] = COMPOUND_STRING("Doble"),
+    [STDSTRING_MULTI] = COMPOUND_STRING("Múltiple"),
+    [STDSTRING_MULTI_LINK] = COMPOUND_STRING("Multijugador con conexión"),
     [STDSTRING_BATTLE_TOWER] = gText_BattleTower2,
     [STDSTRING_BATTLE_DOME] = gText_BattleDome,
     [STDSTRING_BATTLE_FACTORY] = gText_BattleFactory,

@@ -1346,7 +1346,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_CARBOS] =
     {
         .name = ITEM_NAME("Carburante"),
-        .pluralName = ITEM_PLURAL_NAME("Carbos"),
+        .pluralName = ITEM_PLURAL_NAME("Carburantes"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
             "Sube Velocidad base\n"
@@ -2537,7 +2537,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_MAX_MUSHROOMS] =
     {
         .name = ITEM_NAME("Maxiseta"),
-        .pluralName = ITEM_PLURAL_NAME("Max Mushrooms"),
+        .pluralName = ITEM_PLURAL_NAME("Maxiseta"),
         .price = 8000,
         .description = COMPOUND_STRING(
             "Aumenta stats\n"
@@ -3372,7 +3372,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_FOSSILIZED_FISH] =
     {
         .name = ITEM_NAME("Ictiofósil"),
-        .pluralName = ITEM_PLURAL_NAME("Fossilized Fish"),
+        .pluralName = ITEM_PLURAL_NAME("Ictiofósil"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Fósil de un antiguo\n"
@@ -3788,7 +3788,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_ARMORITE_ORE] =
     {
         .name = ITEM_NAME("Duralium"),
-        .pluralName = ITEM_PLURAL_NAME("Armorite Ore"),
+        .pluralName = ITEM_PLURAL_NAME("Duralium"),
         .price = 20,
         .description = COMPOUND_STRING(
             "Un mineral raro. Se puede\n"
@@ -3806,7 +3806,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_DYNITE_ORE] =
     {
         .name = ITEM_NAME("Maxinium"),
-        .pluralName = ITEM_PLURAL_NAME("Dynite Ore"),
+        .pluralName = ITEM_PLURAL_NAME("Maxinium"),
         .price = 20,
         .description = COMPOUND_STRING(
             "Un mineral misterioso,\n"
@@ -9583,7 +9583,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_CELL_BATTERY] =
     {
         .name = ITEM_NAME("Pila"),
-        .pluralName = ITEM_PLURAL_NAME("Cell Batteries"),
+        .pluralName = ITEM_PLURAL_NAME("Pilas"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9953,7 +9953,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_SCOPE_LENS] =
     {
         .name = ITEM_NAME("Periscopio"),
-        .pluralName = ITEM_PLURAL_NAME("Scope Lenses"),
+        .pluralName = ITEM_PLURAL_NAME("Periscopios"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -10027,7 +10027,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_WIDE_LENS] =
     {
         .name = ITEM_NAME("Lupa"),
-        .pluralName = ITEM_PLURAL_NAME("Wide Lenses"),
+        .pluralName = ITEM_PLURAL_NAME("Lupas"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10226,7 +10226,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_ZOOM_LENS] =
     {
         .name = ITEM_NAME("Telescopio"),
-        .pluralName = ITEM_PLURAL_NAME("Zoom Lenses"),
+        .pluralName = ITEM_PLURAL_NAME("Telescopios"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -13721,7 +13721,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_REVEAL_GLASS] =
     {
         .name = ITEM_NAME("Espejo veraz"),
-        .pluralName = ITEM_PLURAL_NAME("Reveal Glasses"),
+        .pluralName = ITEM_PLURAL_NAME("Espejos veraz"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
@@ -13738,7 +13738,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_DNA_SPLICERS] =
     {
         .name = ITEM_NAME("Punta ADN"),
-        .pluralName = ITEM_PLURAL_NAME("DNA Splicers"),
+        .pluralName = ITEM_PLURAL_NAME("Punta ADN"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
@@ -13819,7 +13819,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_REINS_OF_UNITY] =
     {
         .name = ITEM_NAME("Riendas unión"),
-        .pluralName = ITEM_PLURAL_NAME("Reins of Unity"),
+        .pluralName = ITEM_PLURAL_NAME("Riendas unión"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
@@ -14056,7 +14056,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_BERRY_POUCH] =
     {
         .name = ITEM_NAME("Saco bayas"),
-        .pluralName = ITEM_PLURAL_NAME("Berry Pouches"),
+        .pluralName = ITEM_PLURAL_NAME("Sacos bayas"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un contenedor conveniente\n"
@@ -14330,7 +14330,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_DEVON_PARTS] =
     {
         .name = ITEM_NAME("Piezas Devon"),
-        .pluralName = ITEM_PLURAL_NAME("Devon Parts"),
+        .pluralName = ITEM_PLURAL_NAME("Piezas Devon"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un paquete que contiene\n"
@@ -14347,7 +14347,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_GO_GOGGLES] =
     {
         .name = ITEM_NAME("Gafas aislantes"),
-        .pluralName = ITEM_PLURAL_NAME("Go-Goggles"),
+        .pluralName = ITEM_PLURAL_NAME("Gafas aislantes"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Gafas prácticas que\n"
@@ -14428,7 +14428,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_KEY_TO_ROOM_1] =
     {
         .name = ITEM_NAME("Llave habitación 1"),
-        .pluralName = ITEM_PLURAL_NAME("Keys to Room 1"),
+        .pluralName = ITEM_PLURAL_NAME("Llaves habitación 1"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Una llave que abre una\n"
@@ -14445,7 +14445,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_KEY_TO_ROOM_2] =
     {
         .name = ITEM_NAME("Llave habitación 2"),
-        .pluralName = ITEM_PLURAL_NAME("Keys to Room 2"),
+        .pluralName = ITEM_PLURAL_NAME("Llaves habitación 2"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Una llave que abre una\n"
@@ -14462,7 +14462,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_KEY_TO_ROOM_4] =
     {
         .name = ITEM_NAME("Llave habitación 4"),
-        .pluralName = ITEM_PLURAL_NAME("Keys to Room 4"),
+        .pluralName = ITEM_PLURAL_NAME("Llaves habitación 4"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Una llave que abre una\n"
@@ -14479,7 +14479,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_KEY_TO_ROOM_6] =
     {
         .name = ITEM_NAME("Llave habitación 6"),
-        .pluralName = ITEM_PLURAL_NAME("Keys to Room 6"),
+        .pluralName = ITEM_PLURAL_NAME("Llaves habitación 6"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Una llave que abre una\n"
@@ -14527,7 +14527,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_CONTEST_PASS] =
     {
         .name = ITEM_NAME("Pase de concurso"),
-        .pluralName = ITEM_PLURAL_NAME("Contest Passes"),
+        .pluralName = ITEM_PLURAL_NAME("Pases de concurso"),
         .price = 0,
         .description = COMPOUND_STRING(
             "El pase necesario\n"
@@ -14592,7 +14592,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_GOLD_TEETH] =
     {
         .name = ITEM_NAME("Dentadura de oro"),
-        .pluralName = ITEM_PLURAL_NAME("Gold Teeth"),
+        .pluralName = ITEM_PLURAL_NAME("Dentadura de oro"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Dentadura dorada perdida\n"
@@ -14656,7 +14656,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TRI_PASS] =
     {
         .name = ITEM_NAME("Tri-ticket"),
-        .pluralName = ITEM_PLURAL_NAME("Tri-Passes"),
+        .pluralName = ITEM_PLURAL_NAME("Tri-tickets"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un pase para los ferris\n"
@@ -14673,7 +14673,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_RAINBOW_PASS] =
     {
         .name = ITEM_NAME("Iris-ticket"),
-        .pluralName = ITEM_PLURAL_NAME("Rainbow Passes"),
+        .pluralName = ITEM_PLURAL_NAME("Iris-tickets"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Para los ferris que van\n"
@@ -14689,7 +14689,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TEA] =
     {
         .name = ITEM_NAME("Té"),
-        .pluralName = ITEM_PLURAL_NAME("Tea"),
+        .pluralName = ITEM_PLURAL_NAME("Tés"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un té que quita la sed\n"
@@ -14706,7 +14706,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_RUBY] =
     {
         .name = ITEM_NAME("Rubí"),
-        .pluralName = ITEM_PLURAL_NAME("Rubies"),
+        .pluralName = ITEM_PLURAL_NAME("Rubíes"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Una gema roja y\n"
@@ -14954,7 +14954,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_SCROLL_OF_DARKNESS] =
     {
         .name = ITEM_NAME("Manuscrito sombras"),
-        .pluralName = ITEM_PLURAL_NAME("Scrolls of Darkness"),
+        .pluralName = ITEM_PLURAL_NAME("Manuscritos sombras"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un pergamino peculiar\n"
@@ -14973,7 +14973,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_SCROLL_OF_WATERS] =
     {
         .name = ITEM_NAME("Manuscrito aguas"),
-        .pluralName = ITEM_PLURAL_NAME("Scrolls of Waters"),
+        .pluralName = ITEM_PLURAL_NAME("Manuscritos aguas"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Un pergamino peculiar\n"
@@ -15682,7 +15682,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_FRESH_START_MOCHI] =
     {
         .name = ITEM_NAME("Mochi reinicio"),
-        .pluralName = ITEM_PLURAL_NAME("Fresh-Start Mochi"),
+        .pluralName = ITEM_PLURAL_NAME("Mochis reinicio"),
         .price = 300,
         .description = COMPOUND_STRING(
             "Un objeto que reinicia\n"
@@ -15769,7 +15769,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_REMEDY] =
     {
         .name = ITEM_NAME("Remedio"),
-        .pluralName = ITEM_PLURAL_NAME("Remedies"),
+        .pluralName = ITEM_PLURAL_NAME("Remedios"),
         .price = 150,
         .description = COMPOUND_STRING(
             "Un polvo amargo\n"
@@ -15789,16 +15789,15 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_FINE_REMEDY] =
     {
         .name = ITEM_NAME("Superremedio"),
-        .pluralName = ITEM_PLURAL_NAME("Fine Remedies"),
+        .pluralName = ITEM_PLURAL_NAME("Superremedios"),
         .price = 150,
         .description = COMPOUND_STRING(
             "Un polvo amargo\n"
             "que restaura PS\n"
-            "en 100 puntos."
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 60 points."),
+            "en 60 puntos."),
         #else
-            "by 50 points."),
+            "en 50 puntos."),
         #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -15814,16 +15813,15 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_SUPERB_REMEDY] =
     {
         .name = ITEM_NAME("Hiperremedio"),
-        .pluralName = ITEM_PLURAL_NAME("Superb Remedies"),
+        .pluralName = ITEM_PLURAL_NAME("Hiperremedios"),
         .price = 750,
         .description = COMPOUND_STRING(
             "Un polvo amargo\n"
             "que restaura PS\n"
-            "en 150 puntos."
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 120 points."),
+            "en 120 puntos."),
         #else
-            "by 200 points."),
+            "en 200 puntos."),
         #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -15960,7 +15958,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TWICE_SPICED_RADISH] =
     {
         .name = ITEM_NAME("Encurtidoble"),
-        .pluralName = ITEM_PLURAL_NAME("Twice-Spiced Radishes"),
+        .pluralName = ITEM_PLURAL_NAME("Encurtidobles"),
         .price = 1600,
         .description = COMPOUND_STRING("?????"),
         .pocket = POCKET_ITEMS,

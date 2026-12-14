@@ -3613,8 +3613,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         }),
     #else
         .description = COMPOUND_STRING(
-            "Tucks in the head, then\n"
-            "attacks on the next turn."),
+            "1{SUPER_ER} turno: se prepara.\n2º: da el cabezazo."),
     #endif
         .effect = EFFECT_TWO_TURNS_ATTACK,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 130 : 100,
@@ -7590,8 +7589,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "ataque eléctrico posterior."),
         #else
         .description = COMPOUND_STRING(
-            "Charges power to boost the\n"
-            "Electric move used next."),
+            "Recarga energía y sube el\nataque eléctrico posterior."),
         #endif
     #else
         #if B_CHARGE_SPDEF_RAISE >= GEN_5

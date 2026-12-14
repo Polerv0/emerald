@@ -9,8 +9,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_DESK,
         .price = 0,
         .description = COMPOUND_STRING(
-            "A small desk built\n"
-            "for one."),
+            "Mesa pequeña para\nuna sola persona."),
         .tiles = DecorGfx_SMALL_DESK,
         .icon = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     },
@@ -1881,9 +1880,7 @@ const struct Decoration gDecorations[] =
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "A large doll.\n"
-            "Place it on a mat\n"
-            "or a desk."),
+            "Muñeco grande.\nPonlo en una mesa\no tapete."),
         .tiles = DecorGfx_REGISTEEL_DOLL,
         .icon = {gDecorIcon_RegisteelDoll, gDecorIconPalette_RegisteelDoll},
     }

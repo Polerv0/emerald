@@ -2515,8 +2515,8 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("RED FLUTE"),
         COMPOUND_STRING("WHITE FLUTE"),
         COMPOUND_STRING("BLACK FLUTE"),
-        COMPOUND_STRING("PRETTY CHAIR"),
-        COMPOUND_STRING("PRETTY DESK"),
+        COMPOUND_STRING("SILLA BONITA"),
+        COMPOUND_STRING("MESA BONITA"),
         gText_Exit
     },
     [SCROLL_MULTI_POKEMON_FAN_CLUB_RATER] =
@@ -5322,7 +5322,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("Now on:");
+static const u8 sText_NowOn[] = _("Estás en:");
 
 void DrawElevatorCurrentFloorWindow(void)
 {

@@ -10,6 +10,7 @@ misma clave y nuestro texto es idéntico al inglés original de upstream en COMM
 import os, re, subprocess, sys
 from collections import defaultdict
 
+JAPONES = re.compile(r'[\u3040-\u30ff\u4e00-\u9fff]')
 DESIG = re.compile(r'\[\s*([A-Za-z_][A-Za-z0-9_]*)\s*\]\s*=')
 FIELD = re.compile(r'\.([A-Za-z_][A-Za-z0-9_]*)\s*=')
 DECL = re.compile(r'(?<![.\w])([A-Za-z_][A-Za-z0-9_]*)\s*(\[[^\]]*\]\s*)*=(?!=)')
@@ -96,6 +97,8 @@ def main():
                 continue
             if c != E[k]:
                 skipped += 1; log.append(f'{f} {k}: nuestro={c[:50]!r} original={E[k][:50]!r}')
+                continue
+            if JAPONES.search(tc) or k[0] == 'BuildDateTime':
                 continue
             repl.append((s, e, theirs[ts:te]))
         for s, e, new in sorted(repl, reverse=True):

@@ -296,8 +296,8 @@ static const u8 *const sBattleInfoDetailStatLabels[B_INFO_DETAIL_STAT_ROW_COUNT]
 {
     COMPOUND_STRING("Attack"),
     COMPOUND_STRING("Defense"),
-    COMPOUND_STRING("Sp. Atk"),
-    COMPOUND_STRING("Sp. Def"),
+    COMPOUND_STRING("At. Esp."),
+    COMPOUND_STRING("Def. Esp."),
     COMPOUND_STRING("Speed"),
     COMPOUND_STRING("Accuracy"),
     COMPOUND_STRING("Evasion"),
@@ -334,7 +334,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_SANDSTORM] =
     {
-        COMPOUND_STRING("Sandstorm"),
+        COMPOUND_STRING("Tormenta arena"),
         COMPOUND_STRING("Pokémon that are not Rock, Ground, or Steel types take damage equal to 1/16 of their max HP at the end of every turn. Boosts the Sp. Def stats of Rock-type Pokémon by 50%.")
     },
     [INFO_SNOW] =
@@ -344,32 +344,32 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_ELECTRIC_TERRAIN] =
     {
-        COMPOUND_STRING("Electric Terrain"),
+        COMPOUND_STRING("Campo eléctrico"),
         COMPOUND_STRING("Pokémon on the ground have the power of their Electric-type moves boosted by 30% and they cannot fall asleep.")
     },
     [INFO_GRASSY_TERRAIN] =
     {
-        COMPOUND_STRING("Grassy Terrain"),
+        COMPOUND_STRING("Campo hierba"),
         COMPOUND_STRING("Pokémon on the ground have the power of their Grass-type moves boosted by 30% and they have 1/16 of their max HP restored at the end of every turn.")
     },
     [INFO_MISTY_TERRAIN] =
     {
-        COMPOUND_STRING("Misty Terrain"),
+        COMPOUND_STRING("Campo niebla"),
         COMPOUND_STRING("Halves the damage dealt by Dragon-type moves used against Pokémon on the ground. Pokémon on the ground are also immune to status conditions and cannot become confused.")
     },
     [INFO_TRICK_ROOM] =
     {
-        COMPOUND_STRING("Trick Room"),
+        COMPOUND_STRING("Espacio raro"),
         COMPOUND_STRING("Pokémon with lower Speed stats move first.")
     },
     [INFO_MAGIC_ROOM] =
     {
-        COMPOUND_STRING("Magic Room"),
+        COMPOUND_STRING("Zona mágica"),
         COMPOUND_STRING("Most held items do not work.")
     },
     [INFO_WONDER_ROOM] =
     {
-        COMPOUND_STRING("Wonder Room"),
+        COMPOUND_STRING("Zona extraña"),
         COMPOUND_STRING("Pokémon's Defense and Sp. Def stats are swapped.")
     },
     [INFO_CRITICAL_HIT_BOOST] =
@@ -389,7 +389,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_NIGHTMARE] =
     {
-        COMPOUND_STRING("Nightmare"),
+        COMPOUND_STRING("Pesadilla"),
         COMPOUND_STRING("The Pokémon will lose HP each turn as long as it is sleeping.")
     },
     [INFO_DROWSY] =
@@ -414,12 +414,12 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_TAILWIND] =
     {
-        COMPOUND_STRING("Tailwind"),
+        COMPOUND_STRING("Viento afín"),
         COMPOUND_STRING("Doubles the Pokémon's Speed stat.")
     },
     [INFO_LUCKY_CHANT] =
     {
-        COMPOUND_STRING("Lucky Chant"),
+        COMPOUND_STRING("Conjuro"),
         COMPOUND_STRING("The opponent's moves won't result in a critical hit.")
     },
     [INFO_GRUDGE] =
@@ -449,7 +449,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_LOCK_ON] =
     {
-        COMPOUND_STRING("Lock-On"),
+        COMPOUND_STRING("Fijar blanco"),
         COMPOUND_STRING("On the next turn after gaining the Locked On status, the Pokémon's move will not miss if targeting the Pokémon that was locked onto.")
     },
     [INFO_EMBARGO] =
@@ -474,12 +474,12 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_SAFEGUARD] =
     {
-        COMPOUND_STRING("Safeguard"),
+        COMPOUND_STRING("Velo sagrado"),
         COMPOUND_STRING("The Pokémon is immune to status conditions and cannot become confused.")
     },
     [INFO_STEALTH_ROCK] =
     {
-        COMPOUND_STRING("Stealth Rock"),
+        COMPOUND_STRING("Trampa rocas"),
         COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage differs depending on the Pokémon's type matchup with the Rock type.")
     },
     [INFO_STOCKPILING] =
@@ -494,22 +494,22 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_TELEKINESIS] =
     {
-        COMPOUND_STRING("Telekinesis"),
+        COMPOUND_STRING("Telequinesis"),
         COMPOUND_STRING("Moves used against the Pokémon will hit without fail, except for one-hit KO moves. Also, Ground-type moves won't hit the Pokémon.")
     },
     [INFO_MAGNET_RISE] =
     {
-        COMPOUND_STRING("Magnet Rise"),
+        COMPOUND_STRING("Levitón"),
         COMPOUND_STRING("The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.")
     },
     [INFO_TOXIC_SPIKES] =
     {
-        COMPOUND_STRING("Toxic Spikes"),
+        COMPOUND_STRING("Púas tóxicas"),
         COMPOUND_STRING("Pokémon that switch into battle will be poisoned or, if 2 layers of Toxic Spikes are set, badly poisoned. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
     },
     [INFO_MUD_SPORT] =
     {
-        COMPOUND_STRING("Mud Sport"),
+        COMPOUND_STRING("Chapoteolodo"),
         COMPOUND_STRING("The power of Electric-type moves will be halved.")
     },
     [INFO_WISH] =
@@ -519,7 +519,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_STICKY_WEB] =
     {
-        COMPOUND_STRING("Sticky Web"),
+        COMPOUND_STRING("Red viscosa"),
         COMPOUND_STRING("Pokémon that switch into battle will have their Speed stats lowered by 1 stage. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
     },
     [INFO_INGRAIN] =
@@ -539,7 +539,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_LIGHT_SCREEN] =
     {
-        COMPOUND_STRING("Light Screen"),
+        COMPOUND_STRING("Pantalla luz"),
         COMPOUND_STRING("Halves the damage taken from special moves. In Double Battles, this damage is reduced by 1/3 instead.")
     },
     [INFO_REFLECT] =
@@ -564,7 +564,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_WATER_SPORT] =
     {
-        COMPOUND_STRING("Water Sport"),
+        COMPOUND_STRING("Hidrochorro"),
         COMPOUND_STRING("The power of Fire-type moves will be halved.")
     },
     [INFO_DESTINY_BOND] =
@@ -574,7 +574,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_FORESTS_CURSE] =
     {
-        COMPOUND_STRING("Forest's Curse"),
+        COMPOUND_STRING("Condena silvana"),
         COMPOUND_STRING("The Pokémon gains the Grass type.")
     },
     [INFO_LEECH_SEED] =
@@ -614,12 +614,12 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_AQUA_RING] =
     {
-        COMPOUND_STRING("Aqua Ring"),
+        COMPOUND_STRING("Acua aro"),
         COMPOUND_STRING("The Pokémon has 1/16 of its max HP restored at the end of every turn.")
     },
     [INFO_AUTOTOMIZE] =
     {
-        COMPOUND_STRING("Autotomize"),
+        COMPOUND_STRING("Aligerar"),
         COMPOUND_STRING("The Pokémon's weight is reduced, and its Speed is sharply increased.")
     },
     [INFO_SMACK_DOWN] =
@@ -664,7 +664,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_PSYCHIC_TERRAIN] =
     {
-        COMPOUND_STRING("Psychic Terrain"),
+        COMPOUND_STRING("Campo psíquico"),
         COMPOUND_STRING("Pokémon on the ground have the power of their Psychic-type moves boosted by 30% and they are immune to priority moves.")
     },
     [INFO_THROAT_CHOP] =
@@ -674,22 +674,22 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_AURORA_VEIL] =
     {
-        COMPOUND_STRING("Aurora Veil"),
+        COMPOUND_STRING("Velo aurora"),
         COMPOUND_STRING("Halves the damage taken from physical and special moves. In Double Battles, this damage is reduced by 1/3 instead.")
     },
     [INFO_LASER_FOCUS] =
     {
-        COMPOUND_STRING("Laser Focus"),
+        COMPOUND_STRING("Aguzar"),
         COMPOUND_STRING("The next move used will always result in a critical hit.")
     },
     [INFO_TAR_SHOT] =
     {
-        COMPOUND_STRING("Tar Shot"),
+        COMPOUND_STRING("Alquitranazo"),
         COMPOUND_STRING("The Pokémon has been made weaker to Fire-type moves.")
     },
     [INFO_OCTOLOCK] =
     {
-        COMPOUND_STRING("Octolock"),
+        COMPOUND_STRING("Octopresa"),
         COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both lowered with each passing turn.")
     },
     [INFO_WIDE_OPEN] =
@@ -700,27 +700,27 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     // G-Max effects
     [INFO_G_MAX_WILDFIRE] =
     {
-        COMPOUND_STRING("G-Max Wildfire"),
+        COMPOUND_STRING("Gigallamarada"),
         COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn for four turns.")
     },
     [INFO_G_MAX_VOLCALITH] =
     {
-        COMPOUND_STRING("G-Max Volcalith"),
+        COMPOUND_STRING("Gigarroca ígnea"),
         COMPOUND_STRING("Pokémon that are not Rock types will take damage every turn for four turns.")
     },
     [INFO_G_MAX_STEELSURGE] =
     {
-        COMPOUND_STRING("G-Max Steelsurge"),
+        COMPOUND_STRING("Gigatrampa acero"),
         COMPOUND_STRING("Pokémon that switch into battle will take damage.")
     },
     [INFO_G_MAX_VINE_LASH] =
     {
-        COMPOUND_STRING("G-Max Vine Lash"),
+        COMPOUND_STRING("Gigalianas"),
         COMPOUND_STRING("Pokémon that are not Grass types will take damage every turn for four turns.")
     },
     [INFO_G_MAX_CANNONADE] =
     {
-        COMPOUND_STRING("G-Max Cannonade"),
+        COMPOUND_STRING("Gigacañonazo"),
         COMPOUND_STRING("Pokémon that are not Water types will take damage every turn for four turns.")
     },
     [INFO_FOG] =
@@ -795,12 +795,12 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_FLASH_FIRE] =
     {
-        COMPOUND_STRING("Flash Fire"),
+        COMPOUND_STRING("Absorbe fuego"),
         COMPOUND_STRING("Boosts the power of the Pokémon's Fire-type moves by 50%.")
     },
     [INFO_MICLE_BERRY] =
     {
-        COMPOUND_STRING("Micle Berry"),
+        COMPOUND_STRING("Baya Lagro"),
         COMPOUND_STRING("Boosts the accuracy of the Pokémon's next move by 20%.")
     },
 };
@@ -1806,7 +1806,7 @@ static void Detail_RefreshItemAbilityWindow(void)
 static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 33;
-    text.string = COMPOUND_STRING("Held Item");
+    text.string = COMPOUND_STRING("Obj Equipado");
     PrintTextOnWindow(&text);
 
     enum Item heldItem = gBattleMons[battler].item;

@@ -1356,10 +1356,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 5,
         .weight = 95,
         .description = COMPOUND_STRING(
-            "It rapidly contracts and relaxes its\n"
-            "muscles to generate electricity. Its\n"
-            "body shines if endangered. It flees\n"
-            "while the foe is momentarily blinded."),
+            "Produce electricidad contrayendo sus\n"
+			"músculos. Si siente peligro, su\n"
+			"pelaje brilla resplandeciente."),
         .pokemonScale = 432,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1950,10 +1949,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
-            "It weaves a cloak together with sand, mud,\n"
-            "and silk it spits out. This earthen cloak\n"
-            "is ruined by wind and rain, so the Pokémon\n"
-            "hides away in caves and other such places."),
+            "Teje una capa con arena, barro y seda que\n"
+            "escupa. Esta capa terrosa se estropea con el\n"
+            "viento y la lluvia, por lo que el Pokémon\n"
+            "se esconde en cuevas y lugares similares."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -2019,10 +2018,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
-            "When confronted by a lack of other\n"
-            "materials, Burmy will create its cloak\n"
-            "using dust and refuse. The cloak seems to\n"
-            "be more comfortable than one would think."),
+            "Cuando se enfrenta a la falta de otros\n"
+            "materiales, Burmy crea su capa usando\n"
+            "polvo y residuos. La capa parece ser\n"
+            "más cómoda de lo que se podría pensar."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -2220,10 +2219,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
-            "Its body, composed of refuse, blends in to\n"
-            "the scenery enough to be inconspicuous.\n"
-            "This seems to be the perfect way for it to\n"
-            "evade the detection of predators."),
+            "Su cuerpo, compuesto de desechos, se integra\n"
+            "tanto con el paisaje que pasa inadvertido.\n"
+            "Esta parece ser la manera perfecta para\n"
+            "evitar la detección de depredadores."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2355,10 +2354,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 55,
         .description = COMPOUND_STRING(
-            "A Pokémon formed by three others.\n"
-            "It constantly gathers honey from flowers\n"
-            "to please Vespiquen. At night, they\n"
-            "cluster to form a beehive and sleep."),
+            "El trío se forma al nacer y se pasa\n"
+			"la vida recogiendo miel de las flores\n"
+			"para satisfacer a Vespiquen."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2914,10 +2912,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 5,
         .weight = 93,
         .description = COMPOUND_STRING(
-            "Cherrim takes this form on sunny days.\n"
-            "Its faint scent entices bug Pokémon to it.\n"
-            "It immediately closes its petals and\n"
-            "becomes immobile once the sun hides."),
+            "Toma esta forma en los días soleados.\n"
+            "Su débil aroma atrae a los bichos hacia él.\n"
+            "Inmediatamente cierra sus pétalos y se\n"
+            "vuelve inmóvil cuando el sol se oculta."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3053,10 +3051,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 63,
         .description = COMPOUND_STRING(
-            "It's capable of spending a limited amount\n"
-            "of time on land until their skin dries out.\n"
-            "One theory suggests that living in cold\n"
-            "seas causes Shellos to take on this form."),
+            "Es capaz de pasar un tiempo limitado\n"
+            "en tierra hasta que su piel se seque.\n"
+            "Una teoría sugiere que vivir en mares\n"
+            "fríos causa que adopte esta forma."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3183,10 +3181,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 9,
         .weight = 299,
         .description = COMPOUND_STRING(
-            "Found more often on land than in the sea.\n"
-            "They normally live in rocky seashores, but\n"
-            "when cloudy or rainy, they can sometimes\n"
-            "be found on mountains, far from the sea."),
+            "Es más visible en tierra que en mar.\n"
+            "Usualmente viven en costas rocosas,\n"
+            "pero cuando está nublado o llueve, se\n"
+            "pueden encontrar  lejos del mar."),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -3535,10 +3533,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 13,
         .weight = 283,
         .description = COMPOUND_STRING(
-            "Mega Evolution awakens its combative\n"
-            "instincts. It has shed any fur that got in\n"
-            "the way of its attacks.\n"
-            "crescent."),
+            "La Mega despierta sus instintos\n"
+            "combativos. Ha eliminado cualquier\n"
+            "pelaje que estorbara en sus ataques."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4441,10 +4438,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 19,
         .weight = 950,
         .description = COMPOUND_STRING(
-            "Excess energy melted its arms and wings\n"
-            "into giant scythes, sending it mad with\n"
-            "rage. It swings its scythes wildly and\n"
-            "slices the ground to pieces."),
+            "La energía en exceso fundió sus brazos\n"
+            "y alas en enormes hoces, volviendolo\n"
+            "loco de ira. Balancea sus hoces de forma\n"
+            "salvaje y corta el suelo en pedazos."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -4720,10 +4717,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 13,
         .weight = 575,
         .description = COMPOUND_STRING(
-            "It readies itself to face its enemies by\n"
-            "focusing its mental energies. Its fighting\n"
-            "style can be summed up in a single word:\n"
-            "heartless."),
+            "Se prepara para enfrentar a sus rivales\n"
+            "concentrando sus energías mentales. Su\n"
+            "estilo de lucha se puede resumir en una\n"
+            "sola palabra: despiadado."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4851,10 +4848,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 8,
         .weight = 495,
         .description = COMPOUND_STRING(
-            "Hippopotas shuts its nostrils tight when\n"
-            "travelling through sand. Instead of\n"
-            "perspiration, it expels grains of sand\n"
-            "from its body."),
+            "Se embadurna de arena para protegerse\n"
+			"de los gérmenes. Se desplaza por la\n"
+			"arena del desierto."),
         .pokemonScale = 366,
         .pokemonOffset = 11,
         .trainerScale = 257,
@@ -5760,10 +5756,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 27,
         .weight = 1850,
         .description = COMPOUND_STRING(
-            "The sprouts on Abomasnow's back grow into\n"
-            "great shafts of ice when it Mega Evolves.\n"
-            "Dislikes associating with others and\n"
-            "chooses to live quietly deep in mountains."),
+            "Los brotes de su espalda crecen\n"
+            "en grandes columnas de hielo cuando\n"
+            "Mega Evoluciona. Odia juntarse con\n"
+            "otros y elige vivir solo en la montaña."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -5919,10 +5915,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "If the convection microwave oven is\n"
-            "not working properly, then the Rotom\n"
-            "inhabiting it will become lethargic. It\n"
-            "makes mischief by turning up the heat."),
+            "Si el microondas de convección no está\n"
+            "funcionando correctamente, el Rotom que\n"
+            "lo habita se volverá letárgico. Luego\n"
+            "quemará tu ropa favorita en una travesura."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5995,10 +5991,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "It enjoys coming up with water-based\n"
-            "pranks. The model of washing machine that\n"
-            "Rotom can inspirit has been discontinued,\n"
-            "so they are now traded at high prices."),
+            "Disfruta de hacer travesuras basadas en agua.\n"
+            "El modelo de lavadora que Rotom puede inspirar\n"
+            "ha sido descontinuado, por lo que ahora se\n"
+            "comercian a altos precios."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6070,10 +6066,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "In this form, Rotom likes to play freezing\n"
-            "cold pranks. You may find it's turned the\n"
-            "bath you just filled to solid ice!\n"
-            "It battles by spewing cold air."),
+            "En esta forma, a Rotom le gusta hacer\n"
+            "travesuras congelantes. ¡Puedes encontrar\n"
+            "que ha convertido el baño en hielo\n"
+            "sólido! Lucha lanzando aire frío."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6144,10 +6140,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "The first appliance developed that Rotom\n"
-            "coud inspirit was the electric fan. It uses\n"
-            "its power over wind in its pranks, happily\n"
-            "blowing any important documents it finds."),
+            "El primer electrodoméstico que Rotom\n"
+            "pudo inspirar fue el ventilador eléctrico. Utiliza\n"
+            "su poder sobre el viento en sus travesuras, soplando\n"
+            "cualquier documento importante que encuentre."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6243,10 +6239,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "The lawn mower is an appliance that led to\n"
-            "the development of the Rotom Dex. It will\n"
-            "mow down grass and flowers, then swagger\n"
-            "around with pride at its accomplishments."),
+            "El cortacésped es un electrodoméstico que\n"
+            "llevó al desarrollo del Rotom Dex. Cortará\n"
+            "césped y flores, y luego se pavoneará con\n"
+            "orgullo por sus logros."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6634,7 +6630,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .description = COMPOUND_STRING(
             "Radiant light caused Dialga to take on a\n"
             "form bearing a striking resemblance to the\n"
-            "creator Pokémon. It wields such a colossal\n"
+            "creator Pokémon. It wields such a Colosal\n"
             "strength that this might be its true form."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
@@ -6999,10 +6995,9 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 37,
         .weight = 4200,
         .description = COMPOUND_STRING(
-            "There is an enduring legend that\n"
-            "states this Pokémon shaped Regirock,\n"
-            "Regice, and Registeel out of clay, ice,\n"
-            "and magma."),
+            "Se dice que usó rocas, magma y un hielo\n"
+			"especial de montaña para crear Pokémon\n"
+			"con su aspecto."),
         .pokemonScale = 256,
         .pokemonOffset = 2,
         .trainerScale = 610,
@@ -7148,10 +7143,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 69,
         .weight = 6500,
         .description = COMPOUND_STRING(
-            "Giratina loses its legs upon changing into\n"
-            "this form. It's believed it hails from a\n"
-            "world where the heavens and the earth\n"
-            "are as one."),
+            "Giratina pierde sus patas al cambiar a\n"
+            "esta forma. Se cree que proviene de un\n"
+            "mundo donde los cielos y la tierra\n"
+            "son uno solo."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 614,
@@ -7702,10 +7697,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .height = 4,
         .weight = 52,
         .description = COMPOUND_STRING(
-            "Upon taking in the scent of a particular\n"
-            "rare flower, Shaymin is enveloped in light\n"
-            "and its tiny body transforms, confering\n"
-            "the power of flight upon it."),
+            "Al tomar el aroma de una flor rara en\n"
+            "particular, Shaymin se envuelve en luz\n"
+            "y su pequeño cuerpo se transforma,\n"
+            "otorgándole el poder de volar."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,

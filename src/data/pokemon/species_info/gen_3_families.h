@@ -10505,10 +10505,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 12,
         .weight = 490,
         .description = COMPOUND_STRING(
-            "As the energy of Mega Evolution fills it,\n"
-            "its fur bristles. What you see on its back\n"
-            "are not true wings, and this Pokémon isn't\n"
-            "able to fly."),
+            "A medida que la energía de la Mega lo\n"
+            "llena, su pelaje se eriza. Lo que se ve en\n"
+            "su espalda no son alas reales, y\n"
+            "no es capaz de volar."),
         .pokemonScale = 301,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -10799,9 +10799,9 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 21,
         .weight = 3502,
         .description = COMPOUND_STRING(
-            "The power of Mega Evolution was so strong\n"
-            "that it smashed Glalie's jaw. Its inability\n"
-            "to eat very well leaves Glalie irritated."),
+            "El poder de la Mega fue tan fuerte\n"
+            "que rompió su mandíbula. Su incapacidad\n"
+            "para comer bien le enfada."),
         .pokemonScale = 256,
         .pokemonOffset = 3,
         .trainerScale = 344,
@@ -11840,10 +11840,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 18,
         .weight = 1126,
         .description = COMPOUND_STRING(
-            "Mega Evolution fuels its brutality, and it\n"
-            "may even turn on the Trainer who raised it.\n"
-            "It's been dubbed the blood-soaked.\n"
-            "crescent."),
+            "La Mega alimenta su brutalidad, y\n"
+            "puede incluso volverse contra el amo\n"
+            "que lo crió. Se apodó como “el creciente\n"
+            "empapado en sangre.”"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -11913,10 +11913,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 6,
         .weight = 952,
         .description = COMPOUND_STRING(
-            "When Beldum gather in a swarm, they move\n"
-            "in perfect unison as if they were but one\n"
-            "Pokémon. They communicate with each other\n"
-            "using brain waves."),
+            "Cuando los Beldum van en enjambre, se\n"
+			"mueven al unísono en perfecta armonía,\n"
+			"como si fueran un solo Pokémon.\n"
+			"Se comunican por ondas cerebrales."),
         .pokemonScale = 414,
         .pokemonOffset = -1,
         .trainerScale = 256,
@@ -12139,9 +12139,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 25,
         .weight = 9429,
         .description = COMPOUND_STRING(
-            "When it knows it can't win, it digs the\n"
-            "claws on its legs into its opponent and\n"
-            "starts the countdown to a big explosion."),
+            "Cuando sabe que no puede ganar, clava\n"
+            "las garras de sus patas en su rival y\n"
+            "comienza la cuenta regresiva para una\n"
+            "gran explosión."),
         .pokemonScale = 256,
         .pokemonOffset = 4,
         .trainerScale = 447,
@@ -12533,10 +12534,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 18,
         .weight = 520,
         .description = COMPOUND_STRING(
-            "Its body is smaller than Mega Latios's\n"
-            "body. It is more agile and can make very\n"
-            "sharp turns. When it Mega Evolves, its\n"
-            "defensive strength grows substantially."),
+            "Es más pequeño que Mega Latios.\n"
+            "Es más ágil y puede hacer giros\n"
+            "muy bruscos. Cuando Mega Evoluciona, su\n"
+            "fuerza defensiva crece mucho."),
         .pokemonScale = 304,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -12692,10 +12693,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 23,
         .weight = 700,
         .description = COMPOUND_STRING(
-            "It's larger than Mega Latias, and can\n"
-            "achieve higher speeds in flight.\n"
-            "This Pokémon can use its speed in battle\n"
-            "to unleash a flurry of attacks."),
+            "Es más grande que Mega Latias y puede\n"
+            "alcanzar mayores velocidades en vuelo.\n"
+            "Puede usar su velocidad en batalla\n"
+            "para desatar una ráfaga de ataques."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 294,
@@ -12847,10 +12848,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 98,
         .weight = 4300,
         .description = COMPOUND_STRING(
-            "When Kyogre roared, water poured forth\n"
-            "and the seas spread outward.\n"
-            "Dark clouds enshrouded the world,\n"
-            "and the deluge fell upon all…"),
+            "Cuando Kyogre rugió, el agua brotó\n"
+            "y los mares se expandieron.\n"
+            "Nubes oscuras cubrieron el mundo,\n"
+            "y el diluvio cayó sobre todos…"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 515,
@@ -13001,10 +13002,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 50,
         .weight = 9997,
         .description = COMPOUND_STRING(
-            "When Groudon howled, the earth swelled and\n"
-            "the land grew wide. The sun blazed atop\n"
-            "and all the world around the creature\n"
-            "was enveloped in incandescent heat."),
+            "Cuando Groudon aulló, la tierra se hinchó y\n"
+            "el suelo se expandió. El sol brillaba en lo alto\n"
+            "y todo el mundo alrededor de la criatura\n"
+            "quedó envuelto en un calor incandescente."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 515,
@@ -13159,10 +13160,10 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .height = 108,
         .weight = 3920,
         .description = COMPOUND_STRING(
-            "Particles stream from the filaments that\n"
-            "extend from its jaw. They can control the\n"
-            "density and humidity of the air, allowing\n"
-            "Rayquaza to manipulate the weather."),
+            "Las partículas fluyen desde los hilos\n"
+            "que salen desde su mandíbula. Pueden\n"
+            "controlar la densidad y humedad del\n"
+            "aire, permitiendo que manipule el clima."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 448,

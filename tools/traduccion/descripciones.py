@@ -118,4 +118,5 @@ def main():
     if '--informe' in sys.argv:
         open(sys.argv[sys.argv.index('--informe') + 1], 'w', encoding='utf-8').write('\n'.join(informe) + '\n')
 
-main()
+if __name__ == "__main__":
+    main()

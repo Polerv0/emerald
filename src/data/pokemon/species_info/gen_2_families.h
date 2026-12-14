@@ -2236,10 +2236,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 14,
         .weight = 615,
         .description = COMPOUND_STRING(
-            "Massive amounts of energy intensely\n"
-            "stimulated Ampharos's cells, apparently\n"
-            "awakening its long-sleeping dragon's\n"
-            "blood."),
+            "Una enorme cantidad de energía estimuló\n"
+            "las células de Ampharos, despertando\n"
+            "la sangre de dragón que llevaba\n"
+            "largo tiempo dormida."),
         .pokemonScale = 256,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3344,10 +3344,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 19,
         .weight = 515,
         .description = COMPOUND_STRING(
-            "This six-legged Pokémon is easily capable\n"
-            "of transporting an adult in flight. It is\n"
-            "adept at biting apart foes while flying\n"
-            "by at high speed."),
+            "Pasa volando a gran velocidad al lado\n"
+			"de sus enemigos y los destroza con\n"
+			"su potente mandíbula."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -3438,10 +3437,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 4,
         .weight = 85,
         .description = COMPOUND_STRING(
-            "Wooper usually live in water but come\n"
-            "out onto land seeking food occasionally.\n"
-            "On land, they coat their bodies with a\n"
-            "gooey, toxic film."),
+            "Suele vivir en el agua, pero también es\n"
+			"posible verle en tierra en busca de comida.\n"
+			"Cuando está en terreno firme, se cubre\n"
+			"con una película viscosa y tóxica."),
         .pokemonScale = 479,
         .pokemonOffset = 21,
         .trainerScale = 256,
@@ -4748,10 +4747,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 45,
         .weight = 474,
         .description = COMPOUND_STRING(
-            "A recent study uncovered that the\n"
-            "number of segments a Dudunsparce's\n"
-            "body has is determined by the\n"
-            "Pokémon's genes."),
+            "En un estudio reciente se descubrió\n"
+            "que el número de segmentos de su\n"
+            "cuerpo está determinado por su\n"
+            "genética."),
         .pokemonScale = 356,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -5505,10 +5504,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 17,
         .weight = 625,
         .description = COMPOUND_STRING(
-            "A tremendous influx of energy builds it up,\n"
-            "but when Mega Evolution ends, Heracross\n"
-            "is bothered by terrible soreness in its\n"
-            "muscles."),
+            "Un enorme flujo de energía lo fortalece,\n"
+            "pero cuando termina la Mega, Heracross\n"
+            "sufre un dolor muscular terrible."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5753,10 +5751,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 9,
         .weight = 270,
         .description = COMPOUND_STRING(
-            "Its sturdy, curved claws are ideal for\n"
-            "traversing precipitous cliffs. From the\n"
-            "tips of these claws drips a venom that\n"
-            "infiltrates the nerves of any prey caught."),
+            "Sus garras curvas y robustas son\n"
+            "ideales para recorrer acantilados. De\n"
+            "sus puntas gotea un veneno que infiltra\n"
+            "los nervios de cualquier presa atrapada."),
         .pokemonScale = 413,
         .pokemonOffset = -3,
         .trainerScale = 256,
@@ -5835,10 +5833,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 13,
         .weight = 430,
         .description = COMPOUND_STRING(
-            "Because of its wicked poison and daunting\n"
-            "physical prowess, no other species could\n"
-            "hope to best it on frozen highlands. It\n"
-            "prefers solitude and doesn't form packs."),
+            "Debido a su veneno mortal y su gran\n"
+            "poder físico, ninguna otra especie\n"
+            "podría esperar vencerlo en su terreno.\n"
+            "Prefiere la soledad y no forma manadas."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -6673,10 +6671,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 6,
         .weight = 5,
         .description = COMPOUND_STRING(
-            "Sudden climate change wiped out this\n"
-            "ancient kind of Corsola. With its branches,\n"
-            "it absorbs others' life-force. It curses\n"
-            "those unaware that kick it by accident."),
+            "Un cambio climático acabó con esta\n"
+            "antigua especie. Con sus ramas,\n"
+            "absorbe la fuerza vital de otros.\n"
+            "Maldice a aquellos que la pisen."),
         .pokemonScale = 410,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -7481,9 +7479,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 19,
         .weight = 495,
         .description = COMPOUND_STRING(
-            "Its red claws and the tips of its tail are\n"
-            "melting from high internal temperatures\n"
-            "that are painful to Houndoom itself.\n"),
+            "Sus garras rojas y las puntas de su cola\n"
+            "se están derritiendo debido a las altas\n"
+            "temperaturas internas, que son\n"
+            "dañinas para el propio Houndoom."),
         .pokemonScale = 256,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -7781,10 +7780,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 18,
         .weight = 951,
         .description = COMPOUND_STRING(
-            "The black orbs shine with an uncanny light\n"
-            "when it is erecting invisible barriers.\n"
-            "The fur shed from its beard retains heat\n"
-            "and is useful for winter clothing."),
+            "Sus orbes negro brillan con un\n"
+            "fulgor misterioso cuando erige\n"
+            "muros invisibles. El pelaje de\n"
+            "sus barbas es muy codiciado."),
         .pokemonScale = 267,
         .pokemonOffset = 2,
         .trainerScale = 286,
@@ -8456,10 +8455,10 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .height = 25,
         .weight = 2550,
         .description = COMPOUND_STRING(
-            "Due to the colossal power poured into it,\n"
-            "this Pokémon's back split right open. Its\n"
-            "destructive instincts are the only thing\n"
-            "keeping it moving."),
+            "Debido al colosal poder que se le ha\n"
+            "influido, su espalda se ha\n"
+            "abierto completamente. Sus instintos\n"
+            "destructivos son lo único que lo mueve."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 345,

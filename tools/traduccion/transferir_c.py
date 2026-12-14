@@ -12,7 +12,7 @@ from collections import defaultdict
 
 DESIG = re.compile(r'\[\s*([A-Za-z_][A-Za-z0-9_]*)\s*\]\s*=')
 FIELD = re.compile(r'\.([A-Za-z_][A-Za-z0-9_]*)\s*=')
-DECL = re.compile(r'([A-Za-z_][A-Za-z0-9_]*)\s*(\[[^\]]*\]\s*)*=(?!=)')
+DECL = re.compile(r'(?<![.\w])([A-Za-z_][A-Za-z0-9_]*)\s*(\[[^\]]*\]\s*)*=(?!=)')
 
 def scan(text):
     """Lista de grupos: (clave, inicio, fin, contenido)."""

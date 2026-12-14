@@ -1788,7 +1788,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
     [BERRY_ID_LIECHI] =
     {
         .info = {
-            .name = _("Liechi"),
+            .name = _("Lichi"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .color = OW_BERRY_COLORS == GEN_6_XY ? BERRY_COLOR_RED : BERRY_COLOR_YELLOW,
             .size = 111,
@@ -1920,7 +1920,7 @@ const struct Berry gBerries[NUM_BERRIES + 1] =
     [BERRY_ID_APICOT] =
     {
         .info = {
-            .name = _("Aricot"),
+            .name = _("Aricoc"),
             .firmness = BERRY_FIRMNESS_HARD,
             .color = BERRY_COLOR_BLUE,
             .size = 75,

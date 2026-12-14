@@ -6366,9 +6366,9 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLACE ===
-Name: WALLACE
+Name: MÁXIMO
 Class: Champion
-Pic: Champion Wallace
+Pic: Steven
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
@@ -6376,66 +6376,66 @@ Double Battle: No
 AI: Smart Trainer
 Mugshot: Yellow
 
-Azumarill @ Choice Band
+Skarmory @ Rocky Helmet
 Level: 57
-Ability: Huge Power
+Ability: Sturdy
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Spikes
+- Roost
+- Whirlwind
+
+Cradily @ Leftovers
+Level: 55
+Ability: Storm Drain
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Rock Slide
+- Recover
+- Stealth Rock
+
+Armaldo @ Sitrus Berry
+Level: 56
+Ability: Battle Armor
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aqua Jet
-- Play Rough
-- Liquidation
-- Knock Off
-
-Toxapex @ Black Sludge
-Level: 55
-Ability: Regenerator
-Nature: Bold
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Scald
-- Toxic Spikes
-- Recover
-- Haze
-
-Ludicolo @ Life Orb
-Level: 56
-Ability: Swift Swim
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Giga Drain
-- Ice Beam
-- Rain Dance
-
-Starmie @ Life Orb
-Level: 56
-Ability: Analytic
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Psychic
-- Thunderbolt
+- Stone Edge
+- X-Scissor
 - Rapid Spin
+- Swords Dance
 
-Gyarados @ Gyaradosite
+Excadrill @ Life Orb
 Level: 56
-Ability: Intimidate
+Ability: Mold Breaker
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Waterfall
-- Crunch
+Tera Type: Ground
 - Earthquake
-- Dragon Dance
+- Iron Head
+- Rock Slide
+- Swords Dance
 
-Milotic @ Leftovers
-Level: 58
-Ability: Competitive
-Nature: Bold
+Aggron @ Choice Band
+Level: 56
+Ability: Rock Head
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Tera Type: Fairy
-- Scald
-- Ice Beam
-- Recover
-- Tera Blast
+- Head Smash
+- Heavy Slam
+- Earthquake
+- Ice Punch
+
+Metagross @ Metagrossite
+Level: 58
+Ability: Clear Body
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
 
 === TRAINER_ANDREW ===
 Name: ANDREW

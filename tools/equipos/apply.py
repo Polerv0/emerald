@@ -20,9 +20,11 @@ else:
     originals = {t: text[slice(*bounds[t])] for t in TEAMS}
     json.dump(originals, open(ORIG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-def build(tid, ai, mons):
+def build(tid, ai, mons, header=None):
     orig = originals[tid]
     head, _, body = orig.partition('\n\n')
+    for k, v in (header or {}).items():
+        head = re.sub(r'^%s: .*$' % re.escape(k), f'{k}: {v}', head, flags=re.M)
     if ai:
         head = re.sub(r'^AI: .*$', 'AI: ' + ai, head, flags=re.M)
     ivs = re.findall(r'^IVs: .*$', body, re.M)

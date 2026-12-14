@@ -101,14 +101,15 @@ TEAMS = {
   ('Flygon', 53, 'Levitate', 'Jolly', 'Choice Band', ['Earthquake', 'Outrage', 'U-turn', 'Stone Edge']),
   ('Salamence', 55, 'Intimidate', 'Adamant', 'Salamencite', ['Double-Edge', 'Earthquake', 'Dragon Dance', 'Roost']),
  ]),
+ # Campeón de Hoenn: MÁXIMO (sustituye a Plubio en la Sala del Campeón)
  'TRAINER_WALLACE': (SMART, [
-  ('Azumarill', 57, 'Huge Power', 'Adamant', 'Choice Band', ['Aqua Jet', 'Play Rough', 'Liquidation', 'Knock Off']),
-  ('Toxapex', 55, 'Regenerator', 'Bold', 'Black Sludge', ['Scald', 'Toxic Spikes', 'Recover', 'Haze']),
-  ('Ludicolo', 56, 'Swift Swim', 'Modest', 'Life Orb', ['Surf', 'Giga Drain', 'Ice Beam', 'Rain Dance']),
-  ('Starmie', 56, 'Analytic', 'Timid', 'Life Orb', ['Surf', 'Psychic', 'Thunderbolt', 'Rapid Spin']),
-  ('Gyarados', 56, 'Intimidate', 'Jolly', 'Gyaradosite', ['Waterfall', 'Crunch', 'Earthquake', 'Dragon Dance']),
-  ('Milotic', 58, 'Competitive', 'Bold', 'Leftovers', ['Scald', 'Ice Beam', 'Recover', 'Tera Blast'], {'Tera Type': 'Fairy'}),
- ]),
+  ('Skarmory', 57, 'Sturdy', 'Impish', 'Rocky Helmet', ['Brave Bird', 'Spikes', 'Roost', 'Whirlwind']),
+  ('Cradily', 55, 'Storm Drain', 'Careful', 'Leftovers', ['Giga Drain', 'Rock Slide', 'Recover', 'Stealth Rock']),
+  ('Armaldo', 56, 'Battle Armor', 'Adamant', 'Sitrus Berry', ['Stone Edge', 'X-Scissor', 'Rapid Spin', 'Swords Dance']),
+  ('Excadrill', 56, 'Mold Breaker', 'Jolly', 'Life Orb', ['Earthquake', 'Iron Head', 'Rock Slide', 'Swords Dance'], {'Tera Type': 'Ground'}),
+  ('Aggron', 56, 'Rock Head', 'Adamant', 'Choice Band', ['Head Smash', 'Heavy Slam', 'Earthquake', 'Ice Punch']),
+  ('Metagross', 58, 'Clear Body', 'Jolly', 'Metagrossite', ['Meteor Mash', 'Zen Headbutt', 'Earthquake', 'Bullet Punch']),
+ ], {'Name': 'MÁXIMO', 'Pic': 'Steven'}),
  'TRAINER_STEVEN': (SMART, [
   ('Corviknight', 77, 'Pressure', 'Impish', 'Leftovers', ['Brave Bird', 'Body Press', 'Roost', 'U-turn']),
   ('Excadrill', 75, 'Sand Rush', 'Jolly', 'Life Orb', ['Earthquake', 'Iron Head', 'Rock Slide', 'Swords Dance']),

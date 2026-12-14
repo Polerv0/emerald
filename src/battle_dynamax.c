@@ -6,6 +6,8 @@
 #include "battle_scripts.h"
 #include "battle_script_commands.h"
 #include "battle_gimmick.h"
+#include "battle_setup.h"
+#include "rival_poler.h"
 #include "data.h"
 #include "event_data.h"
 #include "graphics.h"
@@ -69,6 +71,38 @@ static const struct GMaxMove sGMaxMoveTable[] =
     {SPECIES_URSHIFU_RAPID_STRIKE_GMAX,       TYPE_WATER,      MOVE_G_MAX_RAPID_FLOW},
 };
 
+// El jugador solo puede usar el Dinamax contra líderes, Alto Mando, Campeón
+// y el rival POLER (como en los estadios de Galar), o si un script activa
+// B_FLAG_DYNAMAX_BATTLE para un combate concreto.
+static bool32 IsDynamaxAllowedInThisBattle(void)
+{
+    u32 trainerId;
+
+    if (B_FLAG_DYNAMAX_BATTLE != 0 && FlagGet(B_FLAG_DYNAMAX_BATTLE))
+        return TRUE;
+    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) || HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_SECRET_BASE))
+        return FALSE;
+
+    trainerId = TRAINER_BATTLE_PARAM.opponentA;
+    if (trainerId >= TRAINERS_COUNT)
+        return FALSE;
+    if (IS_POLER_TRAINER(trainerId))
+        return TRUE;
+
+    switch (GetTrainerClassFromId(trainerId))
+    {
+    case TRAINER_CLASS_LEADER:
+    case TRAINER_CLASS_ELITE_FOUR:
+    case TRAINER_CLASS_CHAMPION:
+    case TRAINER_CLASS_LEADER_FRLG:
+    case TRAINER_CLASS_ELITE_FOUR_FRLG:
+    case TRAINER_CLASS_CHAMPION_FRLG:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
 // Returns whether a battler can Dynamax.
 bool32 CanDynamax(enum BattlerId battler)
 {
@@ -84,7 +118,7 @@ bool32 CanDynamax(enum BattlerId battler)
     {
         if (!HasPlayerUnlockedGimmick(GIMMICK_DYNAMAX))
             return FALSE;
-        if (B_FLAG_DYNAMAX_BATTLE == 0 || (B_FLAG_DYNAMAX_BATTLE != 0 && !FlagGet(B_FLAG_DYNAMAX_BATTLE)))
+        if (!IsDynamaxAllowedInThisBattle())
             return FALSE;
     }
 

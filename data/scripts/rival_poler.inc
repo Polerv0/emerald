@@ -244,6 +244,7 @@ Poler_EventScript_Postgame::
 	playbgm MUS_ENCOUNTER_COOL, TRUE
 	msgbox Poler_Text_Postgame_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_POLER_POSTGAME, Poler_Text_Postgame_Defeat
+	call Gimmick_EventScript_PolerGiveDynamaxBand
 	msgbox Poler_Text_Postgame_After, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_POLER_POSTGAME, Poler_Movement_Postgame_Leave

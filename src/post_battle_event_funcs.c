@@ -36,7 +36,13 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
-    if (gSaveBlock2Ptr->playerGender == MALE)
+    if (FlagGet(FLAG_KANTO_HOF_PENDING))
+    {
+        // Salón de la Fama de Kanto: se continúa en la MESETA AÑIL
+        FlagClear(FLAG_KANTO_HOF_PENDING);
+        SetContinueGameWarpToHealLocation(HEAL_LOCATION_KANTO_INDIGO_PLATEAU);
+    }
+    else if (gSaveBlock2Ptr->playerGender == MALE)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F);
     else
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_MAYS_HOUSE_2F);

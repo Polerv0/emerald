@@ -20491,4 +20491,404 @@ Nature: Adamant
 - Sucker Punch
 - Earthquake
 
+=== TRAINER_KANTO_ROLANDO ===
+Name: ROLANDO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Venusaur
+Level: 76
+
+Blastoise
+Level: 77
+
+Charizard
+Level: 76
+
+=== TRAINER_KANTO_NAOMI ===
+Name: NAOMI
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 76
+
+Ninetales
+Level: 77
+
+Clefable
+Level: 76
+
+=== TRAINER_KANTO_DAWSON ===
+Name: DAWSON
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Lapras
+Level: 76
+
+Lickilicky
+Level: 77
+
+Charizard
+Level: 76
+
+=== TRAINER_KANTO_DAISUKE ===
+Name: DAISUKE
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 77
+
+Hitmontop
+Level: 78
+
+Conkeldurr
+Level: 77
+
+=== TRAINER_KANTO_VINCENT ===
+Name: VINCENT
+Class: Tamer Frlg
+Pic: Tamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 77
+
+Golduck
+Level: 78
+
+Arcanine
+Level: 77
+
+=== TRAINER_KANTO_GEORGE ===
+Name: GEORGE
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Exeggutor
+Level: 77
+
+Cloyster
+Level: 78
+
+Electivire
+Level: 77
+
+=== TRAINER_KANTO_ALEXA ===
+Name: ALEXA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 78
+
+Wigglytuff
+Level: 79
+
+Dewgong
+Level: 78
+
+=== TRAINER_KANTO_COLBY ===
+Name: COLBY
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Kingler
+Level: 78
+
+Poliwrath
+Level: 79
+
+Kingdra
+Level: 78
+
+=== TRAINER_KANTO_LORELEI ===
+Name: LORELEI
+Class: Elite Four
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Cloyster @ White Herb
+Level: 78
+Ability: Skill Link
+Nature: Jolly
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Ice Shard
+
+Froslass @ Focus Sash
+Level: 78
+Ability: Cursed Body
+Nature: Timid
+- Ice Beam
+- Shadow Ball
+- Spikes
+- Will-O-Wisp
+
+Mamoswine @ Life Orb
+Level: 79
+Ability: Thick Fat
+Nature: Adamant
+- Icicle Crash
+- Earthquake
+- Ice Shard
+- Knock Off
+
+Weavile @ Choice Band
+Level: 79
+Ability: Pressure
+Nature: Jolly
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Low Kick
+
+Lapras @ Leftovers
+Level: 80
+Ability: Water Absorb
+Nature: Modest
+- Freeze-Dry
+- Hydro Pump
+- Thunderbolt
+- Sparkling Aria
+
+Glalie @ Glalitite
+Level: 80
+Ability: Inner Focus
+Nature: Jolly
+- Return
+- Ice Shard
+- Earthquake
+- Explosion
+
+=== TRAINER_KANTO_BRUNO ===
+Name: BRUNO
+Class: Elite Four
+Pic: Elite Four Bruno Frlg
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Hitmonlee @ Life Orb
+Level: 79
+Ability: Reckless
+Nature: Jolly
+- High Jump Kick
+- Knock Off
+- Mach Punch
+- Blaze Kick
+
+Hitmonchan @ Assault Vest
+Level: 79
+Ability: Iron Fist
+Nature: Adamant
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+- Mach Punch
+
+Conkeldurr @ Flame Orb
+Level: 80
+Ability: Guts
+Nature: Adamant
+- Mach Punch
+- Drain Punch
+- Knock Off
+- Ice Punch
+
+Lucario @ Life Orb
+Level: 80
+Ability: Justified
+Nature: Timid
+- Aura Sphere
+- Flash Cannon
+- Vacuum Wave
+- Nasty Plot
+
+Machamp @ Choice Band
+Level: 81
+Ability: No Guard
+Nature: Adamant
+- Dynamic Punch
+- Stone Edge
+- Knock Off
+- Bullet Punch
+
+Medicham @ Medichamite
+Level: 81
+Ability: Pure Power
+Nature: Jolly
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+
+=== TRAINER_KANTO_AGATHA ===
+Name: AGATHA
+Class: Elite Four
+Pic: Elite Four Agatha Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Mismagius @ Focus Sash
+Level: 80
+Ability: Levitate
+Nature: Timid
+- Shadow Ball
+- Dazzling Gleam
+- Nasty Plot
+- Thunderbolt
+
+Dusknoir @ Leftovers
+Level: 80
+Ability: Frisk
+Nature: Impish
+- Poltergeist
+- Earthquake
+- Will-O-Wisp
+- Pain Split
+
+Chandelure @ Choice Specs
+Level: 81
+Ability: Flash Fire
+Nature: Modest
+- Shadow Ball
+- Fire Blast
+- Energy Ball
+- Trick
+
+Aegislash @ Leftovers
+Level: 81
+Ability: Stance Change
+Nature: Quiet
+- Shadow Ball
+- Flash Cannon
+- King's Shield
+- Shadow Sneak
+
+Dragapult @ Life Orb
+Level: 82
+Ability: Infiltrator
+Nature: Jolly
+- Dragon Darts
+- Phantom Force
+- U-turn
+- Sucker Punch
+
+Gengar @ Gengarite
+Level: 82
+Ability: Cursed Body
+Nature: Timid
+- Shadow Ball
+- Sludge Wave
+- Focus Blast
+- Hypnosis
+
+=== TRAINER_KANTO_LANCE ===
+Name: LANCE
+Class: Elite Four
+Pic: Elite Four Lance Frlg
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados @ Lum Berry
+Level: 81
+Ability: Moxie
+Nature: Jolly
+- Waterfall
+- Bounce
+- Earthquake
+- Dragon Dance
+
+Kingdra @ Scope Lens
+Level: 81
+Ability: Sniper
+Nature: Modest
+- Draco Meteor
+- Hydro Pump
+- Ice Beam
+- Focus Energy
+
+Aerodactyl @ Focus Sash
+Level: 82
+Ability: Unnerve
+Nature: Jolly
+- Stone Edge
+- Earthquake
+- Dual Wingbeat
+- Stealth Rock
+
+Salamence @ Life Orb
+Level: 82
+Ability: Intimidate
+Nature: Naive
+- Draco Meteor
+- Dragon Claw
+- Fire Blast
+- Earthquake
+
+Haxorus @ Choice Band
+Level: 83
+Ability: Mold Breaker
+Nature: Jolly
+- Outrage
+- Earthquake
+- Poison Jab
+- Close Combat
+
+Dragonite @ Dragoninite
+Level: 84
+Ability: Multiscale
+Nature: Adamant
+- Dragon Dance
+- Extreme Speed
+- Dragon Claw
+- Earthquake
+
 /* KANTO_ENTRENADORES_FIN */

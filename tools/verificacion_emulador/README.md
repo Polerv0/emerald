@@ -7,6 +7,8 @@ Herramientas para comprobar mapas y escenas sin jugar a mano.
 - `mkverify.sh MAPA X Y`: crea `verify.gba`, una build temporal en la que "NUEVA PARTIDA"
   salta la intro y aparece directamente en `MAPA` (x, y), con texto rápido y la Liga ya ganada.
   Lleva un MEWTWO de nivel 100 para probar combates. Restaura los archivos al terminar. **No usar esa ROM para jugar.**
+  Opcional: `mkverify.sh MAPA X Y MOVE_X` cambia su primer movimiento, y la variable `EXTRA` añade código C
+  al empezar (p. ej. `EXTRA='FlagSet(FLAG_KANTO_DEFEATED_LORELEI)'`).
 
 Formato del guion (una orden por línea):
 

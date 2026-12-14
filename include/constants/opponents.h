@@ -1006,13 +1006,25 @@
 #define TRAINER_KANTO_KIYO                  991
 #define TRAINER_KANTO_WARREN                992
 #define TRAINER_KANTO_GIOVANNI              993
+#define TRAINER_KANTO_ROLANDO               994
+#define TRAINER_KANTO_NAOMI                 995
+#define TRAINER_KANTO_DAWSON                996
+#define TRAINER_KANTO_DAISUKE               997
+#define TRAINER_KANTO_VINCENT               998
+#define TRAINER_KANTO_GEORGE                999
+#define TRAINER_KANTO_ALEXA                 1000
+#define TRAINER_KANTO_COLBY                 1001
+#define TRAINER_KANTO_LORELEI               1002
+#define TRAINER_KANTO_BRUNO                 1003
+#define TRAINER_KANTO_AGATHA                1004
+#define TRAINER_KANTO_LANCE                 1005
 // KANTO_ENTRENADORES_FIN
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     994
+#define TRAINERS_COUNT_EMERALD     1006
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

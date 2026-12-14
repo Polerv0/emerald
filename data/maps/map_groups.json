@@ -1245,6 +1245,18 @@
     "KantoCinnabarIsland_Gym",
     "KantoViridianCity_Gym",
     "KantoRoute22",
-    "KantoRoute22_NorthEntrance"
+    "KantoRoute22_NorthEntrance",
+    "KantoRoute23",
+    "KantoVictoryRoad_1F",
+    "KantoVictoryRoad_2F",
+    "KantoVictoryRoad_3F",
+    "KantoIndigoPlateau_Exterior",
+    "KantoIndigoPlateau_PokemonCenter_1F",
+    "KantoPokemonLeague_ChampionsRoom",
+    "KantoPokemonLeague_HallOfFame",
+    "KantoPokemonLeague_LoreleisRoom",
+    "KantoPokemonLeague_BrunosRoom",
+    "KantoPokemonLeague_AgathasRoom",
+    "KantoPokemonLeague_LancesRoom"
   ]
 }

@@ -437,6 +437,14 @@
       "y": 12,
       "respawn_map": "MAP_KANTO_CINNABAR_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_KANTO_CINNABAR_ISLAND_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_INDIGO_PLATEAU",
+      "map": "MAP_KANTO_INDIGO_PLATEAU_EXTERIOR",
+      "x": 11,
+      "y": 7,
+      "respawn_map": "MAP_KANTO_INDIGO_PLATEAU_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_INDIGO_PLATEAU_POKEMON_CENTER_1F_NURSE"
     }
   ]
 }

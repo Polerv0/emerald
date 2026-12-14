@@ -15,6 +15,11 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
+      "map": "MAP_KANTO_ROUTE23",
+      "offset": 0,
+      "direction": "up"
+    },
+    {
       "map": "MAP_KANTO_VIRIDIAN_CITY",
       "offset": -10,
       "direction": "right"
@@ -27,14 +32,14 @@
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_KANTO_ROUTE22_NORTH_ENTRANCE",
-      "dest_warp_id": "1"
+      "dest_warp_id": "2"
     },
     {
       "x": 9,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_KANTO_ROUTE22_NORTH_ENTRANCE",
-      "dest_warp_id": "1"
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [],

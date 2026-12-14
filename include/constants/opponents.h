@@ -874,12 +874,15 @@
 #define TRAINER_POLER_FIRST                 TRAINER_POLER_RUSTBORO
 #define TRAINER_POLER_LAST                  TRAINER_POLER_POSTGAME
 
+// Kanto (postgame)
+#define TRAINER_ADRIAN                      865 // Campeón de la Liga de Kanto
+
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     865
-#define MAX_TRAINERS_COUNT_EMERALD 872 // Ampliado de 864 para el rival POLER (rompe partidas guardadas anteriores)
+#define TRAINERS_COUNT_EMERALD     866
+#define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

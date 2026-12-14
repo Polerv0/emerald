@@ -1337,7 +1337,7 @@
 #define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
 
 // Trainer Flags
-// Trainer flags occupy 0x500 - 0x867 (ampliado para el rival POLER), the last 7 of which are unused
+// Trainer flags occupy 0x500 - 0x97F (ampliado para POLER y Kanto en el postgame); los no usados quedan libres para entrenadores nuevos
 // See constants/opponents.h. The values there + FLAG_TRAINER_FLAG_START are the flag IDs
 
 #define TRAINER_FLAGS_START                                         0x500

@@ -17676,3 +17676,73 @@ Nature: Adamant
 - Zen Headbutt
 - Earthquake
 - Bullet Punch
+
+/*
+ADRIAN: campeón de la Liga de KANTO (postgame). Su as es Mega-Sceptile.
+Sprite provisional (Expert M) hasta tener el definitivo.
+*/
+=== TRAINER_ADRIAN ===
+Name: ADRIAN
+Class: Champion
+Pic: Expert M
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Scizor @ Life Orb
+Level: 80
+Ability: Technician
+Nature: Adamant
+- Bullet Punch
+- U-turn
+- Knock Off
+- Swords Dance
+
+Togekiss @ Leftovers
+Level: 80
+Ability: Serene Grace
+Nature: Timid
+- Air Slash
+- Dazzling Gleam
+- Roost
+- Thunder Wave
+
+Volcarona @ Heavy-Duty Boots
+Level: 81
+Ability: Flame Body
+Nature: Timid
+Tera Type: Fire
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+Lucario @ Life Orb
+Level: 81
+Ability: Inner Focus
+Nature: Timid
+- Aura Sphere
+- Flash Cannon
+- Vacuum Wave
+- Nasty Plot
+
+Rotom-Wash @ Sitrus Berry
+Level: 82
+Ability: Levitate
+Nature: Bold
+- Hydro Pump
+- Volt Switch
+- Will-O-Wisp
+- Pain Split
+
+Sceptile @ Sceptilite
+Level: 85
+Ability: Overgrow
+Nature: Timid
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain

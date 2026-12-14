@@ -1182,6 +1182,18 @@
     "KantoPewterCity_Mart",
     "KantoPewterCity_House1",
     "KantoPewterCity_House2",
-    "KantoPewterCity_Gym"
+    "KantoPewterCity_Gym",
+    "KantoRoute3",
+    "KantoMtMoon_1F",
+    "KantoMtMoon_B1F",
+    "KantoMtMoon_B2F",
+    "KantoRoute4",
+    "KantoRoute4_PokemonCenter_1F",
+    "KantoCeruleanCity",
+    "KantoCeruleanCity_PokemonCenter_1F",
+    "KantoCeruleanCity_Mart",
+    "KantoCeruleanCity_Gym",
+    "KantoRoute24",
+    "KantoRoute25"
   ]
 }

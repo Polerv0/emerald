@@ -36784,6 +36784,489 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE3",
+          "base_label": "gKantoRoute3",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_JIGGLYPUFF"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_MANKEY"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_PRIMEAPE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_SANDSLASH"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_WIGGLYTUFF"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_ARBOK"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_NIDOKING"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_MT_MOON_1F",
+          "base_label": "gKantoMtMoon1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GRAVELER"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CLEFABLE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_LUNATONE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_SOLROCK"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_MINIOR"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_CLEFABLE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_MT_MOON_B1F",
+          "base_label": "gKantoMtMoonB1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GRAVELER"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_GOLEM"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CLEFABLE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_LUNATONE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_SOLROCK"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_MINIOR"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_STEELIX"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_MT_MOON_B2F",
+          "base_label": "gKantoMtMoonB2F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_GRAVELER"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_GOLEM"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_CLEFABLE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_LUNATONE"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_SOLROCK"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_MINIOR"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_STEELIX"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_CLEFABLE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE4",
+          "base_label": "gKantoRoute4",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_ARBOK"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_SANDSLASH"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_PRIMEAPE"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_ARBOK"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_NIDOKING"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE24",
+          "base_label": "gKantoRoute24",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_BUTTERFREE"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_BEEDRILL"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_VICTREEBEL"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_ABRA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_BELLOSSOM"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_GLOOM"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE25",
+          "base_label": "gKantoRoute25",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_BUTTERFREE"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_BEEDRILL"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_PIDGEOTTO"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_VILEPLUME"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_VICTREEBEL"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_ABRA"
+              },
+              {
+                "min_level": 55,
+                "max_level": 57,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_PIDGEOT"
+              },
+              {
+                "min_level": 56,
+                "max_level": 58,
+                "species": "SPECIES_BELLOSSOM"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 57,
+                "max_level": 59,
+                "species": "SPECIES_WEEPINBELL"
+              }
+            ]
+          }
         }
       ]
     },

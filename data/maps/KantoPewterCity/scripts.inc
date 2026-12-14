@@ -68,8 +68,7 @@ KantoPewterCity_Text_Sign0:
 KantoPewterCity_Text_Sign1:
 	.string "AVISO DE LA POLICÍA\p"
 	.string "Se han visto POKéMON muy fuertes en la\n"
-	.string "RUTA 3. Prohibido el paso hasta nuevo\l"
-	.string "aviso.$"
+	.string "RUTA 3. ¡Viaja con precaución!$"
 
 KantoPewterCity_Text_Sign2:
 	.string "GIMNASIO POKéMON de CIUDAD PLATEADA\p"

@@ -178,15 +178,11 @@ MAPS = {
     },
     signs={
         0: 'MUSEO DE CIENCIAS DE PLATEADA|Cerrado temporalmente por reformas.',
-        1: 'AVISO DE LA POLICÍA|Se han visto POKéMON muy fuertes en la RUTA 3. Prohibido el paso hasta nuevo aviso.',
+        1: 'AVISO DE LA POLICÍA|Se han visto POKéMON muy fuertes en la RUTA 3. ¡Viaja con precaución!',
         2: 'GIMNASIO POKéMON de CIUDAD PLATEADA|LÍDER: BROCK|El entrenador de corazón de piedra.',
         3: 'TRUCOS DEL ENTRENADOR|Cualquier POKéMON que participe en un combate gana experiencia.',
         4: 'CIUDAD PLATEADA|Una ciudad gris como la piedra.',
     },
-    extra_objects=[
-        dict(x=46, y=20, movement_type='MOVEMENT_TYPE_FACE_LEFT', script='KantoCommon_EventScript_RoadClosedWorker'),
-    ],
-    coords=closed_coords([(46, 21), (46, 22), (46, 23)], 'Left'),
 ),
 'KantoPewterCity_PokemonCenter_1F': dict(
     src='PewterCity_PokemonCenter_1F_Frlg',
@@ -345,3 +341,51 @@ HEAL = [
     {'id': 'HEAL_LOCATION_KANTO_PEWTER_CITY', 'map': 'MAP_KANTO_PEWTER_CITY', 'x': 17, 'y': 26,
      'respawn_map': 'MAP_KANTO_PEWTER_CITY_POKEMON_CENTER_1F', 'respawn_npc': 'LOCALID_KANTO_PEWTER_CITY_POKEMON_CENTER_1F_NURSE'},
 ]
+
+# ------------------------------------------------------------------ utilidades para el resto de Kanto
+def simple(const, name, cls, pic, lv, mons, gender='Male', music='Male', extra=''):
+    """Entrenador de ruta: especies (o 'Especie @ Objeto') con niveles lv, lv+1...; movimientos por nivel."""
+    t = f'=== {const} ===\nName: {name}\nClass: {cls}\nPic: {pic}\nGender: {gender}\nMusic: {music}\n'
+    t += 'Double Battle: No\nAI: Smart Trainer\n' + (extra + '\n' if extra else '') + '\n'
+    for i, m in enumerate(mons):
+        t += f'{m}\nLevel: {lv + (i % 2)}\n\n'
+    return (const, t)
+
+def gym_leader(mapname, trainer, leader, badge_num, badge, stone, stone_name, intro, defeat, badge_info, stone_info, post):
+    """Scripts y textos de un líder de Kanto: medalla, fanfarria y megapiedra (estilo Brock)."""
+    p = f'{mapname}_EventScript_Leader'
+    t = f'{mapname}_Text_Leader'
+    flag = f'FLAG_KANTO_RECEIVED_{stone.replace("ITEM_", "")}'
+    scripts = f'''{p}::
+	trainerbattle_single {trainer}, {t}Intro, {t}Defeat, {p}Defeated, NO_MUSIC
+	goto_if_unset {flag}, {p}GiveStone
+	msgbox {t}PostBattle, MSGBOX_DEFAULT
+	release
+	end
+
+{p}Defeated::
+	message {t}ReceivedBadge
+	waitmessage
+	call Common_EventScript_PlayGymBadgeFanfare
+	setflag FLAG_KANTO_BADGE0{badge_num}_GET
+	msgbox {t}BadgeInfo, MSGBOX_DEFAULT
+	goto {p}GiveStone
+	end
+
+{p}GiveStone::
+	giveitem {stone}
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag {flag}
+	msgbox {t}StoneInfo, MSGBOX_DEFAULT
+	release
+	end
+'''
+    texts = {
+        f'{t}Intro': intro, f'{t}Defeat': defeat,
+        f'{t}ReceivedBadge': f'¡{{PLAYER}} ha recibido la {badge} de manos de {leader}!',
+        f'{t}BadgeInfo': badge_info, f'{t}StoneInfo': stone_info, f'{t}PostBattle': post,
+    }
+    return p, scripts, texts
+
+import kanto_zona2 as _Z2
+MAPS.update(_Z2.MAPS); TRAINERS += _Z2.TRAINERS; WILD += _Z2.WILD; HEAL += _Z2.HEAL

@@ -17993,4 +17993,528 @@ Nature: Jolly
 - Fire Fang
 - Dual Wingbeat
 
+=== TRAINER_KANTO_ROBIN ===
+Name: ROBIN
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Wigglytuff
+Level: 54
+
+Sylveon
+Level: 55
+
+Lopunny
+Level: 54
+
+=== TRAINER_KANTO_JAMES ===
+Name: JAMES
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Scyther
+Level: 54
+
+Volcarona
+Level: 55
+
+Forretress
+Level: 54
+
+=== TRAINER_KANTO_CALVIN ===
+Name: CALVIN
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Raticate
+Level: 54
+
+Arbok
+Level: 55
+
+Sandslash
+Level: 54
+
+=== TRAINER_KANTO_JANICE ===
+Name: JANICE
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 55
+
+Granbull
+Level: 56
+
+Togekiss
+Level: 55
+
+=== TRAINER_KANTO_BEN ===
+Name: BEN
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Fearow
+Level: 55
+
+Nidoking
+Level: 56
+
+Primeape
+Level: 55
+
+Golduck
+Level: 56
+
+=== TRAINER_KANTO_IRIS ===
+Name: IRIS
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 55
+
+Clefairy
+Level: 56
+
+Wigglytuff
+Level: 55
+
+=== TRAINER_KANTO_JOVAN ===
+Name: JOVAN
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 55
+
+Electrode
+Level: 56
+
+Porygon-Z
+Level: 55
+
+=== TRAINER_KANTO_MIRIAM ===
+Name: MIRIAM
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 55
+
+Victreebel
+Level: 56
+
+Bellossom
+Level: 55
+
+=== TRAINER_KANTO_JOSH ===
+Name: JOSH
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 56
+
+Raticate
+Level: 57
+
+Swoobat
+Level: 56
+
+=== TRAINER_KANTO_MARCOS ===
+Name: MARCOS
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 56
+
+Steelix
+Level: 57
+
+Graveler
+Level: 56
+
+Probopass
+Level: 57
+
+=== TRAINER_KANTO_GORDON ===
+Name: GORDON
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Rhydon
+Level: 57
+
+Onix
+Level: 58
+
+Gigalith
+Level: 57
+
+Excadrill
+Level: 58
+
+=== TRAINER_KANTO_CRISSY ===
+Name: CRISSY
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Seaking
+Level: 57
+
+Starmie
+Level: 58
+
+Azumarill
+Level: 57
+
+=== TRAINER_KANTO_LUIS ===
+Name: LUIS
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Smart Trainer
+
+Kingdra
+Level: 59
+
+Cloyster
+Level: 60
+
+Tentacruel
+Level: 59
+
+=== TRAINER_KANTO_DIANA ===
+Name: DIANA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Seaking
+Level: 60
+
+Golduck
+Level: 61
+
+Vaporeon
+Level: 60
+
+=== TRAINER_KANTO_MISTY ===
+Name: MISTY
+Class: Leader
+Pic: Leader Misty Frlg
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Blue
+
+Starmie @ Life Orb
+Level: 62
+Ability: Analytic
+Nature: Timid
+- Hydro Pump
+- Psychic
+- Thunderbolt
+- Ice Beam
+
+Lapras @ Leftovers
+Level: 62
+Ability: Water Absorb
+Nature: Modest
+- Freeze-Dry
+- Hydro Pump
+- Thunderbolt
+- Ice Shard
+
+Gyarados @ Lum Berry
+Level: 63
+Ability: Intimidate
+Nature: Jolly
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Ice Fang
+
+Primarina @ Throat Spray
+Level: 63
+Ability: Liquid Voice
+Nature: Modest
+- Hyper Voice
+- Moonblast
+- Psychic
+- Calm Mind
+
+Kingdra @ Choice Specs
+Level: 64
+Ability: Swift Swim
+Nature: Modest
+- Draco Meteor
+- Hydro Pump
+- Ice Beam
+- Flash Cannon
+
+Slowbro @ Slowbronite
+Level: 66
+Ability: Regenerator
+Nature: Bold
+- Scald
+- Psyshock
+- Slack Off
+- Calm Mind
+
+=== TRAINER_KANTO_ETHAN ===
+Name: ETHAN
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 57
+
+Sandslash
+Level: 58
+
+=== TRAINER_KANTO_RELI ===
+Name: RELI
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 57
+
+Persian
+Level: 58
+
+Dewgong
+Level: 57
+
+=== TRAINER_KANTO_TIMMY ===
+Name: TIMMY
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Nidoking
+Level: 58
+
+Fearow
+Level: 59
+
+Dugtrio
+Level: 58
+
+=== TRAINER_KANTO_ALI ===
+Name: ALI
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Jynx
+Level: 58
+
+Mr. Mime
+Level: 59
+
+Clefable
+Level: 58
+
+=== TRAINER_KANTO_CALE ===
+Name: CALE
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Scizor
+Level: 59
+
+Pinsir
+Level: 60
+
+Beedrill
+Level: 59
+
+Venomoth
+Level: 60
+
+=== TRAINER_KANTO_SHANE ===
+Name: SHANE
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 58
+
+Marowak
+Level: 59
+
+Tauros
+Level: 58
+
+=== TRAINER_KANTO_FRANKLIN ===
+Name: FRANKLIN
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 58
+
+Machamp
+Level: 59
+
+Onix
+Level: 58
+
+=== TRAINER_KANTO_KELSEY ===
+Name: KELSEY
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Meganium
+Level: 58
+
+Bellossom
+Level: 59
+
+Ninetales
+Level: 58
+
+=== TRAINER_KANTO_NOB ===
+Name: NOB
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 59
+
+Tyranitar
+Level: 60
+
+Golem
+Level: 59
+
+=== TRAINER_KANTO_FLINT ===
+Name: FLINT
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 59
+
+Hitmonlee
+Level: 60
+
+Dodrio
+Level: 59
+
+=== TRAINER_KANTO_HALEY ===
+Name: HALEY
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Blissey
+Level: 59
+
+Clefable
+Level: 60
+
+Porygon2
+Level: 59
+
 /* KANTO_ENTRENADORES_FIN */

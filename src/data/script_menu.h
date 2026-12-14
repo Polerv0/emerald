@@ -216,9 +216,9 @@ static const struct MenuAction MultichoiceList_Mechadoll5_Q3[] =
 
 static const struct MenuAction MultichoiceList_VendingMachine[] =
 {
-    {COMPOUND_STRING("FRESH WATER{CLEAR_TO 72}¥200")},
-    {COMPOUND_STRING("SODA POP{CLEAR_TO 72}¥300")},
-    {COMPOUND_STRING("LEMONADE{CLEAR_TO 72}¥350")},
+    {COMPOUND_STRING("Agua fresca{CLEAR_TO 72}¥200")},
+    {COMPOUND_STRING("Soda{CLEAR_TO 72}¥300")},
+    {COMPOUND_STRING("Limonada{CLEAR_TO 72}¥350")},
     {gText_Exit},
 };
 
@@ -253,11 +253,11 @@ static const struct MenuAction MultichoiceList_SternDeepSea[] =
 
 static const struct MenuAction MultichoiceList_UnusedAshVendor[] =
 {
-    {COMPOUND_STRING("BLUE FLUTE")},
-    {COMPOUND_STRING("YELLOW FLUTE")},
-    {COMPOUND_STRING("RED FLUTE")},
-    {COMPOUND_STRING("WHITE FLUTE")},
-    {COMPOUND_STRING("BLACK FLUTE")},
+    {COMPOUND_STRING("Flauta azul")},
+    {COMPOUND_STRING("Flauta amarilla")},
+    {COMPOUND_STRING("Flauta roja")},
+    {COMPOUND_STRING("Flauta blanca")},
+    {COMPOUND_STRING("Flauta negra")},
     {COMPOUND_STRING("GLASS CHAIR")},
     {COMPOUND_STRING("GLASS DESK")},
     {gText_Cancel2},
@@ -273,11 +273,11 @@ static const struct MenuAction MultichoiceList_GameCornerDolls[] =
 
 static const struct MenuAction MultichoiceList_GameCornerTMs[] =
 {
-    {COMPOUND_STRING("TM32{CLEAR_TO 72}1,500 COINS")},
-    {COMPOUND_STRING("TM29{CLEAR_TO 72}3,500 COINS")},
-    {COMPOUND_STRING("TM35{CLEAR_TO 72}4,000 COINS")},
-    {COMPOUND_STRING("TM24{CLEAR_TO 72}4,000 COINS")},
-    {COMPOUND_STRING("TM13{CLEAR_TO 72}4,000 COINS")},
+    {COMPOUND_STRING("MT32{CLEAR_TO 72}1.500 FICHAS")},
+    {COMPOUND_STRING("MT29{CLEAR_TO 72}3.500 FICHAS")},
+    {COMPOUND_STRING("MT35{CLEAR_TO 72}4.000 FICHAS")},
+    {COMPOUND_STRING("MT24{CLEAR_TO 72}4.000 FICHAS")},
+    {COMPOUND_STRING("MT13{CLEAR_TO 72}4.000 FICHAS")},
     {gText_Exit},
 };
 
@@ -448,7 +448,7 @@ const u8 gText_Opponent[] = _("OPPONENT");
 const u8 gText_Tourney_Tree[] = _("Ver la tabla");
 const u8 gText_ReadyToStart[] = _("Empezar");
 const u8 gText_Record2[] = _("RECORD");
-const u8 gText_Rest[] = _("REST");
+const u8 gText_Rest[] = _("Descanso");
 const u8 gText_Retire[] = _("RETIRE");
 
 static const struct MenuAction MultichoiceList_TourneyWithRecord[] =
@@ -925,20 +925,20 @@ static const struct MenuAction sMultichoiceList_GameCornerPokemonPrizes[] = {
 };
 
 static const struct MenuAction sMultichoiceList_GameCornerTMPrizes[] = {
-    {COMPOUND_STRING("TM13{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
-    {COMPOUND_STRING("TM23{CLEAR_TO 72}{FONT_SMALL}3,500 COINS")},
-    {COMPOUND_STRING("TM24{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
-    {COMPOUND_STRING("TM30{CLEAR_TO 72}{FONT_SMALL}4,500 COINS")},
-    {COMPOUND_STRING("TM35{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
+    {COMPOUND_STRING("MT13{CLEAR_TO 72}{FONT_SMALL}4.000 FICHAS")},
+    {COMPOUND_STRING("MT23{CLEAR_TO 72}{FONT_SMALL}3.500 FICHAS")},
+    {COMPOUND_STRING("MT24{CLEAR_TO 72}{FONT_SMALL}4.000 FICHAS")},
+    {COMPOUND_STRING("MT30{CLEAR_TO 72}{FONT_SMALL}4.500 FICHAS")},
+    {COMPOUND_STRING("MT35{CLEAR_TO 72}{FONT_SMALL}4.000 FICHAS")},
     {sText_NoThanks}
 };
 
 static const struct MenuAction sMultichoiceList_GameCornerBattleItemPrizes[] = {
-    {COMPOUND_STRING("SMOKE BALL{CLEAR_TO 90}{FONT_SMALL}800 COINS")},
-    {COMPOUND_STRING("MIRACLE SEED{CLEAR_TO 80}{FONT_SMALL}1,000 COINS")},
-    {COMPOUND_STRING("CHARCOAL{CLEAR_TO 80}{FONT_SMALL}1,000 COINS")},
-    {COMPOUND_STRING("MYSTIC WATER{CLEAR_TO 80}{FONT_SMALL}1,000 COINS")},
-    {COMPOUND_STRING("YELLOW FLUTE{CLEAR_TO 80}{FONT_SMALL}1,600 COINS")},
+    {COMPOUND_STRING("Bola de humo{CLEAR_TO 90}{FONT_SMALL}800 FICHAS")},
+    {COMPOUND_STRING("Semilla milagro{CLEAR_TO 80}{FONT_SMALL}1.000 FICHAS")},
+    {COMPOUND_STRING("Carbón{CLEAR_TO 80}{FONT_SMALL}1.000 FICHAS")},
+    {COMPOUND_STRING("Agua mística{CLEAR_TO 80}{FONT_SMALL}1.000 FICHAS")},
+    {COMPOUND_STRING("Flauta amarilla{CLEAR_TO 80}{FONT_SMALL}1.600 FICHAS")},
     {sText_NoThanks}
 };
 
@@ -965,15 +965,15 @@ static const struct MenuAction sMultichoiceList_LinkedDirectUnion[] = {
 };
 
 static const struct MenuAction sMultichoiceList_CeladonVendingMachine[] = {
-    {COMPOUND_STRING("FRESH WATER{CLEAR_TO 87}{FONT_SMALL}¥200")},
-    {COMPOUND_STRING("SODA POP{CLEAR_TO 87}{FONT_SMALL}¥300")},
-    {COMPOUND_STRING("LEMONADE{CLEAR_TO 87}{FONT_SMALL}¥350")},
+    {COMPOUND_STRING("Agua fresca{CLEAR_TO 87}{FONT_SMALL}¥200")},
+    {COMPOUND_STRING("Soda{CLEAR_TO 87}{FONT_SMALL}¥300")},
+    {COMPOUND_STRING("Limonada{CLEAR_TO 87}{FONT_SMALL}¥350")},
     {gText_Exit}
 };
 
-const u8 sText_FreshWater[] = _("FRESH WATER");
-const u8 sText_SodaPop[] = _("SODA POP");
-const u8 sText_Lemonade[] = _("LEMONADE");
+const u8 sText_FreshWater[] = _("Agua fresca");
+const u8 sText_SodaPop[] = _("Soda");
+const u8 sText_Lemonade[] = _("Limonada");
 
 static const struct MenuAction sMultichoiceList_ThirstyGirlFreshWater[] = {
     {sText_FreshWater},
@@ -1022,9 +1022,9 @@ static const struct MenuAction sMultichoiceList_RocketHideoutElevator[] = {
     {gText_Exit}
 };
 
-static const u8 sText_HelixFossil[] = _("HELIX FOSSIL");
-static const u8 sText_DomeFossil[] = _("DOME FOSSIL");
-static const u8 sText_OldAmber[] = _("OLD AMBER");
+static const u8 sText_HelixFossil[] = _("Fósil hélix");
+static const u8 sText_DomeFossil[] = _("Fósil domo");
+static const u8 sText_OldAmber[] = _("Ámbar viejo");
 
 static const struct MenuAction sMultichoiceList_Helix[] = {
     {sText_HelixFossil},

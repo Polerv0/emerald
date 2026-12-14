@@ -30,11 +30,15 @@ def leer_base(f):
     r = subprocess.run(['git', '-C', G, 'show', f'{BASE}:{f}'], capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else None
 
+def norm(t):
+    """{CLEAR_TO 0x5E} -> {CLEAR_TO 94}: la base usa hex y nosotros decimal."""
+    return re.sub(r'\{([A-Z_]+(?: [A-Z_]+)*) 0x([0-9A-Fa-f]+)\}', lambda m: '{%s %d}' % (m.group(1), int(m.group(2), 16)), t)
+
 pares = defaultdict(set)
 fuentes = [os.path.relpath(p, G) for p in glob.glob(G + '/data/text/*.inc') + glob.glob(G + '/data/*.inc')] + ['src/strings.c']
 ES, EN = etiquetas(leer_gvx, fuentes), etiquetas(leer_base, fuentes)
 for k in ES:
-    if k in EN and ES[k] != EN[k]: pares[EN[k]].add(ES[k])
+    if k in EN and ES[k] != EN[k]: pares[norm(EN[k])].add(norm(ES[k]))
 cfs = subprocess.run(['git', '-C', G, 'ls-files', 'src/*.c', 'src/*.h'], capture_output=True, text=True).stdout.split()
 for f in cfs:
     t, b = leer_gvx(f), leer_base(f)
@@ -47,7 +51,7 @@ for f in cfs:
         # solo claves fiables: con designador, o variable con un único texto (no posicionales)
         if not (k[1] or (k[0] and cuenta[k[:3]] == 1)): continue
         if k in T and T[k] != c and not JAPONES.search(T[k]):
-            pares[c].add(T[k])
+            pares[norm(c)].add(norm(T[k]))
 
 def util(en):
     return len(re.findall(r'[A-Za-z]{2,}', re.sub(r'\{[^}]*\}', '', en))) >= 2 or len(en) >= 8

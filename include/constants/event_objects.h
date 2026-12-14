@@ -413,6 +413,7 @@ enum
     OBJ_EVENT_GFX_PUSHABLE_BOULDER_FRLG,
     OBJ_EVENT_GFX_CUTTABLE_TREE_FRLG,
     OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG,
+    OBJ_EVENT_GFX_POLER,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -429,7 +430,6 @@ enum
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
 // More info about them in include/constants/vars.h
 // Rival POLER: sprite provisional. Sustituir cuando exista su sprite propio.
-#define OBJ_EVENT_GFX_POLER OBJ_EVENT_GFX_COOLTRAINER_M
 
 #define OBJ_EVENT_GFX_VARS   (NUM_OBJ_EVENT_GFX + 1)
 #define OBJ_EVENT_GFX_VAR_0  (OBJ_EVENT_GFX_VARS + 0x0)
@@ -572,6 +572,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_METEORITE               0x1131
 #define OBJ_EVENT_PAL_TAG_SEAGALLOP               0x1132
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                 0x1133
+#define OBJ_EVENT_PAL_TAG_POLER                   0x1134
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

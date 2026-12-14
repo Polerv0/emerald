@@ -276,6 +276,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TuberMLand;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CamperFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PicnickerFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Poler;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
@@ -685,6 +686,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CAMPER_FRLG]              = &gObjectEventGraphicsInfo_CamperFrlg,
     [OBJ_EVENT_GFX_PICNICKER_FRLG]           = &gObjectEventGraphicsInfo_PicnickerFrlg,
     [OBJ_EVENT_GFX_COOLTRAINER_M]            = &gObjectEventGraphicsInfo_CooltrainerM,
+    [OBJ_EVENT_GFX_POLER]                    = &gObjectEventGraphicsInfo_Poler,
     [OBJ_EVENT_GFX_COOLTRAINER_F]            = &gObjectEventGraphicsInfo_CooltrainerF,
     [OBJ_EVENT_GFX_SWIMMER_M_WATER]          = &gObjectEventGraphicsInfo_SwimmerMWater,
     [OBJ_EVENT_GFX_SWIMMER_F_WATER]          = &gObjectEventGraphicsInfo_SwimmerFWater,

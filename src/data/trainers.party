@@ -17092,7 +17092,7 @@ con cada combate.
 === TRAINER_POLER_RUSTBORO ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17129,7 +17129,7 @@ Nature: Adamant
 === TRAINER_POLER_DEWFORD ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17175,7 +17175,7 @@ Nature: Adamant
 === TRAINER_POLER_MAUVILLE ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17230,7 +17230,7 @@ Nature: Adamant
 === TRAINER_POLER_LAVARIDGE ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17294,7 +17294,7 @@ Nature: Adamant
 === TRAINER_POLER_PETALBURG ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17358,7 +17358,7 @@ Nature: Adamant
 === TRAINER_POLER_FORTREE ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17422,7 +17422,7 @@ Nature: Adamant
 === TRAINER_POLER_MOSSDEEP ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17486,7 +17486,7 @@ Nature: Adamant
 === TRAINER_POLER_SOOTOPOLIS ===
 Name: ???
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17550,7 +17550,7 @@ Nature: Adamant
 === TRAINER_POLER_VICTORY_ROAD ===
 Name: POLER
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
@@ -17615,7 +17615,7 @@ Nature: Adamant
 === TRAINER_POLER_POSTGAME ===
 Name: POLER
 Class: Rival
-Pic: Cooltrainer M
+Pic: Poler
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore

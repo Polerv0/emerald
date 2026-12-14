@@ -1194,6 +1194,19 @@
     "KantoCeruleanCity_Mart",
     "KantoCeruleanCity_Gym",
     "KantoRoute24",
-    "KantoRoute25"
+    "KantoRoute25",
+    "KantoRoute5",
+    "KantoRoute5_SouthEntrance",
+    "KantoSaffronCity_Connection",
+    "KantoSaffronCity",
+    "KantoSaffronCity_PokemonCenter_1F",
+    "KantoSaffronCity_Mart",
+    "KantoSaffronCity_Gym",
+    "KantoRoute6_NorthEntrance",
+    "KantoRoute6",
+    "KantoVermilionCity",
+    "KantoVermilionCity_PokemonCenter_1F",
+    "KantoVermilionCity_Mart",
+    "KantoVermilionCity_Gym"
   ]
 }

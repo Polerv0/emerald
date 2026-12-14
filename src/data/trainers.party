@@ -18517,4 +18517,332 @@ Level: 60
 Porygon2
 Level: 59
 
+=== TRAINER_KANTO_CAMERON ===
+Name: CAMERON
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Slowking
+Level: 70
+
+Bronzong
+Level: 71
+
+Reuniclus
+Level: 70
+
+=== TRAINER_KANTO_JOHAN ===
+Name: JOHAN
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 70
+
+Mr. Mime
+Level: 71
+
+Gallade
+Level: 70
+
+=== TRAINER_KANTO_AMANDA ===
+Name: AMANDA
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Gengar
+Level: 71
+
+Mismagius
+Level: 72
+
+Banette
+Level: 71
+
+=== TRAINER_KANTO_TYRON ===
+Name: TYRON
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Exeggutor
+Level: 71
+
+Hypno
+Level: 72
+
+Metagross
+Level: 71
+
+=== TRAINER_KANTO_SABRINA ===
+Name: SABRINA
+Class: Leader
+Pic: Leader Sabrina Frlg
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Purple
+
+Alakazam @ Life Orb
+Level: 72
+Ability: Magic Guard
+Nature: Timid
+- Psychic
+- Focus Blast
+- Shadow Ball
+- Dazzling Gleam
+
+Espeon @ Leftovers
+Level: 72
+Ability: Magic Bounce
+Nature: Timid
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Morning Sun
+
+Hatterene @ Sitrus Berry
+Level: 73
+Ability: Magic Bounce
+Nature: Quiet
+- Psychic
+- Dazzling Gleam
+- Mystical Fire
+- Trick Room
+
+Gardevoir @ Choice Scarf
+Level: 73
+Ability: Trace
+Nature: Modest
+- Moonblast
+- Psychic
+- Focus Blast
+- Thunderbolt
+
+Mr. Mime @ Light Clay
+Level: 74
+Ability: Filter
+Nature: Timid
+- Reflect
+- Light Screen
+- Psychic
+- Dazzling Gleam
+
+Meowstic @ Meowsticite
+Level: 76
+Ability: Prankster
+Nature: Timid
+- Psychic
+- Shadow Ball
+- Thunder Wave
+- Calm Mind
+
+=== TRAINER_KANTO_KEIGO ===
+Name: KEIGO
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Scizor
+Level: 62
+
+Yanmega
+Level: 63
+
+Butterfree
+Level: 62
+
+=== TRAINER_KANTO_RICKY ===
+Name: RICKY
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 62
+
+Marowak
+Level: 63
+
+Sandslash
+Level: 62
+
+=== TRAINER_KANTO_NANCY ===
+Name: NANCY
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 62
+
+Bellossom
+Level: 63
+
+Wigglytuff
+Level: 62
+
+=== TRAINER_KANTO_ISABELLE ===
+Name: ISABELLE
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 63
+
+Venusaur
+Level: 64
+
+Togekiss
+Level: 63
+
+=== TRAINER_KANTO_BAILY ===
+Name: BAILY
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 63
+
+Electrode
+Level: 64
+
+Rotom-Wash
+Level: 63
+
+=== TRAINER_KANTO_DWAYNE ===
+Name: DWAYNE
+Class: Sailor
+Pic: Sailor
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Raichu
+Level: 63
+
+Lanturn
+Level: 64
+
+Electivire
+Level: 63
+
+=== TRAINER_KANTO_TUCKER ===
+Name: TUCKER
+Class: Gentleman
+Pic: Gentleman
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Ampharos
+Level: 64
+
+Jolteon
+Level: 65
+
+Zebstrika
+Level: 64
+
+=== TRAINER_KANTO_LT_SURGE ===
+Name: SURGE
+Class: Leader
+Pic: Leader Lt Surge Frlg
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Yellow
+
+Raichu @ Focus Sash
+Level: 64
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Nasty Plot
+- Focus Blast
+- Surf
+
+Electivire @ Life Orb
+Level: 65
+Ability: Motor Drive
+Nature: Adamant
+- Wild Charge
+- Ice Punch
+- Cross Chop
+- Earthquake
+
+Jolteon @ Choice Specs
+Level: 65
+Ability: Volt Absorb
+Nature: Timid
+- Thunderbolt
+- Shadow Ball
+- Volt Switch
+- Hyper Voice
+
+Magnezone @ Air Balloon
+Level: 66
+Ability: Sturdy
+Nature: Modest
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Body Press
+
+Rotom-Heat @ Leftovers
+Level: 66
+Ability: Levitate
+Nature: Bold
+- Overheat
+- Thunderbolt
+- Will-O-Wisp
+- Volt Switch
+
+Eelektross @ Eelektrossite
+Level: 68
+Ability: Levitate
+Nature: Adamant
+- Wild Charge
+- Drain Punch
+- Crunch
+- Coil
+
 /* KANTO_ENTRENADORES_FIN */

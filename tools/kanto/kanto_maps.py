@@ -389,3 +389,5 @@ def gym_leader(mapname, trainer, leader, badge_num, badge, stone, stone_name, in
 
 import kanto_zona2 as _Z2
 MAPS.update(_Z2.MAPS); TRAINERS += _Z2.TRAINERS; WILD += _Z2.WILD; HEAL += _Z2.HEAL
+import kanto_zona3 as _Z3
+MAPS.update(_Z3.MAPS); TRAINERS += _Z3.TRAINERS; WILD += _Z3.WILD; HEAL += _Z3.HEAL

@@ -60,7 +60,7 @@
 #define PSS_LABEL_WINDOW_CONTEST_MOVES_TITLE 3
 
 // Button control text (upper right)
-#define PSS_LABEL_WINDOW_PROMPT_UTILITY 4 // Handles "Switch", "Info", and "Cancel" prompts. Also handles the "Rename" and "IVs"/"EVs"/"STATS" prompts if P_SUMMARY_SCREEN_RENAME and P_SUMMARY_SCREEN_IV_EV_INFO are true, respectively
+#define PSS_LABEL_WINDOW_PROMPT_UTILITY 4 // Handles "Switch", "Info", and "Cancel" prompts. Also handles the "Rename" and "IV"/"EV"/"CARACT." prompts if P_SUMMARY_SCREEN_RENAME and P_SUMMARY_SCREEN_IV_EV_INFO are true, respectively
 #define PSS_LABEL_WINDOW_PROMPT_INFO 5 // unused
 #define PSS_LABEL_WINDOW_PROMPT_SWITCH 6 // unused
 #define PSS_LABEL_WINDOW_UNUSED1 7
@@ -3849,7 +3849,7 @@ static void PrintHeldItemName(void)
     }
     else if (sMonSummaryScreen->summary.item == ITEM_NONE)
     {
-        StringCopy(gStringVar1, COMPOUND_STRING("NONE"));
+        StringCopy(gStringVar1, COMPOUND_STRING("No tiene"));
 
         if (!BXPY_SummaryScreen_ShouldShowFullItem(sMonSummaryScreen->mode))
             StringCopy(gStringVar1, BXPY_ReturnItemText(ITEM_NONE));
@@ -4904,10 +4904,10 @@ static inline bool32 ShouldShowIvEvPrompt(void)
 static inline void ShowUtilityPrompt(s16 mode)
 {
     const u8* promptText = NULL;
-    const u8* gText_SkillPageIvs = COMPOUND_STRING("IVs");
-    const u8* gText_SkillPageEvs = COMPOUND_STRING("EVs");
-    const u8* gText_SkillPageStats = COMPOUND_STRING("STATS");
-    const u8* gText_Rename = COMPOUND_STRING("RENAME");
+    const u8* gText_SkillPageIvs = COMPOUND_STRING("IV");
+    const u8* gText_SkillPageEvs = COMPOUND_STRING("EV");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("CARACT.");
+    const u8* gText_Rename = COMPOUND_STRING("MOTE");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
     {

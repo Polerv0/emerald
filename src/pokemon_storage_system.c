@@ -861,7 +861,7 @@ void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
 static const u8 gText_JustOnePkmn[] = _("There is just one POKéMON with you.");
 static const u8 gText_PartyFull[] = _("¡Tu equipo está completo!");
-static const u8 gText_Box[] = _("BOX");
+static const u8 gText_Box[] = _("CAJA");
 
 struct {
     const u8 *text;
@@ -8079,7 +8079,7 @@ static void InitMenu(void)
     sStorage->menuWindow.baseBlock = 92;
 }
 
-static const u8 gPCText_Give[] = _("GIVE");
+static const u8 gPCText_Give[] = _("DAR");
 
 static const u8 *const sMenuTexts[] =
 {

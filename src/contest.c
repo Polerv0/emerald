@@ -690,10 +690,10 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 {
     [CONTEST_CATEGORY_COOL] =
     {
-        .name = COMPOUND_STRING("COOL"),
+        .name = COMPOUND_STRING("CARISMA"),
         .condition = COMPOUND_STRING("carisma"),
         .generic = COMPOUND_STRING("Mov CARISMA"),
-        .negativeTrait = COMPOUND_STRING("shyness"),
+        .negativeTrait = COMPOUND_STRING("timidez"),
         .ribbon = MON_DATA_COOL_RIBBON,
         .imageEffect = IMAGE_EFFECT_OUTLINE_COLORED,
         .paintingTiles = sPictureFrameTiles_Cool,
@@ -709,10 +709,10 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_BEAUTY] =
     {
-        .name = COMPOUND_STRING("BEAUTY"),
-        .condition = COMPOUND_STRING("beauty"),
+        .name = COMPOUND_STRING("BELLEZA"),
+        .condition = COMPOUND_STRING("belleza"),
         .generic = COMPOUND_STRING("Mov BELLEZA"),
-        .negativeTrait = COMPOUND_STRING("anxiety"),
+        .negativeTrait = COMPOUND_STRING("ansiedad"),
         .ribbon = MON_DATA_BEAUTY_RIBBON,
         .imageEffect = IMAGE_EFFECT_SHIMMER,
         .paintingTiles = sPictureFrameTiles_Beauty,
@@ -728,7 +728,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_CUTE] =
     {
-        .name = COMPOUND_STRING("CUTE"),
+        .name = COMPOUND_STRING("DULZURA"),
         .condition = COMPOUND_STRING("dulzura"),
         .generic = COMPOUND_STRING("Mov DULZURA"),
         .negativeTrait = COMPOUND_STRING("pereza"),
@@ -747,9 +747,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_SMART] =
     {
-        .name = COMPOUND_STRING("SMART"),
-        .condition = COMPOUND_STRING("smartness"),
-        .generic = COMPOUND_STRING("Mov INTELIGENCIA"),
+        .name = COMPOUND_STRING("INGENIO"),
+        .condition = COMPOUND_STRING("ingenio"),
+        .generic = COMPOUND_STRING("Mov INGENIO"),
         .negativeTrait = COMPOUND_STRING("indecisión"),
         .ribbon = MON_DATA_SMART_RIBBON,
         .imageEffect = IMAGE_EFFECT_CHARCOAL,
@@ -766,10 +766,10 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_TOUGH] =
     {
-        .name = COMPOUND_STRING("TOUGH"),
+        .name = COMPOUND_STRING("DUREZA"),
         .condition = COMPOUND_STRING("dureza"),
         .generic = COMPOUND_STRING("Mov DUREZA"),
-        .negativeTrait = COMPOUND_STRING("fear"),
+        .negativeTrait = COMPOUND_STRING("miedo"),
         .ribbon = MON_DATA_TOUGH_RIBBON,
         .imageEffect = IMAGE_EFFECT_GRAYSCALE_LIGHT,
         .paintingTiles = sPictureFrameTiles_Tough,

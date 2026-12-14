@@ -171,7 +171,7 @@ static EWRAM_DATA struct ItemStorageMenu *sItemStorageMenu = NULL;
 static const u8 sText_WithdrawItem[] = _("Recoger objeto");
 static const u8 sText_DepositItem[] = _("Guardar objeto");
 static const u8 sText_TossItem[] = _("Tirar objeto");
-static const u8 sText_Mailbox[] = _("MAILBOX");
+static const u8 sText_Mailbox[] = _("Buzón");
 
 static const u8 sText_WithdrawHowManyItems[] = _("¿Cuántos {STR_VAR_1}\nquieres guardar?");
 static const u8 sText_WithdrawXItems[] = _("Recogiste {STR_VAR_2}\n{STR_VAR_1}.");

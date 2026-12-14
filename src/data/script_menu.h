@@ -444,12 +444,12 @@ static const struct MenuAction MultichoiceList_ShardsRYBG[] =
     {gText_Exit},
 };
 
-const u8 gText_Opponent[] = _("OPPONENT");
+const u8 gText_Opponent[] = _("Ver al rival");
 const u8 gText_Tourney_Tree[] = _("Ver la tabla");
 const u8 gText_ReadyToStart[] = _("Empezar");
 const u8 gText_Record2[] = _("RÉCORD");
 const u8 gText_Rest[] = _("Descanso");
-const u8 gText_Retire[] = _("RETIRE");
+const u8 gText_Retire[] = _("Retirada");
 
 static const struct MenuAction MultichoiceList_TourneyWithRecord[] =
 {
@@ -1074,13 +1074,13 @@ static const struct MenuAction sMultichoiceList_TrainerTowerMode[] = {
 
 static const struct MenuAction sMultichoiceList_TrainerCardIconTint[] = {
     {gText_Normal},
-    {COMPOUND_STRING("BLACK")},
-    {COMPOUND_STRING("PINK")},
-    {COMPOUND_STRING("SEPIA")}
+    {COMPOUND_STRING("Negro")},
+    {COMPOUND_STRING("Rosa")},
+    {COMPOUND_STRING("Sepia")}
 };
 
-static const u8 sText_Eggs[] = _("EGGS");
-static const u8 sText_Victories[] = _("VICTORIES");
+static const u8 sText_Eggs[] = _("Huevos");
+static const u8 sText_Victories[] = _("Victorias");
 
 static const struct MenuAction sMultichoiceList_HOF_Quit[] = {
     {gText_HallOfFame},

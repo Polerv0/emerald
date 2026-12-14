@@ -1654,18 +1654,18 @@ static void BXPY_PrintHelpBarText(enum BXPYWindows windowId)
     {
         u32 pickSize = BXPY_GetPickSize();
         ConvertIntToDecimalStringN(gStringVar1,pickSize,STR_CONV_MODE_LEFT_ALIGN,CountDigits(pickSize));
-        StringAppend(gStringVar4, COMPOUND_STRING("Select {STR_VAR_1} Pokemon."));
+        StringAppend(gStringVar4, COMPOUND_STRING("Elige {STR_VAR_1} Pokémon."));
     }
 
     if ((!onEnemy) && (!isPartnerPage))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Select"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Elegir"));
     else if (isOTSOn == TRUE)
-        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Summary"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Datos"));
 
     if ((isMultiBattle == TRUE) && (!isPartnerPage))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} See Partners"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} Ver compañero"));
     else if ((isMultiBattle == TRUE) && (isPartnerPage == TRUE))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} See {PLAYER}"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} Ver a {PLAYER}"));
 
     StringExpandPlaceholders(gStringVar2,gStringVar4);
 

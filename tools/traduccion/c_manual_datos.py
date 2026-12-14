@@ -268,3 +268,54 @@ TRAD['src/battle_message.c'] = [
      '{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}CEBO\\nROCA{CLEAR_TO 56}HUIR'),
     ('The old man', 'El anciano'),
 ]
+
+# Cadenas de una sola palabra que la expansión movió a otras variables
+# (GVX las tiene traducidas con otro nombre; se emparejan por el texto).
+TRAD.setdefault('src/tv.c', []).extend([
+    ('Good', 'bueno'), ('Bad', 'malo'), ('SLOTS', 'Tragaperras'), ('jackpot', 'bote'),
+])
+TRAD.setdefault('src/pokemon_storage_system.c', []).extend([('BOX', 'CAJA'), ('GIVE', 'DAR')])
+TRAD.setdefault('src/mail.c', []).extend([('From ', 'De ')])
+TRAD.setdefault('src/player_pc.c', []).extend([('MAILBOX', 'Buzón')])
+TRAD.setdefault('src/data/party_menu.h', []).extend([('TRADE', 'Intercamb.')])
+TRAD.setdefault('src/data/script_menu.h', []).extend([
+    ('EGGS', 'Huevos'), ('VICTORIES', 'Victorias'), ('OPPONENT', 'Ver al rival'),
+    ('RETIRE', 'Retirada'), ('BLACK', 'Negro'), ('PINK', 'Rosa'), ('SEPIA', 'Sepia'),
+])
+TRAD.setdefault('src/script_menu.c', []).extend([('OTHER', 'Otro')])
+TRAD.setdefault('src/option_menu.c', []).extend([('OPTION', 'OPCIONES')])
+TRAD.setdefault('src/use_pokeblock.c', []).extend([('NATURE/', 'NATUR./')])
+TRAD.setdefault('src/pokenav_ribbons_summary.c', []).extend([('RIBBONS {DYNAMIC 0}', 'CINTAS {DYNAMIC 0}')])
+TRAD.setdefault('src/field_region_map.c', []).extend([('{R_BUTTON} FLY', '{R_BUTTON} VOLAR')])
+TRAD.setdefault('src/battle_message.c', []).extend([
+    ('Left: $', 'Tienes: $'),
+    ('{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Win', '{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Victoria'),
+    ('{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Loss', '{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Derrota'),
+    ('{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Draw', '{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Empate'),
+])
+TRAD.setdefault('src/pokedex_area_screen.c', []).extend([
+    ('{DPAD_UPDOWN} MORNING', '{DPAD_UPDOWN} MAÑANA'), ('{DPAD_UPDOWN} DAY', '{DPAD_UPDOWN} DÍA'),
+    ('{DPAD_UPDOWN} EVENING', '{DPAD_UPDOWN} TARDE'), ('{DPAD_UPDOWN} NIGHT', '{DPAD_UPDOWN} NOCHE'),
+])
+TRAD.setdefault('src/pokedex.c', []).extend([
+    ('RED', 'Rojo'), ('BLUE', 'Azul'), ('YELLOW', 'Amarillo'), ('GREEN', 'Verde'),
+    ('BLACK', 'Negro'), ('BROWN', 'Marrón'), ('PURPLE', 'Morado'), ('GRAY', 'Gris'),
+    ('WHITE', 'Blanco'), ('PINK', 'Rosa'), ('NONE', 'Ninguno'),
+])
+TRAD.setdefault('src/contest.c', []).extend([
+    ('COOL', 'CARISMA'), ('BEAUTY', 'BELLEZA'), ('CUTE', 'DULZURA'), ('SMART', 'INGENIO'),
+    ('TOUGH', 'DUREZA'), ('beauty', 'belleza'), ('smartness', 'ingenio'),
+    ('Mov INTELIGENCIA', 'Mov INGENIO'),
+    ('shyness', 'timidez'), ('anxiety', 'ansiedad'), ('fear', 'miedo'),
+])
+TRAD.setdefault('src/pokemon_summary_screen.c', []).extend([
+    ('NONE', 'No tiene'), ('IVs', 'IV'), ('EVs', 'EV'), ('STATS', 'CARACT.'), ('RENAME', 'MOTE'),
+])
+TRAD.setdefault('src/bxpy.c', []).extend([('NONE', 'No tiene'), ('Unknown', 'Desconocido')])
+TRAD.setdefault('src/bxpy_interface.c', []).extend([
+    ('Select {STR_VAR_1} Pokemon.', 'Elige {STR_VAR_1} Pokémon.'),
+    (' {A_BUTTON} Select', ' {A_BUTTON} Elegir'), (' {A_BUTTON} Summary', ' {A_BUTTON} Datos'),
+    (' {SELECT_BUTTON} See Partners', ' {SELECT_BUTTON} Ver compañero'),
+    (' {SELECT_BUTTON} See {PLAYER}', ' {SELECT_BUTTON} Ver a {PLAYER}'),
+])
+TRAD.setdefault('src/data/speaker_names.h', []).extend([('MOM', 'MAMÁ')])

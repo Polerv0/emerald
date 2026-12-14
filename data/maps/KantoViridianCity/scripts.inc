@@ -46,10 +46,6 @@ KantoViridianCity_EventScript_Sign3::
 	msgbox KantoViridianCity_Text_Sign3, MSGBOX_SIGN
 	end
 
-KantoViridianCity_EventScript_Sign4::
-	msgbox KantoViridianCity_Text_Sign4, MSGBOX_SIGN
-	end
-
 
 
 KantoViridianCity_Text_Obj0:
@@ -59,10 +55,10 @@ KantoViridianCity_Text_Obj0:
 	.string "a ver pasar a los entrenadores.$"
 
 KantoViridianCity_Text_Obj2:
-	.string "El líder del GIMNASIO de CIUDAD VERDE\n"
-	.string "desapareció hace años.\p"
-	.string "Dicen que era el jefe de una banda de\n"
-	.string "malhechores…$"
+	.string "¡El líder del GIMNASIO de CIUDAD VERDE\n"
+	.string "ha vuelto!\p"
+	.string "Dicen que antes era el jefe de una\n"
+	.string "banda de malhechores…$"
 
 KantoViridianCity_Text_Obj3:
 	.string "¡Ya me he tomado mi café y estoy como\n"
@@ -94,8 +90,9 @@ KantoViridianCity_Text_Sign0:
 
 KantoViridianCity_Text_Sign1:
 	.string "GIMNASIO POKéMON de CIUDAD VERDE\p"
-	.string "LÍDER: ¿?\p"
-	.string "Cerrado hasta nuevo aviso.$"
+	.string "LÍDER: GIOVANNI\p"
+	.string "El maestro de los POKéMON de tipo\n"
+	.string "tierra.$"
 
 KantoViridianCity_Text_Sign2:
 	.string "TRUCOS DEL ENTRENADOR\p"
@@ -105,8 +102,4 @@ KantoViridianCity_Text_Sign2:
 KantoViridianCity_Text_Sign3:
 	.string "CIUDAD VERDE\p"
 	.string "El paraíso eterno de verdor.$"
-
-KantoViridianCity_Text_Sign4:
-	.string "Las puertas del GIMNASIO están\n"
-	.string "cerradas a cal y canto…$"
 

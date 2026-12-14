@@ -34,7 +34,7 @@ MAPS = {
     objects={
         0: ('npc', 'Antes enseñaba movimientos a los POKéMON.|Ahora solo me siento junto al estanque a ver pasar a los entrenadores.'),
         1: ('cut', 'FLAG_TEMP_11'),
-        2: ('npc', 'El líder del GIMNASIO de CIUDAD VERDE desapareció hace años.|Dicen que era el jefe de una banda de malhechores…'),
+        2: ('npc', '¡El líder del GIMNASIO de CIUDAD VERDE ha vuelto!|Dicen que antes era el jefe de una banda de malhechores…'),
         3: ('npc', '¡Ya me he tomado mi café y estoy como nuevo!|¿Quieres que te enseñe a capturar POKéMON? … Bah, seguro que tú sabes más que yo.'),
         4: ('npc', 'Mi abuelo dice que los POKéMON de la RUTA 2 se han vuelto muy fuertes.|Con un CAMPEÓN de HOENN cerca, me siento más segura.'),
         5: ('npc', 'Si vas al BOSQUE VERDE, ten cuidado con los CAZABICHOS.|¡No hay quien les gane en paciencia!'),
@@ -44,15 +44,10 @@ MAPS = {
     },
     signs={
         0: 'TRUCOS DEL ENTRENADOR|Captura POKéMON y amplía tu colección. Cuantos más tengas, más fácil será ganar.',
-        1: 'GIMNASIO POKéMON de CIUDAD VERDE|LÍDER: ¿?|Cerrado hasta nuevo aviso.',
+        1: 'GIMNASIO POKéMON de CIUDAD VERDE|LÍDER: GIOVANNI|El maestro de los POKéMON de tipo tierra.',
         2: 'TRUCOS DEL ENTRENADOR|Los estados alterados no desaparecen solos después del combate.',
         3: 'CIUDAD VERDE|El paraíso eterno de verdor.',
-        4: 'Las puertas del GIMNASIO están cerradas a cal y canto…',
     },
-    extra_objects=[
-        dict(x=1, y=16, movement_type='MOVEMENT_TYPE_FACE_RIGHT', script='KantoCommon_EventScript_RoadClosedWorker'),
-    ],
-    coords=closed_coords([(1, 17), (1, 18), (1, 19)], 'Right'),
 ),
 'KantoViridianCity_PokemonCenter_1F': dict(
     src='ViridianCity_PokemonCenter_1F_Frlg',
@@ -397,3 +392,5 @@ import kanto_zona5 as _Z5
 MAPS.update(_Z5.MAPS); TRAINERS += _Z5.TRAINERS; WILD += _Z5.WILD; HEAL += _Z5.HEAL
 import kanto_zona6 as _Z6
 MAPS.update(_Z6.MAPS); TRAINERS += _Z6.TRAINERS; WILD += _Z6.WILD; HEAL += _Z6.HEAL
+import kanto_zona7 as _Z7
+MAPS.update(_Z7.MAPS); TRAINERS += _Z7.TRAINERS; WILD += _Z7.WILD; HEAL += _Z7.HEAL

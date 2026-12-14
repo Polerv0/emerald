@@ -38296,6 +38296,75 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_ROUTE22",
+          "base_label": "gKantoRoute22",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 60,
+                "max_level": 62,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 60,
+                "max_level": 62,
+                "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_MANKEY"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_PRIMEAPE"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_NIDOKING"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_ANNIHILAPE"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_FEAROW"
+              }
+            ]
+          }
         }
       ]
     },

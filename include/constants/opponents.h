@@ -860,12 +860,26 @@
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
+// Rival recurrente POLER (se presenta como "???" hasta la Calle Victoria)
+#define TRAINER_POLER_RUSTBORO              855
+#define TRAINER_POLER_DEWFORD               856
+#define TRAINER_POLER_MAUVILLE              857
+#define TRAINER_POLER_LAVARIDGE             858
+#define TRAINER_POLER_PETALBURG             859
+#define TRAINER_POLER_FORTREE               860
+#define TRAINER_POLER_MOSSDEEP              861
+#define TRAINER_POLER_SOOTOPOLIS            862
+#define TRAINER_POLER_VICTORY_ROAD          863
+#define TRAINER_POLER_POSTGAME              864
+#define TRAINER_POLER_FIRST                 TRAINER_POLER_RUSTBORO
+#define TRAINER_POLER_LAST                  TRAINER_POLER_POSTGAME
+
+// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     855
-#define MAX_TRAINERS_COUNT_EMERALD 864
+#define TRAINERS_COUNT_EMERALD     865
+#define MAX_TRAINERS_COUNT_EMERALD 872 // Ampliado de 864 para el rival POLER (rompe partidas guardadas anteriores)
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

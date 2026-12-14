@@ -1,6 +1,11 @@
 MauvilleCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, MauvilleCity_OnFrame
 	.byte 0
+
+MauvilleCity_OnFrame:
+	map_script_2 VAR_POLER_STATE, 5, Poler_EventScript_Mauville
+	.2byte 0
 
 MauvilleCity_OnTransition:
 	setflag FLAG_VISITED_MAUVILLE_CITY

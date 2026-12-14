@@ -1,8 +1,14 @@
 MossdeepCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MossdeepCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, MossdeepCity_OnFrame
 	.byte 0
 
+MossdeepCity_OnFrame:
+	map_script_2 VAR_POLER_STATE, 13, Poler_EventScript_Mossdeep
+	.2byte 0
+
 MossdeepCity_OnTransition:
+	call Poler_EventScript_MossdeepCheckPostgame
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_1
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_2
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_3

@@ -155,6 +155,7 @@ SootopolisCity_OnResume:
 SootopolisCity_OnFrame:
 	map_script_2 VAR_SOOTOPOLIS_CITY_STATE, 1, SootopolisCity_EventScript_StartLegendariesScene
 	map_script_2 VAR_SKY_PILLAR_STATE, 1, SootopolisCity_EventScript_StartRayquazaScene
+	map_script_2 VAR_POLER_STATE, 15, Poler_EventScript_Sootopolis
 	.2byte 0
 
 @ If not at PokeCenter, assumed to have arrived via Dive

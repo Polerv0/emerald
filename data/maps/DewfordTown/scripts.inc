@@ -1,6 +1,11 @@
 DewfordTown_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, DewfordTown_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, DewfordTown_OnFrame
 	.byte 0
+
+DewfordTown_OnFrame:
+	map_script_2 VAR_POLER_STATE, 3, Poler_EventScript_Dewford
+	.2byte 0
 
 DewfordTown_OnTransition:
 	setflag FLAG_VISITED_DEWFORD_TOWN

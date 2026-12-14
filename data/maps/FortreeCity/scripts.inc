@@ -1,7 +1,12 @@
 FortreeCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, FortreeCity_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, FortreeCity_OnResume
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, FortreeCity_OnFrame
 	.byte 0
+
+FortreeCity_OnFrame:
+	map_script_2 VAR_POLER_STATE, 11, Poler_EventScript_Fortree
+	.2byte 0
 
 FortreeCity_OnTransition:
 	setflag FLAG_VISITED_FORTREE_CITY

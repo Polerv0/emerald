@@ -16879,3 +16879,598 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+/*
+Rival recurrente POLER.
+Los IVs y EVs de estos equipos NO se usan tal cual: src/rival_poler.c los
+sustituye por valores aleatorios fijos por partida (IVs) y EVs que crecen
+con cada combate.
+*/
+
+=== TRAINER_POLER_RUSTBORO ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Taillow @ Oran Berry
+Level: 14
+Ability: Guts
+Nature: Jolly
+- Wing Attack
+- Quick Attack
+- Double Team
+- Focus Energy
+
+Shroomish @ Oran Berry
+Level: 14
+Ability: Effect Spore
+Nature: Careful
+- Mega Drain
+- Stun Spore
+- Leech Seed
+- Headbutt
+
+Beldum @ Oran Berry
+Level: 16
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Take Down
+- Zen Headbutt
+- Iron Defense
+
+=== TRAINER_POLER_DEWFORD ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Taillow @ Oran Berry
+Level: 18
+Ability: Guts
+Nature: Jolly
+- Aerial Ace
+- Quick Attack
+- Double Team
+- Endeavor
+
+Shroomish @ Oran Berry
+Level: 18
+Ability: Effect Spore
+Nature: Careful
+- Mega Drain
+- Stun Spore
+- Leech Seed
+- Headbutt
+
+Electrike @ Oran Berry
+Level: 18
+Ability: Static
+Nature: Timid
+- Shock Wave
+- Bite
+- Quick Attack
+- Thunder Wave
+
+Metang @ Sitrus Berry
+Level: 19
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Iron Defense
+
+=== TRAINER_POLER_MAUVILLE ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Oran Berry
+Level: 23
+Ability: Guts
+Nature: Jolly
+- Aerial Ace
+- Quick Attack
+- Double Team
+- Endeavor
+
+Breloom @ Oran Berry
+Level: 23
+Ability: Technician
+Nature: Adamant
+- Mach Punch
+- Bullet Seed
+- Stun Spore
+- Headbutt
+
+Electrike
+Level: 22
+Ability: Static
+Nature: Timid
+- Shock Wave
+- Bite
+- Quick Attack
+- Thunder Wave
+
+Trapinch
+Level: 22
+Ability: Arena Trap
+Nature: Adamant
+- Dig
+- Bite
+- Rock Tomb
+- Sand Tomb
+
+Metang @ Sitrus Berry
+Level: 25
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Iron Defense
+
+=== TRAINER_POLER_LAVARIDGE ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Sitrus Berry
+Level: 28
+Ability: Guts
+Nature: Jolly
+- Aerial Ace
+- Facade
+- Quick Attack
+- Endeavor
+
+Breloom @ Sitrus Berry
+Level: 28
+Ability: Technician
+Nature: Adamant
+- Mach Punch
+- Bullet Seed
+- Stun Spore
+- Rock Tomb
+
+Manectric
+Level: 28
+Ability: Lightning Rod
+Nature: Timid
+- Shock Wave
+- Bite
+- Thunder Wave
+- Roar
+
+Gyarados
+Level: 27
+Ability: Intimidate
+Nature: Adamant
+- Aqua Tail
+- Bite
+- Ice Fang
+- Dragon Rage
+
+Trapinch
+Level: 27
+Ability: Arena Trap
+Nature: Adamant
+- Dig
+- Bite
+- Rock Tomb
+- Sand Tomb
+
+Metang @ Sitrus Berry
+Level: 30
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Rock Tomb
+
+=== TRAINER_POLER_PETALBURG ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 31
+Ability: Guts
+Nature: Jolly
+- Facade
+- Aerial Ace
+- Quick Attack
+- Endeavor
+
+Breloom @ Sitrus Berry
+Level: 31
+Ability: Technician
+Nature: Adamant
+- Mach Punch
+- Bullet Seed
+- Stun Spore
+- Rock Tomb
+
+Manectric @ Magnet
+Level: 31
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Bite
+- Thunder Wave
+- Roar
+
+Gyarados @ Sitrus Berry
+Level: 31
+Ability: Intimidate
+Nature: Adamant
+- Waterfall
+- Crunch
+- Ice Fang
+- Dragon Dance
+
+Trapinch
+Level: 30
+Ability: Arena Trap
+Nature: Adamant
+- Dig
+- Crunch
+- Rock Slide
+- Sand Tomb
+
+Metagross @ Sitrus Berry
+Level: 33
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Rock Slide
+
+=== TRAINER_POLER_FORTREE ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 34
+Ability: Guts
+Nature: Jolly
+- Facade
+- Aerial Ace
+- Quick Attack
+- U-turn
+
+Breloom @ Life Orb
+Level: 34
+Ability: Technician
+Nature: Adamant
+- Mach Punch
+- Bullet Seed
+- Stun Spore
+- Rock Tomb
+
+Manectric @ Magnet
+Level: 34
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Thunder Wave
+- Volt Switch
+
+Gyarados @ Sitrus Berry
+Level: 34
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Crunch
+- Ice Fang
+- Dragon Dance
+
+Vibrava @ Sitrus Berry
+Level: 35
+Ability: Levitate
+Nature: Adamant
+- Earthquake
+- Dragon Breath
+- Rock Slide
+- Crunch
+
+Metagross @ Sitrus Berry
+Level: 36
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Earthquake
+
+=== TRAINER_POLER_MOSSDEEP ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 42
+Ability: Guts
+Nature: Jolly
+- Facade
+- Brave Bird
+- Quick Attack
+- U-turn
+
+Breloom @ Life Orb
+Level: 42
+Ability: Technician
+Nature: Jolly
+- Mach Punch
+- Bullet Seed
+- Rock Tomb
+- Spore
+
+Manectric @ Life Orb
+Level: 42
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Thunder Wave
+
+Gyarados @ Leftovers
+Level: 43
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Crunch
+- Ice Fang
+- Dragon Dance
+
+Flygon @ Choice Scarf
+Level: 43
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Dragon Claw
+- U-turn
+- Rock Slide
+
+Metagross @ Leftovers
+Level: 45
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+=== TRAINER_POLER_SOOTOPOLIS ===
+Name: ???
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 47
+Ability: Guts
+Nature: Jolly
+- Facade
+- Brave Bird
+- Quick Attack
+- U-turn
+
+Breloom @ Focus Sash
+Level: 47
+Ability: Technician
+Nature: Jolly
+- Mach Punch
+- Bullet Seed
+- Rock Tomb
+- Spore
+
+Manectric @ Life Orb
+Level: 47
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Snarl
+
+Gyarados @ Leftovers
+Level: 48
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Earthquake
+- Ice Fang
+- Dragon Dance
+
+Flygon @ Choice Scarf
+Level: 48
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Outrage
+- U-turn
+- Rock Slide
+
+Metagross @ Life Orb
+Level: 50
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+=== TRAINER_POLER_VICTORY_ROAD ===
+Name: POLER
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 52
+Ability: Guts
+Nature: Jolly
+- Facade
+- Brave Bird
+- Quick Attack
+- U-turn
+
+Breloom @ Focus Sash
+Level: 52
+Ability: Technician
+Nature: Jolly
+- Mach Punch
+- Bullet Seed
+- Rock Slide
+- Spore
+
+Manectric @ Life Orb
+Level: 52
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Snarl
+
+Gyarados @ Leftovers
+Level: 53
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Earthquake
+- Ice Fang
+- Dragon Dance
+
+Flygon @ Choice Scarf
+Level: 53
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Outrage
+- U-turn
+- Stone Edge
+
+Metagross @ Life Orb
+Level: 55
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+=== TRAINER_POLER_POSTGAME ===
+Name: POLER
+Class: Rival
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Swellow @ Flame Orb
+Level: 68
+Ability: Guts
+Nature: Jolly
+- Facade
+- Brave Bird
+- Quick Attack
+- U-turn
+
+Breloom @ Focus Sash
+Level: 68
+Ability: Technician
+Nature: Jolly
+- Mach Punch
+- Bullet Seed
+- Rock Slide
+- Spore
+
+Manectric @ Life Orb
+Level: 68
+Ability: Lightning Rod
+Nature: Timid
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Overheat
+
+Gyarados @ Leftovers
+Level: 69
+Ability: Intimidate
+Nature: Jolly
+- Waterfall
+- Earthquake
+- Ice Fang
+- Dragon Dance
+
+Flygon @ Choice Scarf
+Level: 69
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Outrage
+- U-turn
+- Stone Edge
+
+Metagross @ Life Orb
+Level: 72
+Shiny: Yes
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch

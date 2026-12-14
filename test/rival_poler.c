@@ -226,3 +226,26 @@ TEST("Fase D: habilidades validas, 4 movimientos y una sola megapiedra por equip
         EXPECT_LE(megas, 1);
     }
 }
+
+TEST("POLER: solo usa Dynamax en el combate final, con Gyarados y sin megapiedra")
+{
+    u32 trainerId = 0, i, dynamaxers = 0;
+    struct Pokemon party[PARTY_SIZE];
+
+    for (i = TRAINER_POLER_FIRST; i <= TRAINER_POLER_LAST; i++)
+        PARAMETRIZE { trainerId = i; }
+
+    CreatePolerParty(party, trainerId);
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&party[i], MON_DATA_SPECIES) == SPECIES_NONE)
+            continue;
+        if (GetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL) == BLOCK_AI_DYNAMAX)
+            continue;
+        dynamaxers++;
+        EXPECT_EQ(trainerId, TRAINER_POLER_POSTGAME);
+        EXPECT_EQ(GetMonData(&party[i], MON_DATA_SPECIES), SPECIES_GYARADOS);
+        EXPECT_NE(GetItemHoldEffect(GetMonData(&party[i], MON_DATA_HELD_ITEM)), HOLD_EFFECT_MEGA_STONE);
+    }
+    EXPECT_EQ(dynamaxers, trainerId == TRAINER_POLER_POSTGAME ? 1 : 0);
+}

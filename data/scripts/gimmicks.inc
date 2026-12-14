@@ -95,9 +95,9 @@ Gimmick_Text_JuanTeraOrbExplain:
 	.string "en cualquier CENTRO POKéMON.$"
 
 Gimmick_Text_PolerDynamaxBand:
-	.string "POLER: Toma. Me la regaló un\n"
-	.string "entrenador de una región lejana.\p"
-	.string "Creo que tú le sacarás más partido.$"
+	.string "POLER: Me la regaló un entrenador\n"
+	.string "de una región lejana.\p"
+	.string "Toma. Ahora es tuya.$"
 
 Gimmick_Text_PolerDynamaxBandExplain:
 	.string "POLER: Es una MAXIMUÑEQUERA.\n"
@@ -105,4 +105,4 @@ Gimmick_Text_PolerDynamaxBandExplain:
 	.string "tres turnos.\p"
 	.string "Solo funciona en los combates\n"
 	.string "importantes: líderes de gimnasio,\l"
-	.string "la LIGA... y contra mí.$"
+	.string "ALTO MANDO y CAMPEÓN.$"

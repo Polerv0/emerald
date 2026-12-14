@@ -4,11 +4,13 @@
 #include "trainer_pools.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
+#include "constants/form_change_types.h"
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/songs.h"
 #include "constants/trainers.h"
 #include "data.h"
+#include "item.h"
 #include "event_data.h"
 #include "pokemon.h"
 #include "rival_poler.h"
@@ -176,4 +178,49 @@ TEST("POLER: aparece en Algaria solo tras ganar la Liga y la Calle Victoria")
         call Poler_EventScript_MossdeepCheckPostgame;
     );
     EXPECT_EQ(FlagGet(FLAG_HIDE_POLER_POSTGAME), !(gameClear && state == 18));
+}
+
+// Fase D: equipos rehechos de lideres, jefes, Alto Mando y Campeon.
+static const u16 sReworkedTrainers[] =
+{
+    TRAINER_ROXANNE_1, TRAINER_BRAWLY_1, TRAINER_WATTSON_1, TRAINER_FLANNERY_1,
+    TRAINER_NORMAN_1, TRAINER_WINONA_1, TRAINER_TATE_AND_LIZA_1, TRAINER_JUAN_1,
+    TRAINER_MAXIE_MT_CHIMNEY, TRAINER_MAXIE_MAGMA_HIDEOUT, TRAINER_MAXIE_MOSSDEEP, TRAINER_ARCHIE,
+    TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE, TRAINER_STEVEN,
+    TRAINER_POLER_RUSTBORO, TRAINER_POLER_DEWFORD, TRAINER_POLER_MAUVILLE, TRAINER_POLER_LAVARIDGE,
+    TRAINER_POLER_PETALBURG, TRAINER_POLER_FORTREE, TRAINER_POLER_MOSSDEEP, TRAINER_POLER_SOOTOPOLIS,
+    TRAINER_POLER_VICTORY_ROAD, TRAINER_POLER_POSTGAME,
+};
+
+TEST("Fase D: habilidades validas, 4 movimientos y una sola megapiedra por equipo")
+{
+    u32 t, i, j;
+    for (t = 0; t < ARRAY_COUNT(sReworkedTrainers); t++)
+    {
+        const struct Trainer *trainer = &sRealTrainers[DIFFICULTY_NORMAL][sReworkedTrainers[t]];
+        u32 megas = 0;
+        for (i = 0; i < trainer->partySize; i++)
+        {
+            const struct TrainerMon *mon = &trainer->party[i];
+            bool32 found = (mon->ability == ABILITY_NONE);
+            for (j = 0; j < NUM_ABILITY_SLOTS; j++)
+                if (gSpeciesInfo[mon->species].abilities[j] == mon->ability)
+                    found = TRUE;
+            if (!found)
+                Test_ExitWithResult(TEST_RESULT_FAIL, __LINE__, ":Lentrenador %d, pokemon %d: habilidad %d no valida", sReworkedTrainers[t], i, mon->ability);
+            for (j = 0; j < MAX_MON_MOVES; j++)
+                EXPECT_NE(mon->moves[j], MOVE_NONE);
+            if (GetItemHoldEffect(mon->heldItem) == HOLD_EFFECT_MEGA_STONE)
+            {
+                const struct FormChange *fc = GetSpeciesFormChanges(mon->species);
+                bool32 matches = FALSE;
+                megas++;
+                for (j = 0; fc != NULL && fc[j].method != FORM_CHANGE_TERMINATOR; j++)
+                    if (fc[j].method == FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM && fc[j].param1 == mon->heldItem)
+                        matches = TRUE;
+                EXPECT(matches);
+            }
+        }
+        EXPECT_LE(megas, 1);
+    }
 }

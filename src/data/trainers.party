@@ -22715,6 +22715,300 @@ Level: 67
 Klinklang
 Level: 68
 
+=== TRAINER_KANTO_ANN ===
+Name: ADA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 62
+
+Wigglytuff
+Level: 63
+
+Togekiss
+Level: 62
+
+=== TRAINER_KANTO_TYLER ===
+Name: TILEN
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Raticate
+Level: 62
+
+Fearow
+Level: 63
+
+Sandslash
+Level: 62
+
+=== TRAINER_KANTO_ARTHUR ===
+Name: ARMANDO
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 63
+
+Persian
+Level: 64
+
+Granbull
+Level: 63
+
+=== TRAINER_KANTO_THOMAS ===
+Name: TOMÁS
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 63
+
+Arcanine
+Level: 64
+
+Stoutland
+Level: 63
+
+=== TRAINER_KANTO_DALE ===
+Name: DANIEL
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 63
+
+Kingler
+Level: 64
+
+Seaking
+Level: 63
+
+=== TRAINER_KANTO_BROOKS ===
+Name: CELIO
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 64
+
+Furfrou
+Level: 65
+
+Kangaskhan
+Level: 64
+
+=== TRAINER_KANTO_LAMAR ===
+Name: LENER
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Tauros
+Level: 64
+
+Lapras
+Level: 65
+
+Ditto
+Level: 64
+
+=== TRAINER_KANTO_DAWN ===
+Name: ARRATE
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Sylveon
+Level: 64
+
+Lopunny
+Level: 65
+
+Clefable
+Level: 64
+
+=== TRAINER_KANTO_BARNY ===
+Name: BELTRÁN
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tentacruel
+Level: 64
+
+Cloyster
+Level: 65
+
+Starmie
+Level: 64
+
+Kingdra
+Level: 65
+
+=== TRAINER_KANTO_PHILLIP ===
+Name: FELIPE
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 64
+
+Tentacruel
+Level: 65
+
+Pelipper
+Level: 64
+
+=== TRAINER_KANTO_HUEY ===
+Name: HUMBERTO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 65
+
+Hariyama
+Level: 66
+
+Sharpedo
+Level: 65
+
+=== TRAINER_KANTO_DYLAN ===
+Name: DAN
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golduck
+Level: 65
+
+Machamp
+Level: 66
+
+Wailord
+Level: 65
+
+=== TRAINER_KANTO_DUNCAN ===
+Name: DATO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tentacruel
+Level: 65
+
+Kingler
+Level: 66
+
+Conkeldurr
+Level: 65
+
+=== TRAINER_KANTO_LEONARD ===
+Name: LEONARDO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 66
+
+Machamp
+Level: 67
+
+Barbaracle
+Level: 66
+
+=== TRAINER_KANTO_TREVOR ===
+Name: TORIBIO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 66
+
+Crawdaunt
+Level: 67
+
+Hitmonchan
+Level: 66
+
+=== TRAINER_KANTO_EDMOND ===
+Name: EDMUNDO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 66
+
+Gyarados
+Level: 67
+
+Toxapex
+Level: 66
+
+Dragalge
+Level: 67
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

@@ -127,6 +127,27 @@
   ],
   "warp_events": [
     {
+      "x": 22,
+      "y": 34,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_SSANNE_EXTERIOR",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 23,
+      "y": 34,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_SSANNE_EXTERIOR",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 24,
+      "y": 34,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_SSANNE_EXTERIOR",
+      "dest_warp_id": "1"
+    },
+    {
       "x": 15,
       "y": 6,
       "elevation": 3,

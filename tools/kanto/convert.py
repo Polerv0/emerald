@@ -87,9 +87,11 @@ def assign_flags(needed):
     reg = flag_registry()
     # Solo flags que flags.h marca como libres (FLAG_UNUSED_0x...), por este orden de zonas.
     # 0x2A0-0x2A7 quedan de reserva para las megapiedras (tools/megapiedras usa 0x264 + índice).
-    libres = {int(v, 16) for v in re.findall(r'#define FLAG_UNUSED_0x([0-9A-F]{3})\s+0x[0-9A-F]+\s*// Unused Flag',
+    libres = {int(v, 16) for v in re.findall(r'#define FLAG_UNUSED_0x([0-9A-F]{3})\s+(?:0x[0-9A-F]+|\(SYSTEM_FLAGS \+ 0x[0-9A-F]+\))\s*// Unused Flag',
                                                open(P('include/constants/flags.h')).read())}
-    orden = list(range(0x4C0, 0x500)) + list(range(0x493, 0x4C0)) + list(range(0x2A8, 0x2BC)) + list(range(0x1DA, 0x1E4))
+    # 0x8E3-0x91E: flags de sistema libres (se guardan igual). 0x91F no: DAILY_FLAGS_START depende de su nombre.
+    orden = list(range(0x4C0, 0x500)) + list(range(0x493, 0x4C0)) + list(range(0x2A8, 0x2BC)) + list(range(0x1DA, 0x1E4)) \
+        + [0x2D9, 0x468, 0x470, 0x472, 0x479] + list(range(0x8E3, 0x91F))
     pool = [f'0x{v:03X}' for v in orden if v in libres]
     used = set(reg.values())
     for n in needed:
@@ -101,8 +103,8 @@ def assign_flags(needed):
     fl = open(P('include/constants/flags.h')).read()
     for n, v in reg.items():
         hexv = v[2:]
-        old = re.compile(r'#define FLAG_UNUSED_0x%s\s+0x%s\s*// Unused Flag' % (hexv, hexv))
-        fl, cnt = old.subn(f'#define {n} 0x{hexv} // Kanto (postgame)', fl)
+        old = re.compile(r'#define FLAG_UNUSED_0x%s(\s+)(0x%s|\(SYSTEM_FLAGS \+ 0x[0-9A-F]+\))(\s*)// Unused Flag' % (hexv, hexv))
+        fl, cnt = old.subn(lambda m: f'#define {n}{m.group(1)}{m.group(2)}{m.group(3)}// Kanto (postgame)', fl)
         if cnt == 0 and not re.search(r'#define %s\s' % n, fl):
             raise SystemExit(f'no encuentro FLAG_UNUSED_0x{hexv} para {n}')
     open(P('include/constants/flags.h'), 'w').write(fl)

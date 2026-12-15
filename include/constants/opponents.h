@@ -1115,6 +1115,22 @@
 #define TRAINER_KANTO_BRAYDON               1100
 #define TRAINER_KANTO_LEWIS                 1101
 #define TRAINER_KANTO_IVAN                  1102
+#define TRAINER_KANTO_ANN                   1103
+#define TRAINER_KANTO_TYLER                 1104
+#define TRAINER_KANTO_ARTHUR                1105
+#define TRAINER_KANTO_THOMAS                1106
+#define TRAINER_KANTO_DALE                  1107
+#define TRAINER_KANTO_BROOKS                1108
+#define TRAINER_KANTO_LAMAR                 1109
+#define TRAINER_KANTO_DAWN                  1110
+#define TRAINER_KANTO_BARNY                 1111
+#define TRAINER_KANTO_PHILLIP               1112
+#define TRAINER_KANTO_HUEY                  1113
+#define TRAINER_KANTO_DYLAN                 1114
+#define TRAINER_KANTO_DUNCAN                1115
+#define TRAINER_KANTO_LEONARD               1116
+#define TRAINER_KANTO_TREVOR                1117
+#define TRAINER_KANTO_EDMOND                1118
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):

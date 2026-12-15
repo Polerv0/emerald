@@ -280,6 +280,12 @@ struct PokeblockFeeder
 #include "constants/items.h"
 #define ITEM_FLAGS_COUNT ((ITEMS_COUNT / 8) + ((ITEMS_COUNT % 8) ? 1 : 0))
 
+struct ItemSlot
+{
+    enum Item itemId;
+    u16 quantity;
+};
+
 struct SaveBlock3
 {
 #if OW_USE_FAKE_RTC
@@ -295,6 +301,8 @@ struct SaveBlock3
     u8 dexNavSearchLevels[NUM_SPECIES];
 #endif
     u8 dexNavChain;
+    u32 bagStorageMagic;                              // BAG_STORAGE_MAGIC cuando ya se migró
+    struct ItemSlot bagItemsExt[BAG_ITEMS_EXT_COUNT]; // bolsillo Objetos ampliado
 #if APRICORN_TREE_COUNT > 0
     u8 apricornTrees[NUM_APRICORN_TREE_BYTES];
 #endif
@@ -709,11 +717,6 @@ struct WarpData
     s16 x, y;
 };
 
-struct ItemSlot
-{
-    enum Item itemId;
-    u16 quantity;
-};
 
 struct Roamer
 {

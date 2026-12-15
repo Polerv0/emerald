@@ -6,8 +6,8 @@
 // Please note that this simple check is not 100% foolproof, but should be able to catch most unintended shifts.
 #define T_SAVEBLOCK1_SIZE 15604 // +36 bytes: flags de entrenador ampliados (POLER y Kanto en el postgame)
 #define T_SAVEBLOCK2_SIZE 3884
-#define T_SAVEBLOCK3_SIZE 4
-#define T_POKEMONSTORAGE_SIZE 34144
+#define T_SAVEBLOCK3_SIZE 1608 // Mochila ampliada: bolsillo Objetos de 400 (MigrateBagStorage)
+#define T_POKEMONSTORAGE_SIZE 35144 // +1000: PC de objetos de 250
 
 TEST("SaveBlock1 is backwards compatible")
 {

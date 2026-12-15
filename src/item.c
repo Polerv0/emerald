@@ -1,5 +1,6 @@
 #include "global.h"
 #include "item.h"
+#include "pokemon_storage_system.h"
 #include "berry.h"
 #include "pokeball.h"
 #include "string_util.h"
@@ -25,8 +26,8 @@
 #define DUMMY_PC_BAG_POCKET                 \
 {                                           \
     .id = POCKET_DUMMY,                     \
-    .capacity = PC_ITEMS_COUNT,             \
-    .itemSlots = gSaveBlock1Ptr->pcItems,   \
+    .capacity = PC_ITEMS_EXT_COUNT,         \
+    .itemSlots = gPokemonStoragePtr->pcItemsExt, \
 }
 
 static bool32 CheckPyramidBagHasItem(enum Item itemId, u16 count);
@@ -151,7 +152,7 @@ void InitializeBagPocket(enum Pocket pocket, enum BagCounts count, struct ItemSl
 
 void SetBagItemsPointers(void)
 {
-    InitializeBagPocket(POCKET_ITEMS, BAG_ITEMS_COUNT, gSaveBlock1Ptr->bag.items);
+    InitializeBagPocket(POCKET_ITEMS, BAG_ITEMS_EXT_COUNT, gSaveBlock3Ptr->bagItemsExt);
     InitializeBagPocket(POCKET_KEY_ITEMS, BAG_KEYITEMS_COUNT, gSaveBlock1Ptr->bag.keyItems);
     InitializeBagPocket(POCKET_POKE_BALLS, BAG_POKEBALLS_COUNT, gSaveBlock1Ptr->bag.pokeBalls);
     InitializeBagPocket(POCKET_TM_HM, BAG_TMHM_COUNT, gSaveBlock1Ptr->bag.TMsHMs);
@@ -512,6 +513,21 @@ void SwapRegisteredBike(void)
         gSaveBlock1Ptr->registeredItem = ITEM_MACH_BIKE;
         break;
     }
+}
+
+// Partidas anteriores a la Mochila ampliada: el bolsillo Objetos y el PC
+// pasan de SaveBlock1 (30 y 50 huecos) a SaveBlock3 y PokemonStorage.
+void MigrateBagStorage(void)
+{
+    if (gSaveBlock3Ptr->bagStorageMagic == BAG_STORAGE_MAGIC)
+        return;
+    memset(gSaveBlock3Ptr->bagItemsExt, 0, sizeof(gSaveBlock3Ptr->bagItemsExt));
+    memcpy(gSaveBlock3Ptr->bagItemsExt, gSaveBlock1Ptr->bag.items, sizeof(gSaveBlock1Ptr->bag.items));
+    memset(gSaveBlock1Ptr->bag.items, 0, sizeof(gSaveBlock1Ptr->bag.items));
+    memset(gPokemonStoragePtr->pcItemsExt, 0, sizeof(gPokemonStoragePtr->pcItemsExt));
+    memcpy(gPokemonStoragePtr->pcItemsExt, gSaveBlock1Ptr->pcItems, sizeof(gSaveBlock1Ptr->pcItems));
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(gSaveBlock1Ptr->pcItems));
+    gSaveBlock3Ptr->bagStorageMagic = BAG_STORAGE_MAGIC;
 }
 
 void CompactItemsInBagPocket(enum Pocket pocketId)

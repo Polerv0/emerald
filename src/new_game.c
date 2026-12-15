@@ -201,6 +201,7 @@ void NewGameInitData(void)
     ResetPokemonStorageSystem();
     DeactivateAllRoamers();
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+    gSaveBlock3Ptr->bagStorageMagic = BAG_STORAGE_MAGIC;
     ClearBag();
     NewGameInitPCItems();
     ClearPokeblocks();

@@ -5093,6 +5093,9 @@ u16 GetBattleBGM(void)
 {
     if (IsExhibitionBattle())
         return MUS_VS_POLER_ADRIAN;
+    if (HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK)
+     && TRAINER_BATTLE_PARAM.opponentA >= TRAINER_POLER_FIRST && TRAINER_BATTLE_PARAM.opponentA <= TRAINER_POLER_LAST)
+        return MUS_VS_POLER;
     if (HasAnyBattleFlags(BATTLE_TYPE_LEGENDARY))
     {
         switch (GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES))

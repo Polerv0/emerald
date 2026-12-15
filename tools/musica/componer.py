@@ -3,7 +3,8 @@
 el build los convierte con mid2agb según sound/songs/midi/midi.cfg.
 
   mus_encounter_poler.mid  Encuentro con POLER (Mi menor, 140 ppm). Voicegroup encounter_cool.
-  mus_encounter_adrian.mid Encuentro con ADRIAN (Re mayor, 124 ppm). Voicegroup encounter_cool.
+  mus_encounter_adrian.mid Encuentro con ADRIAN (Re mayor, 120 ppm, orquestal con coro). Voicegroup adrian_epico.
+  mus_vs_poler.mid         Combate contra POLER en la historia (Mi menor, 176 ppm, rock). Voicegroup poler_combate.
   mus_vs_poler_adrian.mid  Combate final POLER contra ADRIAN (Do menor, 184 ppm). Voicegroup vs_champion.
                            Mezcla el tema de POLER (PSG) y el de ADRIAN (trompa) antes del clímax.
 
@@ -109,8 +110,14 @@ def escribir(nombre, ppm, pistas, bucle_ini, bucle_fin):
             (bucle_ini, b'\xff\x06\x01['), (bucle_fin, b'\xff\x06\x01]')]
     datos = b'MThd' + struct.pack('>IHHH', 6, 1, len(pistas) + 1, DIV) + chunk(meta)
     for p in pistas:
-        # recorta lo que pase del final del bucle
-        datos += chunk([e for e in p.ev if e[0] <= bucle_fin])
+        # recorta en el final del bucle: nada empieza ahí y lo que sigue sonando se corta en él
+        ev = []
+        for t, d in p.ev:
+            if d[0] & 0xF0 == 0x80:
+                ev.append((min(t, bucle_fin), d))
+            elif t < bucle_fin:
+                ev.append((t, d))
+        datos += chunk(ev)
     with open(f'{R}/sound/songs/midi/{nombre}.mid', 'wb') as f:
         f.write(datos)
     print('generado', nombre)
@@ -204,43 +211,205 @@ def poler():
     escribir('mus_encounter_poler', 140, [tromp, psg, arp, bajo, org, bat, hh], 2 * COMPAS, (2 + len(acordes)) * COMPAS)
 
 
-# ---------------------------------------------------------------- 2. ENCUENTRO CON ADRIAN
+# ---------------------------------------------------------------- utilidades de percusión
+
+def golpe(p, t, n, vel, dur=S):
+    p.ev.append((t, bytes([0x90 | p.canal, n, vel])))
+    p.ev.append((t + dur, bytes([0x80 | p.canal, n, 0])))
+
+
+def ritmo(p, compases, patron, relleno=None, cada=4, platos=None, plato=49):
+    """patron / relleno: {nota: cadena de 16 pasos}; 'X' fuerte, 'x' normal, 'o' suave, '.' nada.
+    El relleno sustituye al patrón en el último compás de cada grupo de `cada`.
+    `platos`: cada cuántos compases suena el plato en el primer tiempo."""
+    fuerza = {'X': 120, 'x': 100, 'o': 70}
+    for b in range(compases):
+        pat = relleno if (relleno and b % cada == cada - 1) else patron
+        if platos and b % platos == 0:
+            golpe(p, p.t, plato, 120, 8 * S)
+        for n, cad in pat.items():
+            for k, c in enumerate(cad):
+                if c in fuerza:
+                    golpe(p, p.t + k * S, n, fuerza[c])
+        p.t += COMPAS
+
+
+def redoble_timbal(p, n, compases, vel0=50, vel1=120):
+    pasos = compases * 16
+    for k in range(pasos):
+        p.tocar(n, S, int(vel0 + (vel1 - vel0) * k / pasos), 0.95)
+
+
+def ostinato(p, acordes, octava=4, vel=84, figura=(0, 7, 12, 7)):
+    """Cuerdas en semicorcheas: raíz, quinta, octava... (motor épico)."""
+    for a in acordes:
+        r, iv = acorde(a)
+        r += 12 * (octava - 3)
+        for k in range(16):
+            f = figura[k % len(figura)]
+            p.tocar(r + (iv[1] if f == 'T' else f), S, vel if k % 4 else vel + 16, 0.85)
+
+
+def acordes_largos(p, acordes, octava=4, vel=80, voces=3, dur=COMPAS):
+    for a in acordes:
+        r, iv = acorde(a)
+        r += 12 * (octava - 3)
+        p.acorde([r + i for i in iv[:voces]], dur, vel)
+
+
+def power_chords(p, acordes, vel=104, patron='XxxXxxXx'):
+    """Guitarra rítmica: quinta de potencia (raíz, quinta, octava) en corcheas con acentos."""
+    for a in acordes:
+        r, _ = acorde(a)
+        r -= 12
+        if r < 40:
+            r += 12
+        for c in patron:
+            v = vel if c == 'X' else vel - 30
+            p.acorde([r, r + 7, r + 12], 2 * S, v, 0.6 if c != 'X' else 0.9)
+
+
+# ---------------------------------------------------------------- 2. ENCUENTRO CON ADRIAN (épico)
 
 def adrian():
-    intro_acordes = ['D', 'A']
-    a_acordes = ['D', 'G', 'D', 'A', 'Em', 'Bm', 'A', 'A7']
-    b_acordes = ['G', 'Em', 'D', 'D', 'G', 'Em', 'A', 'D']
-    acordes = a_acordes + b_acordes
+    """Re mayor, 120 ppm, orquesta completa: coro, taikos, timbales, metales y cuerdas en ostinato.
+    Usa bVI y bVII (Si bemol y Do) para la subida heroica hacia Re."""
+    intro = ['D', 'D', 'Bb', 'C']
+    A = ['D', 'Bb', 'C', 'D', 'G', 'Bm', 'Bb', 'A']
+    B = ['G', 'A', 'F#m', 'Bm', 'G', 'A', 'Bb', 'C']
+    bucle = A + B
+    total = len(intro) + len(bucle)
 
-    tromp = Pista(0, 56, 108, 64)
-    tromp.melodia('A4/2 D5/2 F#5/2 A5/10 | G5/4 F#5/4 E5/8')
-    tromp.melodia('D5/4 F#5/2 A5/6 F#5/4 | G5/4 B5/2 D6/6 B5/4 | A5/3 G5/3 F#5/2 E5/4 F#5/4 | A5/12 r/4 | '
-                  'B5/4 A5/2 G5/6 E5/4 | F#5/4 E5/2 D5/6 B4/4 | C#5/4 E5/4 A5/4 G5/4 | F#5/8 E5/8')
-    tromp.melodia('D6/6 C#6/2 B5/4 A5/4 | B5/6 A5/2 G5/8 | A5/6 G5/2 F#5/4 E5/4 | F#5/12 r/4 | '
-                  'G5/4 A5/4 B5/4 D6/4 | E6/6 D6/2 C#6/4 B5/4 | A5/4 B5/4 C#6/4 E6/4 | D6/12 r/4')
+    # trompetas: fanfarria y, en B, el tema una octava arriba
+    tromp = Pista(0, 56, 118, 58)
+    tromp.silencio(2 * COMPAS)
+    tromp.melodia('D5/2 D5/1 D5/1 D5/4 A4/4 D5/4 | F5/4 G5/4 A5/2 G5/2 F5/2 E5/2', legato=0.85)
+    tromp.silencio(8 * COMPAS)
+    tromp.melodia('D6/6 B5/2 G5/8 | E6/6 C#6/2 A5/8 | F#6/4 E6/4 C#6/4 A5/4 | D6/8 F#6/8 | '
+                  'G6/6 F#6/2 E6/4 D6/4 | E6/6 D6/2 C#6/4 A5/4 | D6/6 F6/2 Bb6/8 | C6/4 E6/4 G6/8')
 
-    eco = Pista(1, 80, 60, 30)               # la melodía en PSG, una octava abajo y con retraso de corchea
-    eco.silencio(2 * COMPAS + 2 * S)
-    eco.melodia('D5/4 F#5/2 A5/6 F#5/4 | G5/4 B5/2 D6/6 B5/4 | A5/3 G5/3 F#5/2 E5/4 F#5/4 | A5/12 r/4 | '
-                'B5/4 A5/2 G5/6 E5/4 | F#5/4 E5/2 D5/6 B4/4 | C#5/4 E5/4 A5/4 G5/4 | F#5/8 E5/6', vel=60, transp=-12)
-    arpegio(eco, b_acordes, octava=4, vel=45, paso=2 * S, orden=(0, 1, 2, 3))
+    # trompas: el tema de ADRIAN en A, contracanto en B
+    trompa = Pista(1, 60, 120, 76)
+    trompa.silencio(2 * COMPAS)
+    trompa.melodia('D4/2 D4/1 D4/1 D4/4 A3/4 D4/4 | D4/4 E4/4 F4/2 E4/2 D4/2 C4/2', legato=0.85)
+    trompa.melodia('D5/4 F#5/2 A5/10 | Bb5/4 A5/2 F5/6 D5/4 | E5/4 G5/2 C6/6 G5/4 | A5/8 F#5/4 A5/4 | '
+                   'B5/4 D6/2 G6/6 D6/4 | F#6/6 E6/2 D6/4 B5/4 | D6/4 C6/2 Bb5/6 F5/4 | E5/2 F#5/2 G5/2 A5/2 C#6/8',
+                   transp=-12)
+    trompa.melodia('B4/8 D5/8 | C#5/8 E5/8 | C#5/8 A4/8 | B4/8 D5/8 | B4/8 D5/8 | C#5/8 E5/8 | D5/8 F5/8 | E5/8 G5/8')
 
-    arp = Pista(2, 81, 60, 98)
-    arp.silencio(2 * COMPAS)
-    arpegio(arp, acordes, octava=5, vel=45, orden=(0, 1, 2, 3, 2, 1))
+    # coro: acordes largos en todo el bucle, entra creciendo en la intro
+    coro = Pista(2, 52, 96, 40)
+    coro.silencio(2 * COMPAS)
+    acordes_largos(coro, intro[2:] + bucle, octava=4, vel=86)
 
-    bajo = Pista(3, 36, 118, 64)
-    bajo_octavas(bajo, intro_acordes + acordes, patron='RR5ROR53')
+    # cuerdas: ostinato en semicorcheas
+    cuerdas = Pista(3, 48, 100, 92)
+    for _k in range(2):
+        cuerdas.acorde([nota('D4'), nota('A4')], COMPAS, 70)
+    ostinato(cuerdas, intro[2:], octava=4, vel=80)
+    ostinato(cuerdas, A, octava=4, vel=80, figura=(0, 7, 12, 7, 'T', 7, 12, 7))
+    ostinato(cuerdas, B, octava=5, vel=78, figura=(0, 'T', 7, 12))
 
-    org = Pista(4, 17, 78, 64)
-    pad(org, intro_acordes + acordes, octava=4, vel=64)
+    bajo = Pista(4, 33, 122, 64)
+    for _k in range(2):
+        bajo.tocar(nota('D2'), COMPAS, 110)
+    for a in intro[2:] + bucle:
+        r, _ = acorde(a)
+        r -= 12
+        for k, d in enumerate((6, 2, 4, 4)):
+            bajo.tocar(r + (12 if k == 2 else 0), d * S, 112, 0.8)
 
-    bat = Pista(5, 0, 104, 64)
-    bateria(bat, 2 + len(acordes))
-    hh = Pista(6, 127, 70, 76)
-    charles(hh, 2 + len(acordes), vel=60)
+    timbal = Pista(5, 47, 116, 64)
+    redoble_timbal(timbal, nota('D3'), 2)
+    for a in intro[2:] + bucle:
+        r, _ = acorde(a)
+        n = 48 + (r - 48) % 12
+        if n > 55:
+            n -= 12
+        timbal.tocar(n, 4 * S, 118)
+        timbal.silencio(4 * S)
+        timbal.tocar(n, 2 * S, 96)
+        timbal.tocar(n, 2 * S, 110)
+        timbal.silencio(4 * S)
 
-    escribir('mus_encounter_adrian', 124, [tromp, eco, arp, bajo, org, bat, hh], 2 * COMPAS, (2 + len(acordes)) * COMPAS)
+    # percusión: taikos (36), caja orquestal (40), platos (49, 57) y plato al revés (60) en la intro
+    perc = Pista(6, 0, 118, 64)
+    golpe(perc, 0, 60, 120, 2 * COMPAS)
+    perc.silencio(2 * COMPAS)
+    patron = {36: 'X.....x.X.......', 40: '....x.......x..o', 50: '..........o.....'}
+    relleno = {36: 'X.....x.X.......', 40: '....x...xoxoXxXx', 50: '..o.o...........'}
+    ritmo(perc, 2 + len(bucle), patron, relleno, cada=4, platos=4)
+
+    # PSG: arpegio brillante por encima (solo en B)
+    psg = Pista(7, 80, 50, 30)
+    psg.silencio(4 * COMPAS + 8 * COMPAS)
+    arpegio(psg, B, octava=5, vel=60, orden=(0, 1, 2, 3))
+
+    escribir('mus_encounter_adrian', 120, [tromp, trompa, coro, cuerdas, bajo, timbal, perc, psg],
+             4 * COMPAS, total * COMPAS)
+
+
+# ---------------------------------------------------------------- 4. COMBATE CONTRA POLER (rock)
+
+def vs_poler():
+    """Mi menor, 176 ppm. Guitarras distorsionadas, bajo sintetizado y batería de rock.
+    El tema del encuentro de POLER pasa a la guitarra solista; en B lo responde la trompeta."""
+    intro = ['Em', 'Em', 'C', 'B']
+    A = ['Em', 'C', 'D', 'B', 'Em', 'C', 'Am', 'B7']
+    B = ['C', 'D', 'Bm', 'Em', 'C', 'D', 'B', 'B7']
+    C = ['Am', 'Em', 'C', 'D', 'Am', 'Em', 'C', 'B']
+    bucle = A + B + C
+    total = len(intro) + len(bucle)
+
+    solista = Pista(0, 30, 112, 70)
+    solista.silencio(2 * COMPAS)
+    solista.melodia('E5/2 E5/2 G5/2 E5/2 A5/2 G5/2 E5/2 D5/2 | E5/2 G5/2 B5/2 G5/2 C6/2 B5/2 G5/2 E5/2 | '
+                    'G5/4 E5/4 C5/4 E5/4 | F#5/4 D#5/4 B4/8', legato=0.85)
+    solista.melodia('E5/3 G5/3 B5/2 A5/4 G5/4 | F#5/3 G5/3 A5/2 B5/8 | E5/3 G5/3 B5/2 D6/4 C6/4 | B5/6 A5/2 G5/4 F#5/4 | '
+                    'E5/3 G5/3 B5/2 E6/4 D6/4 | C6/3 B5/3 A5/2 G5/4 E5/4 | C6/3 B5/3 A5/2 E5/4 A5/4 | B5/12 r/4')
+    solista.silencio(8 * COMPAS)
+    solista.melodia('A5/2 C6/2 E6/2 C6/2 B5/2 A5/2 G5/2 E5/2 | G5/2 B5/2 E6/2 B5/2 G5/2 E5/2 B4/2 E5/2 | '
+                    'C6/2 E6/2 G6/2 E6/2 C6/2 G5/2 E5/2 G5/2 | D6/2 F#6/2 A6/2 F#6/2 D6/2 A5/2 F#5/2 A5/2 | '
+                    'E6/6 C6/2 A5/8 | G5/6 B5/2 E6/8 | G6/4 F#6/4 E6/4 C6/4 | B5/8 D#6/8', legato=0.85)
+
+    ritmica = Pista(1, 31, 100, 40)
+    power_chords(ritmica, intro[:2], patron='XxxxXxxx')
+    power_chords(ritmica, intro[2:] + bucle)
+
+    tromp = Pista(2, 56, 112, 84)
+    tromp.silencio(4 * COMPAS + 8 * COMPAS)
+    tromp.melodia('C6/6 B5/2 G5/8 | D6/6 C6/2 A5/8 | F#6/6 D6/2 B5/8 | G6/12 r/4 | '
+                  'E6/6 D6/2 C6/8 | F#6/6 E6/2 D6/8 | D#6/4 F#6/4 B6/8 | A6/4 F#6/4 D#6/8')
+    tromp.melodia('A5/16 | B5/16 | C6/16 | D6/16 | E6/8 C6/8 | B5/8 G5/8 | E6/16 | D#6/16', vel=90)
+
+    cuerdas = Pista(3, 48, 80, 100)
+    cuerdas.silencio(4 * COMPAS)
+    acordes_largos(cuerdas, A, octava=4, vel=72)
+    ostinato(cuerdas, B, octava=4, vel=70, figura=(0, 7, 12, 7))
+    acordes_largos(cuerdas, C, octava=4, vel=78)
+
+    bajo = Pista(4, 38, 124, 64)
+    for a in intro + bucle:
+        r, _ = acorde(a)
+        r -= 12
+        for k in range(8):
+            bajo.tocar(r + (12 if k in (3, 7) else 0), 2 * S, 116, 0.7)
+
+    psg = Pista(5, 82, 52, 24)
+    psg.silencio(4 * COMPAS)
+    arpegio(psg, A, octava=5, vel=55, orden=(0, 1, 2, 3, 2, 1, 0, 1))
+    psg.silencio(8 * COMPAS)
+    arpegio(psg, C, octava=5, vel=55, orden=(0, 2, 1, 3))
+
+    bat = Pista(6, 0, 116, 64)
+    golpe(bat, 0, 57, 120, 8 * S)
+    rock = {36: 'X.....x.X.x.....', 38: '....X.......X...', 42: 'o.o.o.o.o.o.o.o.'}
+    relleno = {36: 'X.....x.X.......', 38: '....X...xxXxXXXX', 42: 'o.o.o.o.........'}
+    intro_pat = {36: 'X...X...X...X...', 42: 'o.o.o.o.o.o.o.o.'}
+    ritmo(bat, 2, intro_pat, {36: 'X...X...X...X...', 38: '........xxXxXXXX'}, cada=2)
+    ritmo(bat, 2 + len(bucle), rock, relleno, cada=4, platos=4, plato=57)
+
+    escribir('mus_vs_poler', 176, [solista, ritmica, tromp, cuerdas, bajo, psg, bat], 4 * COMPAS, total * COMPAS)
 
 
 # ---------------------------------------------------------------- 3. COMBATE FINAL POLER CONTRA ADRIAN
@@ -333,3 +502,4 @@ if __name__ == '__main__':
     poler()
     adrian()
     final()
+    vs_poler()

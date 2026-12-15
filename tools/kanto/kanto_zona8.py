@@ -27,8 +27,41 @@ def e4_room(room, trainer, flag, intro, defeat, post, lance=False):
 
 {m}_OnLoad:
 	call_if_set {flag}, {open_load}
+''' + ('' if lance else f'''	call_if_eq VAR_TEMP_1, 1, {m}_CloseEntry
+''') + f'''	end
+''' + ('' if lance else f'''
+{m}_OnWarp:
+	map_script_2 VAR_TEMP_1, 0, {m}_TurnNorth
+	.2byte 0
+
+{m}_TurnNorth:
+	turnobject LOCALID_PLAYER, DIR_NORTH
 	end
 
+{m}_OnFrame:
+	map_script_2 VAR_TEMP_1, 0, {m}_EnterRoom
+	.2byte 0
+
+{m}_EnterRoom:
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp5
+	waitmovement 0
+	setvar VAR_TEMP_1, 1
+	playse SE_UNLOCK
+	call {m}_CloseEntry
+	special DrawWholeMapView
+	releaseall
+	end
+
+{m}_CloseEntry:
+	setmetatile 5, 11, METATILE_PokemonLeague_Entry_TopLeft_Closed, 1
+	setmetatile 6, 11, METATILE_PokemonLeague_Entry_TopMid_Closed, 1
+	setmetatile 7, 11, METATILE_PokemonLeague_Entry_TopRight_Closed, 1
+	setmetatile 5, 12, METATILE_PokemonLeague_Entry_BottomLeft_Closed, 1
+	setmetatile 6, 12, METATILE_PokemonLeague_Entry_BottomMid_Closed, 1
+	setmetatile 7, 12, METATILE_PokemonLeague_Entry_BottomRight_Closed, 1
+	return
+''') + f'''
 {p}::
 	lock
 	faceplayer
@@ -48,7 +81,8 @@ def e4_room(room, trainer, flag, intro, defeat, post, lance=False):
 '''
     return m, dict(
         src=f'PokemonLeague_{room}_Frlg',
-        map_scripts=f'\tmap_script MAP_SCRIPT_ON_LOAD, {m}_OnLoad\n',
+        map_scripts=f'\tmap_script MAP_SCRIPT_ON_LOAD, {m}_OnLoad\n' + ('' if lance else
+            f'\tmap_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, {m}_OnWarp\n\tmap_script MAP_SCRIPT_ON_FRAME_TABLE, {m}_OnFrame\n'),
         objects={0: ('script', p)},
         extra_scripts=scripts,
         texts={f'{m}_Text_Intro': intro, f'{m}_Text_Defeat': defeat, f'{m}_Text_Post': post},

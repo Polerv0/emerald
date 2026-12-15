@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Crea los sprites de POLER (combate y mapa), segundo diseño:
-gorra negra con visera roja y logo amarillo, cazadora bomber roja sobre
+pelo negro, cazadora bomber roja sobre
 camiseta negra, PANTALONES CARGO NEGROS con bolsillos laterales, cadena de
 cartera plateada y zapatillas rojas de suela blanca.
 
   combate: a partir del Pokémon Ranger (pose con gorra y chaqueta).
-  mapa:    a partir del Entrenador Guay; el pelo se convierte en gorra.
+  mapa:    a partir del Entrenador Guay.
 
 Uso: python3 tools/poler/sprites.py [carpeta_salida]  (desde la raíz del repo;
 sin carpeta escribe directamente en graphics/)."""
@@ -37,15 +37,43 @@ def setc(i, rgb): pal[i*3:i*3+3] = list(rgb)
 for y in range(H):
     for x in range(W):
         c = src[y][x]
-        if y <= 15 and 26 <= x <= 46:                 # gorra: copa negra, visera roja
-            if y <= 13 and c in (0xB, 0xC, 0xD):
-                p[x, y] = {0xB: 6, 0xC: 7, 0xD: 8}[c]
+        if y <= 15 and 26 <= x <= 46:                 # sin gorra: pelo negro con flequillo
+            if c in (0xB, 0xC, 0xD):
+                p[x, y] = {0xB: 7, 0xC: 8, 0xD: 8}[c] if y >= 14 else {0xB: 6, 0xC: 7, 0xD: 8}[c]
+            elif c == 0xA:
+                p[x, y] = 7
         elif 16 <= y <= 19 and c == 0xD:              # cejas
             p[x, y] = 0xF
         elif y >= 52 and c in (3, 4, 5):              # zapatillas rojas
             p[x, y] = {3: 0xB, 4: 0xC, 5: 0xD}[c]
         elif 33 <= y <= 51 and x >= 38 and c in (1, 3):   # la cuerda pasa a ser una cadena
             p[x, y] = 9 if c == 1 else 6
+
+# pelo negro de puntas, dibujado encima de donde estaba la gorra del Ranger
+# (O contorno, D oscuro, M medio, L brillo, S piel, s piel en sombra, B cejas)
+for y in range(3, 16):
+    for x in range(23, 43):
+        if src[y][x] in (0xA, 0xB, 0xC, 0xD) or (y <= 13 and src[y][x] == 0xF):
+            p[x, y] = 0
+PELO = {   # columna 0 = x 24
+    3:  "........O...O.......",
+    4:  ".....O.OLO.OLO.O....",
+    5:  "....OLOLMMOLMMOLO...",
+    6:  "...OLMMLMMMMMMMMMO..",
+    7:  "..OLMMMLMMMMMMMMMMO.",
+    8:  "..OMMMLMMMMMMMMMDDO.",
+    9:  ".OLMMLMMMMMMMMMMDDO.",
+    10: ".OMMMMMMMMMMMMMMDDDO",
+    11: ".OMMDMMMDMMMMMMDDDDO",
+    12: "..OMDMDMMDMMMMMDDDDO",
+    13: "..ODMSDMSDMMSDMDDDDO",
+    14: "..ODSSSMSSSSSSDDDDDO",
+    15: "..ODSBBBSSSBBBDDMO..",
+}
+for y, fila in PELO.items():
+    for col, ch in enumerate(fila):
+        if ch != '.':
+            p[24 + col, y] = {'O': 0xF, 'D': 8, 'M': 7, 'L': 6, 'S': 2, 's': 3, 'B': 0xF}[ch]
 
 # bolsillos cargo en el lateral de cada pierna
 for x in range(23, 28): p[x, 44] = 8; p[x, 48] = 8
@@ -81,41 +109,8 @@ for f in range(w // 16):
                     q[x, y] = {10: 5, 11: 6, 12: 7, 13: 5}.get(c, c)
             if c == 0xE:
                 q[x, y] = 5                            # E queda libre para el logo
-    filas = [y for y in range(h) for x in range(x0, x0 + 16) if q[x, y] in PELO]
-    if not filas:
-        continue
-    top = min(filas)
-    visera = top + 6
-    d = DIR.get(f, 'ab')
-    def pelo(x, y): return x0 <= x < x0 + 16 and 0 <= y < h and q[x, y] in PELO
-    copia = {(x, y): q[x, y] for y in range(top, visera) for x in range(x0, x0 + 16)}
-    for (x, y), c in copia.items():
-        if c not in PELO:
-            continue
-        borde = any(not (x0 <= x + dx < x0 + 16) or copia.get((x + dx, y + dy), 0) in (0, 0xF)
-                    for dx, dy in ((1, 0), (-1, 0), (0, -1)))
-        if borde:
-            q[x, y] = 0xA
-        elif y <= top + 2 and x - x0 <= 7:
-            q[x, y] = 8                                 # brillo de la copa
-        else:
-            q[x, y] = 9
-    xs = [x for x in range(x0, x0 + 16) if pelo(x, visera)]
-    if xs:
-        for x in xs:
-            q[x, visera] = 0xC if d != 'ar' else 0xD
-        if d == 'ab':
-            q[min(xs), visera] = 0xD; q[max(xs), visera] = 0xD
-            q[x0 + 7, top + 3] = 0xE; q[x0 + 8, top + 3] = 0xE   # logo
-        elif d == 'iz':
-            for x in (min(xs) - 1, min(xs) - 2):
-                if x >= x0:
-                    q[x, visera] = 0xD if x == min(xs) - 2 else 0xC
-            q[x0 + 5, top + 3] = 0xE
-        else:
-            q[x0 + 7, visera] = 0xB; q[x0 + 8, visera] = 0xB      # cierre de la gorra
 
-seto(8, (100, 100, 118)); seto(9, (56, 56, 70)); seto(10, (22, 22, 30))   # gorra / pelo
+seto(8, (90, 90, 110)); seto(9, (41, 41, 54)); seto(10, (16, 16, 24))     # pelo negro
 seto(11, ROJO[0]); seto(12, ROJO[1]); seto(13, ROJO[2])                    # cazadora
 seto(5, CARGO[2]); seto(6, CARGO[0]); seto(7, CARGO[1])                    # cargo
 seto(14, AMARILLO)

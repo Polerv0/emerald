@@ -278,7 +278,7 @@ Leg_Text_PistaLugia:
 	.string "En la CUEVA ABISMAL, en la sala donde\n"
 	.string "dormía KYOGRE, ahora descansa el\l"
 	.string "guardián de los mares: LUGIA.\l"
-	.string "Necesitarás BUCEO y SURF.$"
+	.string "Necesitarás BUCEO para llegar.$"
 
 Leg_Text_PistaHoOh:
 	.string "Unos excursionistas vieron un pájaro\n"

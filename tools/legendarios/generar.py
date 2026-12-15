@@ -21,7 +21,7 @@ NIVEL = 70
 
 # (especie, mapa, x, y, kanto?)  El orden fija el bit en VAR_LEGENDARIOS_CAPTURADOS: no reordenar.
 LEGENDARIOS = [
-    ('LUGIA',     'SeafloorCavern_Room9',      17, 38, False),
+    ('LUGIA',     'SeafloorCavern_Room9',      22, 42, False),  # en tierra: la poza de Kyogre no se alcanza
     ('HO_OH',     'MtChimney',                 30,  9, False),
     ('GIRATINA',  'MtPyre_6F',                 11,  2, False),
     ('YVELTAL',   'MtPyre_Summit',             35,  5, False),
@@ -38,7 +38,7 @@ PRIMER_FLAG = 0x3F
 
 # Pistas de la INVESTIGADOR del Centro POKéMON de CIUDAD COLOSALIA (mismo orden que LEGENDARIOS)
 PISTAS = {
-    'LUGIA': 'En la CUEVA ABISMAL, en la sala donde dormía KYOGRE, ahora descansa el guardián de los mares: LUGIA. Necesitarás BUCEO y SURF.',
+    'LUGIA': 'En la CUEVA ABISMAL, en la sala donde dormía KYOGRE, ahora descansa el guardián de los mares: LUGIA. Necesitarás BUCEO para llegar.',
     'HO_OH': 'Unos excursionistas vieron un pájaro de siete colores posado en la cima del MONTE CENIZO. Dicen que es HO-OH.',
     'GIRATINA': 'En el último piso del interior del MONTE PÍRICO hay una sombra que no pertenece a este mundo. Es GIRATINA.',
     'YVELTAL': 'Sobre la cumbre del MONTE PÍRICO, al este de las tumbas, vuela en círculos un POKéMON oscuro: YVELTAL.',

@@ -23,6 +23,8 @@ TMP = os.environ.get('TMPDIR_SAVES', '/tmp/claude-0/s/074333293198/scratchpad/sa
 
 sys.path.insert(0, os.path.join(R, 'tools', 'megapiedras'))
 from placement import MEGA_STONES, Z_CRYSTALS  # noqa: E402
+sys.path.insert(0, os.path.join(R, 'tools', 'saves'))
+import competitivo  # noqa: E402
 MEGA_Z_FLAG0 = 0x264
 MEGA_Z = list(MEGA_STONES.items()) + list(Z_CRYSTALS.items())
 
@@ -373,6 +375,95 @@ def dar_equipo(eq):
     return c
 
 
+def preludio_completo():
+    """Tablas y función C que dejan la partida "completa": todos los objetos útiles,
+    el equipo roto en el equipo y las 14 cajas llenas de sets competitivos. El equipo
+    de la historia (con las MO) se guarda al final de la caja 14 ("CAMPO")."""
+    def fila(s):
+        sp, it, nat, hab, movs, ev = s
+        evs = competitivo.EVS[ev]
+        m = ', '.join(f'MOVE_{x}' for x in (movs + ['NONE'] * 4)[:4])
+        return (f'    {{SPECIES_{sp}, ITEM_{it}, NATURE_{nat}, {hab}, {{{m}}}, '
+                f'{{{", ".join(map(str, evs))}}}}},')
+    equipo = [s + (competitivo.EVS_EQUIPO[i],) for i, s in enumerate(competitivo.EQUIPO_ROTO)]
+    cajas = competitivo.cajas()
+    objs = competitivo.objetos()
+    return f'''
+#include "pokedex.h"
+#include "string_util.h"
+struct SetGuardado {{ u16 sp, it; u8 nat, hab; u16 mv[4]; u8 ev[6]; }};
+static const struct SetGuardado sEquipoRoto[] = {{
+{chr(10).join(fila(s) for s in equipo)}
+}};
+static const struct SetGuardado sCajas[] = {{
+{chr(10).join(fila(s) for s in cajas)}
+}};
+static const u16 sObjetos[][3] = {{
+{chr(10).join(f'    {{{o}, {q}, {int(pc)}}},' for o, q, pc in objs)}
+}};
+static const u8 sNombreCaja[] = _("EQUIPO ");
+static const u8 sNombreCaja2[] = _("EQUIPO");
+static const u8 sNombreCampo[] = _("CAMPO");
+
+static void CrearSet(struct Pokemon *mon, const struct SetGuardado *s)
+{{
+    struct PokemonTemplate t = {{0}};
+    u32 i;
+    t.species = s->sp; t.level = 100; t.heldItem = s->it; t.nature = s->nat;
+    t.abilityNum = s->hab; t.doNotUseDefaultAbility = TRUE;
+    t.gender = MON_GENDER_RANDOM; t.origin = GIFTMON_ORIGIN;
+    for (i = 0; i < NUM_STATS; i++) {{ t.ivs[i] = MAX_PER_STAT_IVS; t.evs[i] = s->ev[i]; }}
+    for (i = 0; i < MAX_MON_MOVES; i++) t.moves[i] = s->mv[i];
+    CreateMonFromTemplate(mon, &t);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(s->sp), FLAG_SET_SEEN);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(s->sp), FLAG_SET_CAUGHT);
+}}
+
+static void Saves_LlenarTodo(void)
+{{
+    static struct BoxPokemon guardados[12];
+    struct Pokemon mon;
+    u32 n = 0, i, b, s, k = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sObjetos); i++)
+    {{
+        u16 it = sObjetos[i][0], q = sObjetos[i][1], ya;
+        if (sObjetos[i][2]) {{ AddPCItem(it, q); continue; }}
+        ya = CountTotalItemQuantityInBag(it);
+        if (ya >= q) continue;
+        if (!AddBagItem(it, q - ya)) AddPCItem(it, q - ya);
+    }}
+    for (i = 0; i < gPlayerPartyCount && n < ARRAY_COUNT(guardados); i++)
+        guardados[n++] = gPlayerParty[i].box;
+    for (i = 0; i < IN_BOX_COUNT && n < ARRAY_COUNT(guardados); i++)
+        if (GetBoxMonData(&gPokemonStoragePtr->boxes[0][i], MON_DATA_SPECIES))
+            guardados[n++] = gPokemonStoragePtr->boxes[0][i];
+    ZeroPlayerPartyMons();
+    for (b = 0; b < TOTAL_BOXES_COUNT; b++)
+    {{
+        u8 *nombre = gPokemonStoragePtr->boxNames[b];
+        if (b == TOTAL_BOXES_COUNT - 1 && n)
+            StringCopy(nombre, sNombreCampo);
+        else
+            ConvertIntToDecimalStringN(StringCopy(nombre, b < 9 ? sNombreCaja : sNombreCaja2), b + 1, STR_CONV_MODE_LEFT_ALIGN, 2);
+        for (s = 0; s < IN_BOX_COUNT; s++)
+        {{
+            if (b == TOTAL_BOXES_COUNT - 1 && s >= IN_BOX_COUNT - n)
+                gPokemonStoragePtr->boxes[b][s] = guardados[s - (IN_BOX_COUNT - n)];
+            else if (k < ARRAY_COUNT(sCajas))
+            {{
+                CrearSet(&mon, &sCajas[k++]);
+                gPokemonStoragePtr->boxes[b][s] = mon.box;
+            }}
+        }}
+    }}
+    for (i = 0; i < ARRAY_COUNT(sEquipoRoto); i++)
+        CrearSet(&gPlayerParty[i], &sEquipoRoto[i]);
+    gPlayerPartyCount = ARRAY_COUNT(sEquipoRoto);
+}}
+'''
+
+
 def construir(n, salida_gba):
     carpeta, mapa, x, y, cura, dinero = DESTINOS[n - 1]
     mm_p, ng_p = f'{R}/src/main_menu.c', f'{R}/src/new_game.c'
@@ -386,6 +477,7 @@ def construir(n, salida_gba):
         FlagSet(FLAG_SYS_POKEMON_GET); FlagSet(FLAG_SYS_POKEDEX_GET); FlagSet(FLAG_SYS_B_DASH);
         {'FlagSet(FLAG_SYS_POKENAV_GET); FlagSet(FLAG_RECEIVED_POKENAV);' if n >= 2 else ''}
         {cuerpo}
+        Saves_LlenarTodo();
         SetMoney(&gSaveBlock1Ptr->money, {dinero});
         SetLastHealLocationWarp({cura});
         gSaveBlock2Ptr->playerGender = MALE;
@@ -403,6 +495,7 @@ def construir(n, salida_gba):
                           'gSaveBlock2Ptr->playerName[5] = EOS;', 1)
         ng2 = ng2.replace('#include "global.h"\n', '#include "global.h"\n#include "script_pokemon_util.h"\n'
                           '#include "constants/heal_locations.h"\n#include "constants/opponents.h"\n#include "move.h"\n#include "legendarios.h"\n', 1)
+        ng2 = ng2.replace('void NewGameInitData(void)', preludio_completo() + '\nvoid NewGameInitData(void)', 1)
         assert mapa in ng2 and 'ScriptGiveMon' in ng2 and '0xBC' in ng2
         open(ng_p, 'w').write(ng2)
         log = f'{TMP}/build_{n}.log'

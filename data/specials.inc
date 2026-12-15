@@ -63,6 +63,7 @@ gSpecials::
 	def_special Exhibicion_Restaurar
 	def_special Legendarios_AntesDelCombate
 	def_special Legendarios_DespuesDelCombate
+	def_special Legendarios_BuscarPista
 	def_special ChoosePartyForBattle, waitstate=1
 	def_special Script_ShowLinkTrainerCard, waitstate=1
 	def_special ObjectEventInteractionGetBerryTreeData

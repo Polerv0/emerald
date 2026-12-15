@@ -3,6 +3,7 @@
 #include "battle.h"
 #include "event_data.h"
 #include "legendarios.h"
+#include "string_util.h"
 #include "constants/battle.h"
 #include "constants/flags.h"
 #include "constants/vars.h"
@@ -43,4 +44,36 @@ void Legendarios_TrasLaLiga(void)
         if (!(capturados & (1 << i)))
             FlagClear(sLegendariosFlags[i]);
     }
+}
+
+// INVESTIGADOR de Ciudad Colosalia. VAR_RESULT: legendario sin capturar del que dar pista, mejor uno que esté
+// en su sitio (0xFFFF si no queda ninguno). VAR_0x8005: TRUE si ahora mismo no está (lo debilitaste).
+// STR_VAR_1: cuántos quedan por capturar.
+void Legendarios_BuscarPista(void)
+{
+    u32 capturados = VarGet(VAR_LEGENDARIOS_CAPTURADOS);
+    u32 quedan = 0, ausente = 0xFFFF;
+    gSpecialVar_Result = 0xFFFF;
+    gSpecialVar_0x8005 = FALSE;
+    for (u32 i = 0; i < ARRAY_COUNT(sLegendariosFlags); i++)
+    {
+        if (capturados & (1 << i))
+            continue;
+        quedan++;
+        if (FlagGet(sLegendariosFlags[i]))
+        {
+            if (ausente == 0xFFFF)
+                ausente = i;
+        }
+        else if (gSpecialVar_Result == 0xFFFF)
+        {
+            gSpecialVar_Result = i;
+        }
+    }
+    if (gSpecialVar_Result == 0xFFFF && ausente != 0xFFFF)
+    {
+        gSpecialVar_Result = ausente;
+        gSpecialVar_0x8005 = TRUE;
+    }
+    ConvertIntToDecimalStringN(gStringVar1, quedan, STR_CONV_MODE_LEFT_ALIGN, 2);
 }

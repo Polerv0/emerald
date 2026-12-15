@@ -36,6 +36,33 @@ LEGENDARIOS = [
 ]
 PRIMER_FLAG = 0x3F
 
+# Pistas de la INVESTIGADOR del Centro POKéMON de CIUDAD COLOSALIA (mismo orden que LEGENDARIOS)
+PISTAS = {
+    'LUGIA': 'En la CUEVA ABISMAL, en la sala donde dormía KYOGRE, ahora descansa el guardián de los mares: LUGIA. Necesitarás BUCEO y SURF.',
+    'HO_OH': 'Unos excursionistas vieron un pájaro de siete colores posado en la cima del MONTE CENIZO. Dicen que es HO-OH.',
+    'GIRATINA': 'En el último piso del interior del MONTE PÍRICO hay una sombra que no pertenece a este mundo. Es GIRATINA.',
+    'YVELTAL': 'Sobre la cumbre del MONTE PÍRICO, al este de las tumbas, vuela en círculos un POKéMON oscuro: YVELTAL.',
+    'RESHIRAM': 'En el PASO ARDIENTE, cerca del MONTE CENIZO, alguien ha visto unas llamas blancas. Sería RESHIRAM.',
+    'ZEKROM': 'Los generadores de NUEVA MALVALONA han vuelto a encenderse solos. Dicen que dentro está ZEKROM.',
+    'KYUREM': 'En la sala de hielo de la CUEVA CARDUMEN, con la marea baja, hace un frío extraño. Allí espera KYUREM.',
+    'NECROZMA': 'En lo más profundo de la CASCADA METEORO brilla una luz que vino del espacio. Allí está NECROZMA.',
+    'ZACIAN': 'En el BOSQUE PETALIA, en la zona del noreste, alguien vio un lobo con una espada. Era ZACIAN.',
+    'KORAIDON': 'En el desierto de la RUTA 111 corre un POKéMON enorme entre la arena. Te harán falta las GAFAS AISLANTES. Es KORAIDON.',
+    'MOLTRES': 'En KANTO, en el último piso de la CALLE VICTORIA, arde un ave de fuego: MOLTRES.',
+    'ZAPDOS': 'En KANTO, junto a la CENTRAL DE ENERGÍA de la RUTA 10, se ven rayos aunque no haya tormenta. Es ZAPDOS.',
+}
+INVESTIGADOR = ('EverGrandeCity_PokemonCenter_1F', 2, 3)
+
+TEXTOS = {
+    'Leg_Text_AntesDeLaLiga': ['Estudio a los POKéMON legendarios de otras regiones.',
+                               'Dicen que algunos llegarán a HOENN y a KANTO cuando haya un nuevo CAMPEÓN. Vuelve a verme cuando lo seas.'],
+    'Leg_Text_Saludo': ['¡Hola, CAMPEÓN! Desde que entraste en el SALÓN DE LA FAMA han aparecido POKéMON legendarios de otras regiones.',
+                        'Aún te quedan {STR_VAR_1} por capturar. Te cuento lo que sé del siguiente.'],
+    'Leg_Text_Vuelve': ['Ese lo debilitaste, así que ahora mismo no está. Volverá cuando ganes la LIGA otra vez.'],
+    'Leg_Text_Todos': ['¡Increíble! Has capturado a los doce legendarios. Ya no me queda nada que enseñarte.',
+                       'Gracias por ayudarme con mi investigación, CAMPEÓN.'],
+}
+
 
 def flag(esp):
     return f'FLAG_HIDE_LEG_{esp}'
@@ -86,7 +113,27 @@ def escribir_flags():
 
 
 def escribir_inc():
-    o = ['@ Generado por tools/legendarios/generar.py. No editar a mano.', '']
+    import sys
+    sys.path.insert(0, os.path.join(R, 'tools', 'poler'))
+    sys.path.insert(0, os.path.join(R, 'tools', 'traduccion'))
+    from generar_exhibicion import texto
+    o = ['@ Generado por tools/legendarios/generar.py. No editar a mano.', '',
+         '@ INVESTIGADOR de CIUDAD COLOSALIA: pista del primer legendario sin capturar',
+         'Leg_EventScript_Investigador::', '\tlock', '\tfaceplayer',
+         '\tgoto_if_unset FLAG_SYS_GAME_CLEAR, Leg_EventScript_AntesDeLaLiga',
+         '\tspecial Legendarios_BuscarPista',
+         '\tgoto_if_eq VAR_RESULT, 0xFFFF, Leg_EventScript_Todos',
+         '\tmsgbox Leg_Text_Saludo, MSGBOX_DEFAULT']
+    for i, (esp, *_r) in enumerate(LEGENDARIOS):
+        o.append(f'\tcall_if_eq VAR_RESULT, {i}, Leg_EventScript_Pista{camel(esp)}')
+    o += ['\tcall_if_eq VAR_0x8005, TRUE, Leg_EventScript_Vuelve', '\trelease', '\tend', '',
+          'Leg_EventScript_AntesDeLaLiga::', '\tmsgbox Leg_Text_AntesDeLaLiga, MSGBOX_DEFAULT', '\trelease', '\tend', '',
+          'Leg_EventScript_Todos::', '\tmsgbox Leg_Text_Todos, MSGBOX_DEFAULT', '\trelease', '\tend', '',
+          'Leg_EventScript_Vuelve::', '\tmsgbox Leg_Text_Vuelve, MSGBOX_DEFAULT', '\treturn', '']
+    for esp, *_r in LEGENDARIOS:
+        o += [f'Leg_EventScript_Pista{camel(esp)}::', f'\tmsgbox Leg_Text_Pista{camel(esp)}, MSGBOX_DEFAULT', '\treturn', '']
+    textos = [texto(k, v) for k, v in TEXTOS.items()]
+    textos += [texto(f'Leg_Text_Pista{camel(esp)}', [PISTAS[esp]]) for esp, *_r in LEGENDARIOS]
     for i, (esp, *_r) in enumerate(LEGENDARIOS):
         o += [f'{script(esp)}::', '\tlock', '\tfaceplayer', '\twaitse',
               f'\tplaymoncry SPECIES_{esp}, CRY_MODE_ENCOUNTER', '\tdelay 40', '\twaitmoncry',
@@ -106,7 +153,7 @@ def escribir_inc():
           '@ Has huido: se queda en su sitio',
           'Leg_EventScript_Huiste::',
           '\trelease', '\tend', '']
-    open(f'{R}/data/scripts/legendarios.inc', 'w').write('\n'.join(o))
+    open(f'{R}/data/scripts/legendarios.inc', 'w').write('\n'.join(o) + '\n' + '\n'.join(textos))
 
 
 def escribir_h():
@@ -129,6 +176,22 @@ def colocar_hoenn():
                 raise SystemExit(f'{mapa} ({x},{y}): ya hay un objeto siempre visible')
         objs.append(objeto(esp, mapa, x, y))
         m['object_events'] = objs
+        guardar(p, m)
+    mapa, x, y = INVESTIGADOR
+    p = f'{R}/data/maps/{mapa}/map.json'
+    m = json.load(open(p))
+    objs = [ob for ob in m['object_events'] if not str(ob.get('script', '')).startswith('Leg_EventScript_')]
+    elevacion(mapa, x, y)
+    objs.append({'graphics_id': 'OBJ_EVENT_GFX_SCIENTIST_2', 'x': x, 'y': y, 'elevation': 3,
+                 'movement_type': 'MOVEMENT_TYPE_FACE_DOWN', 'movement_range_x': 0, 'movement_range_y': 0,
+                 'trainer_type': 'TRAINER_TYPE_NONE', 'trainer_sight_or_berry_tree_id': '0',
+                 'script': 'Leg_EventScript_Investigador', 'flag': '0'})
+    m['object_events'] = objs
+    guardar(p, m)
+
+
+def guardar(p, m):
+    if True:
         with open(p, 'w') as f:
             json.dump(m, f, indent=2, ensure_ascii=False)
             f.write('\n')

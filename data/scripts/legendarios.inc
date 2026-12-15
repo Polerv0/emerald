@@ -1,5 +1,91 @@
 @ Generado por tools/legendarios/generar.py. No editar a mano.
 
+@ INVESTIGADOR de CIUDAD COLOSALIA: pista del primer legendario sin capturar
+Leg_EventScript_Investigador::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Leg_EventScript_AntesDeLaLiga
+	special Legendarios_BuscarPista
+	goto_if_eq VAR_RESULT, 0xFFFF, Leg_EventScript_Todos
+	msgbox Leg_Text_Saludo, MSGBOX_DEFAULT
+	call_if_eq VAR_RESULT, 0, Leg_EventScript_PistaLugia
+	call_if_eq VAR_RESULT, 1, Leg_EventScript_PistaHoOh
+	call_if_eq VAR_RESULT, 2, Leg_EventScript_PistaGiratina
+	call_if_eq VAR_RESULT, 3, Leg_EventScript_PistaYveltal
+	call_if_eq VAR_RESULT, 4, Leg_EventScript_PistaReshiram
+	call_if_eq VAR_RESULT, 5, Leg_EventScript_PistaZekrom
+	call_if_eq VAR_RESULT, 6, Leg_EventScript_PistaKyurem
+	call_if_eq VAR_RESULT, 7, Leg_EventScript_PistaNecrozma
+	call_if_eq VAR_RESULT, 8, Leg_EventScript_PistaZacian
+	call_if_eq VAR_RESULT, 9, Leg_EventScript_PistaKoraidon
+	call_if_eq VAR_RESULT, 10, Leg_EventScript_PistaMoltres
+	call_if_eq VAR_RESULT, 11, Leg_EventScript_PistaZapdos
+	call_if_eq VAR_0x8005, TRUE, Leg_EventScript_Vuelve
+	release
+	end
+
+Leg_EventScript_AntesDeLaLiga::
+	msgbox Leg_Text_AntesDeLaLiga, MSGBOX_DEFAULT
+	release
+	end
+
+Leg_EventScript_Todos::
+	msgbox Leg_Text_Todos, MSGBOX_DEFAULT
+	release
+	end
+
+Leg_EventScript_Vuelve::
+	msgbox Leg_Text_Vuelve, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaLugia::
+	msgbox Leg_Text_PistaLugia, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaHoOh::
+	msgbox Leg_Text_PistaHoOh, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaGiratina::
+	msgbox Leg_Text_PistaGiratina, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaYveltal::
+	msgbox Leg_Text_PistaYveltal, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaReshiram::
+	msgbox Leg_Text_PistaReshiram, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaZekrom::
+	msgbox Leg_Text_PistaZekrom, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaKyurem::
+	msgbox Leg_Text_PistaKyurem, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaNecrozma::
+	msgbox Leg_Text_PistaNecrozma, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaZacian::
+	msgbox Leg_Text_PistaZacian, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaKoraidon::
+	msgbox Leg_Text_PistaKoraidon, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaMoltres::
+	msgbox Leg_Text_PistaMoltres, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaZapdos::
+	msgbox Leg_Text_PistaZapdos, MSGBOX_DEFAULT
+	return
+
 Leg_EventScript_Lugia::
 	lock
 	faceplayer
@@ -161,3 +247,91 @@ Leg_EventScript_Combate::
 Leg_EventScript_Huiste::
 	release
 	end
+
+Leg_Text_AntesDeLaLiga:
+	.string "Estudio a los POKéMON legendarios de\n"
+	.string "otras regiones.\p"
+	.string "Dicen que algunos llegarán a HOENN y a\n"
+	.string "KANTO cuando haya un nuevo CAMPEÓN.\l"
+	.string "Vuelve a verme cuando lo seas.$"
+
+Leg_Text_Saludo:
+	.string "¡Hola, CAMPEÓN! Desde que entraste en\n"
+	.string "el SALÓN DE LA FAMA han aparecido\l"
+	.string "POKéMON legendarios de otras regiones.\p"
+	.string "Aún te quedan {STR_VAR_1} por capturar. Te cuento\n"
+	.string "lo que sé del siguiente.$"
+
+Leg_Text_Vuelve:
+	.string "Ese lo debilitaste, así que ahora mismo\n"
+	.string "no está. Volverá cuando ganes la LIGA\l"
+	.string "otra vez.$"
+
+Leg_Text_Todos:
+	.string "¡Increíble! Has capturado a los doce\n"
+	.string "legendarios. Ya no me queda nada que\l"
+	.string "enseñarte.\p"
+	.string "Gracias por ayudarme con mi\n"
+	.string "investigación, CAMPEÓN.$"
+
+Leg_Text_PistaLugia:
+	.string "En la CUEVA ABISMAL, en la sala donde\n"
+	.string "dormía KYOGRE, ahora descansa el\l"
+	.string "guardián de los mares: LUGIA.\l"
+	.string "Necesitarás BUCEO y SURF.$"
+
+Leg_Text_PistaHoOh:
+	.string "Unos excursionistas vieron un pájaro\n"
+	.string "de siete colores posado en la cima del\l"
+	.string "MONTE CENIZO. Dicen que es HO-OH.$"
+
+Leg_Text_PistaGiratina:
+	.string "En el último piso del interior del MONTE\n"
+	.string "PÍRICO hay una sombra que no pertenece\l"
+	.string "a este mundo. Es GIRATINA.$"
+
+Leg_Text_PistaYveltal:
+	.string "Sobre la cumbre del MONTE PÍRICO, al\n"
+	.string "este de las tumbas, vuela en círculos\l"
+	.string "un POKéMON oscuro: YVELTAL.$"
+
+Leg_Text_PistaReshiram:
+	.string "En el PASO ARDIENTE, cerca del MONTE\n"
+	.string "CENIZO, alguien ha visto unas llamas\l"
+	.string "blancas. Sería RESHIRAM.$"
+
+Leg_Text_PistaZekrom:
+	.string "Los generadores de NUEVA MALVALONA\n"
+	.string "han vuelto a encenderse solos. Dicen\l"
+	.string "que dentro está ZEKROM.$"
+
+Leg_Text_PistaKyurem:
+	.string "En la sala de hielo de la CUEVA\n"
+	.string "CARDUMEN, con la marea baja, hace un\l"
+	.string "frío extraño. Allí espera KYUREM.$"
+
+Leg_Text_PistaNecrozma:
+	.string "En lo más profundo de la CASCADA\n"
+	.string "METEORO brilla una luz que vino del\l"
+	.string "espacio. Allí está NECROZMA.$"
+
+Leg_Text_PistaZacian:
+	.string "En el BOSQUE PETALIA, en la zona del\n"
+	.string "noreste, alguien vio un lobo con una\l"
+	.string "espada. Era ZACIAN.$"
+
+Leg_Text_PistaKoraidon:
+	.string "En el desierto de la RUTA 111 corre un\n"
+	.string "POKéMON enorme entre la arena. Te harán\l"
+	.string "falta las GAFAS AISLANTES. Es\l"
+	.string "KORAIDON.$"
+
+Leg_Text_PistaMoltres:
+	.string "En KANTO, en el último piso de la CALLE\n"
+	.string "VICTORIA, arde un ave de fuego:\l"
+	.string "MOLTRES.$"
+
+Leg_Text_PistaZapdos:
+	.string "En KANTO, junto a la CENTRAL DE ENERGÍA\n"
+	.string "de la RUTA 10, se ven rayos aunque no\l"
+	.string "haya tormenta. Es ZAPDOS.$"

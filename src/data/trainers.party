@@ -23009,6 +23009,522 @@ Level: 66
 Dragalge
 Level: 67
 
+=== TRAINER_KANTO_AMARA ===
+Name: AMARA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Lapras
+Level: 66
+
+Milotic
+Level: 67
+
+Starmie
+Level: 66
+
+=== TRAINER_KANTO_MARIA ===
+Name: MIRIAM
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Seaking
+Level: 66
+
+Starmie
+Level: 67
+
+Golduck
+Level: 66
+
+=== TRAINER_KANTO_ABIGAIL ===
+Name: ADELA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Vaporeon
+Level: 67
+
+Lanturn
+Level: 68
+
+Dewgong
+Level: 67
+
+=== TRAINER_KANTO_FINN ===
+Name: AMARO
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tentacruel
+Level: 66
+
+Kingdra
+Level: 67
+
+Poliwrath
+Level: 66
+
+=== TRAINER_KANTO_GARRETT ===
+Name: MONTI
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 67
+
+Swampert
+Level: 68
+
+Floatzel
+Level: 67
+
+=== TRAINER_KANTO_TOMMY ===
+Name: TOMI
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 67
+
+Seaking
+Level: 68
+
+Qwilfish
+Level: 67
+
+Kingler
+Level: 68
+
+=== TRAINER_KANTO_SHARON ===
+Name: SILVANA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 67
+
+Hitmonlee
+Level: 68
+
+Lucario
+Level: 67
+
+=== TRAINER_KANTO_TANYA ===
+Name: TANIA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Hitmonchan
+Level: 68
+
+Medicham
+Level: 69
+
+Primeape
+Level: 68
+
+=== TRAINER_KANTO_SHEA ===
+Name: SHEA
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 67
+
+Hariyama
+Level: 68
+
+Hitmontop
+Level: 67
+
+=== TRAINER_KANTO_HUGH ===
+Name: HUGO
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 68
+
+Conkeldurr
+Level: 69
+
+Hitmonlee
+Level: 68
+
+=== TRAINER_KANTO_BRYCE ===
+Name: SUSO
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 67
+
+Arcanine
+Level: 68
+
+Sandslash
+Level: 67
+
+=== TRAINER_KANTO_CLAIRE ===
+Name: ISA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 67
+
+Bellossom
+Level: 68
+
+Persian
+Level: 67
+
+=== TRAINER_KANTO_MIK ===
+Name: FER
+Class: Crush Kin Frlg
+Pic: Crush Kin Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Primeape
+Level: 68
+
+Machamp
+Level: 69
+
+Hitmonchan
+Level: 68
+
+=== TRAINER_KANTO_KIA ===
+Name: PÍA
+Class: Crush Kin Frlg
+Pic: Crush Kin Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Hitmonlee
+Level: 68
+
+Medicham
+Level: 69
+
+Lucario
+Level: 68
+
+=== TRAINER_KANTO_JOCELYN ===
+Name: CESARINA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 69
+
+Breloom
+Level: 70
+
+Hawlucha
+Level: 69
+
+=== TRAINER_KANTO_LOGAN ===
+Name: GONZALO
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 69
+
+Magmortar
+Level: 70
+
+Rhyperior
+Level: 69
+
+=== TRAINER_KANTO_BETH ===
+Name: BEATRIZ
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 70
+
+Camerupt
+Level: 71
+
+Torkoal
+Level: 70
+
+Houndoom
+Level: 71
+
+=== TRAINER_KANTO_GOON ===
+Name: NANDO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 67
+
+Muk
+Level: 68
+
+Crobat
+Level: 67
+
+=== TRAINER_KANTO_GOON_2 ===
+Name: ROCO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 67
+
+Skuntank
+Level: 68
+
+Toxicroak
+Level: 67
+
+=== TRAINER_KANTO_GOON_3 ===
+Name: DUQUE
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 68
+
+Weezing
+Level: 69
+
+Scrafty
+Level: 68
+
+=== TRAINER_KANTO_PAXTON ===
+Name: PANCHO
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 70
+
+Muk
+Level: 71
+
+Machamp
+Level: 70
+
+Scrafty
+Level: 71
+
+Krookodile
+Level: 70
+
+=== TRAINER_KANTO_NIKKI ===
+Name: MÓNICA
+Class: Aroma Lady Frlg
+Pic: Aroma Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 68
+
+Bellossom
+Level: 69
+
+Roserade
+Level: 68
+
+=== TRAINER_KANTO_VIOLET ===
+Name: VIOLETA
+Class: Aroma Lady Frlg
+Pic: Aroma Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Victreebel
+Level: 68
+
+Exeggutor
+Level: 69
+
+Lilligant
+Level: 68
+
+=== TRAINER_KANTO_AMIRA ===
+Name: PIZPI
+Class: Tuber Frlg
+Pic: Tuber F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Azumarill
+Level: 67
+
+Marill
+Level: 68
+
+Psyduck
+Level: 67
+
+=== TRAINER_KANTO_ALEXIS ===
+Name: ALEXA
+Class: Tuber Frlg
+Pic: Tuber F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 67
+
+Wigglytuff
+Level: 68
+
+Azumarill
+Level: 67
+
+=== TRAINER_KANTO_TISHA ===
+Name: TALÍA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Starmie
+Level: 68
+
+Lapras
+Level: 69
+
+Primarina
+Level: 68
+
+=== TRAINER_KANTO_JOY ===
+Name: FELI
+Class: Twins Frlg
+Pic: Twins Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 68
+
+Jigglypuff
+Level: 69
+
+Sylveon
+Level: 68
+
+=== TRAINER_KANTO_MEG ===
+Name: MATI
+Class: Twins Frlg
+Pic: Twins Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Wigglytuff
+Level: 68
+
+Clefairy
+Level: 69
+
+Togekiss
+Level: 68
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

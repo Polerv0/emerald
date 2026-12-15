@@ -126,7 +126,7 @@ MAPS = {
         2: ('npc', 'Mi MACHOP me ayuda a allanar el terreno para construir.|¡Es el mejor obrero de la ciudad!'),
         3: ('npc', 'MACHOP: ¡Machop! ¡Cho, cho!'),
         4: ('npc', '¡El TENIENTE SURGE fue soldado!|Dicen que sus POKéMON eléctricos son los más rápidos del mundo.'),
-        5: ('npc', 'El S.S. ANNE ha zarpado en su crucero anual.|Volverá a CARMÍN dentro de mucho tiempo.'),
+        5: ('script', 'KantoSeagallop_EventScript_FromVermilion'),  # SURCAMAR a las ISLAS SETE (tools/kanto/kanto_zona13.py)
         6: ('cut', 'FLAG_TEMP_12'),
     },
     signs={

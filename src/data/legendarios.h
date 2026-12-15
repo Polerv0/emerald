@@ -14,4 +14,5 @@ static const u16 sLegendariosFlags[] = {
     FLAG_HIDE_LEG_ZAPDOS, // ZAPDOS
     FLAG_HIDE_LEG_ARTICUNO, // ARTICUNO
     FLAG_HIDE_LEG_MEWTWO, // MEWTWO
+    FLAG_HIDE_LEG_HEATRAN, // HEATRAN
 };

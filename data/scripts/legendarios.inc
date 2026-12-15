@@ -22,6 +22,7 @@ Leg_EventScript_Investigador::
 	call_if_eq VAR_RESULT, 11, Leg_EventScript_PistaZapdos
 	call_if_eq VAR_RESULT, 12, Leg_EventScript_PistaArticuno
 	call_if_eq VAR_RESULT, 13, Leg_EventScript_PistaMewtwo
+	call_if_eq VAR_RESULT, 14, Leg_EventScript_PistaHeatran
 	call_if_eq VAR_0x8005, TRUE, Leg_EventScript_Vuelve
 	release
 	end
@@ -94,6 +95,10 @@ Leg_EventScript_PistaArticuno::
 
 Leg_EventScript_PistaMewtwo::
 	msgbox Leg_Text_PistaMewtwo, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaHeatran::
+	msgbox Leg_Text_PistaHeatran, MSGBOX_DEFAULT
 	return
 
 Leg_EventScript_Lugia::
@@ -264,6 +269,18 @@ Leg_EventScript_Mewtwo::
 	goto Leg_EventScript_Combate
 	end
 
+Leg_EventScript_Heatran::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_HEATRAN, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	seteventmon SPECIES_HEATRAN, 70
+	setvar VAR_0x8007, 14
+	goto Leg_EventScript_Combate
+	end
+
 Leg_EventScript_Combate::
 	special Legendarios_AntesDelCombate
 	special BattleSetup_StartLegendaryBattle
@@ -382,3 +399,10 @@ Leg_Text_PistaMewtwo:
 	.string "CAMPEONES. Dentro espera MEWTWO, el\l"
 	.string "POKéMON creado en la MANSIÓN de\l"
 	.string "CANELA.$"
+
+Leg_Text_PistaHeatran:
+	.string "En las ISLAS SETE, en la cima del MONTE\n"
+	.string "ASCUAS de ISLA PRIMA, la lava se mueve\l"
+	.string "sola. Allí vive HEATRAN. Coge el\l"
+	.string "SURCAMAR en el puerto de CIUDAD\l"
+	.string "CARMÍN.$"

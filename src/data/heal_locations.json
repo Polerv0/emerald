@@ -445,6 +445,30 @@
       "y": 7,
       "respawn_map": "MAP_KANTO_INDIGO_PLATEAU_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_KANTO_INDIGO_PLATEAU_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_ONE_ISLAND",
+      "map": "MAP_KANTO_ONE_ISLAND",
+      "x": 14,
+      "y": 6,
+      "respawn_map": "MAP_KANTO_ONE_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_ONE_ISLAND_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_TWO_ISLAND",
+      "map": "MAP_KANTO_TWO_ISLAND",
+      "x": 21,
+      "y": 8,
+      "respawn_map": "MAP_KANTO_TWO_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_TWO_ISLAND_POKEMON_CENTER_1F_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KANTO_THREE_ISLAND",
+      "map": "MAP_KANTO_THREE_ISLAND",
+      "x": 14,
+      "y": 28,
+      "respawn_map": "MAP_KANTO_THREE_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_KANTO_THREE_ISLAND_POKEMON_CENTER_1F_NURSE"
     }
   ]
 }

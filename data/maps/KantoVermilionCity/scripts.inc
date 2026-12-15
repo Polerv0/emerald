@@ -22,10 +22,6 @@ KantoVermilionCity_EventScript_Obj4::
 	msgbox KantoVermilionCity_Text_Obj4, MSGBOX_NPC
 	end
 
-KantoVermilionCity_EventScript_Obj5::
-	msgbox KantoVermilionCity_Text_Obj5, MSGBOX_NPC
-	end
-
 KantoVermilionCity_EventScript_Sign0::
 	msgbox KantoVermilionCity_Text_Sign0, MSGBOX_SIGN
 	end
@@ -62,12 +58,6 @@ KantoVermilionCity_Text_Obj4:
 	.string "¡El TENIENTE SURGE fue soldado!\p"
 	.string "Dicen que sus POKéMON eléctricos son\n"
 	.string "los más rápidos del mundo.$"
-
-KantoVermilionCity_Text_Obj5:
-	.string "El S.S. ANNE ha zarpado en su crucero\n"
-	.string "anual.\p"
-	.string "Volverá a CARMÍN dentro de mucho\n"
-	.string "tiempo.$"
 
 KantoVermilionCity_Text_Sign0:
 	.string "CIUDAD CARMÍN\p"

@@ -1131,6 +1131,34 @@
 #define TRAINER_KANTO_LEONARD               1116
 #define TRAINER_KANTO_TREVOR                1117
 #define TRAINER_KANTO_EDMOND                1118
+#define TRAINER_KANTO_AMARA                 1119
+#define TRAINER_KANTO_MARIA                 1120
+#define TRAINER_KANTO_ABIGAIL               1121
+#define TRAINER_KANTO_FINN                  1122
+#define TRAINER_KANTO_GARRETT               1123
+#define TRAINER_KANTO_TOMMY                 1124
+#define TRAINER_KANTO_SHARON                1125
+#define TRAINER_KANTO_TANYA                 1126
+#define TRAINER_KANTO_SHEA                  1127
+#define TRAINER_KANTO_HUGH                  1128
+#define TRAINER_KANTO_BRYCE                 1129
+#define TRAINER_KANTO_CLAIRE                1130
+#define TRAINER_KANTO_MIK                   1131
+#define TRAINER_KANTO_KIA                   1132
+#define TRAINER_KANTO_JOCELYN               1133
+#define TRAINER_KANTO_LOGAN                 1134
+#define TRAINER_KANTO_BETH                  1135
+#define TRAINER_KANTO_GOON                  1136
+#define TRAINER_KANTO_GOON_2                1137
+#define TRAINER_KANTO_GOON_3                1138
+#define TRAINER_KANTO_PAXTON                1139
+#define TRAINER_KANTO_NIKKI                 1140
+#define TRAINER_KANTO_VIOLET                1141
+#define TRAINER_KANTO_AMIRA                 1142
+#define TRAINER_KANTO_ALEXIS                1143
+#define TRAINER_KANTO_TISHA                 1144
+#define TRAINER_KANTO_JOY                   1145
+#define TRAINER_KANTO_MEG                   1146
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):

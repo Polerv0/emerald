@@ -127,5 +127,16 @@
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 19,
+      "y": 4,
+      "elevation": 3,
+      "item": "ITEM_PECHA_BERRY",
+      "flag": "FLAG_KANTO_HIDDEN_ROUTE24_PECHA_BERRY",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

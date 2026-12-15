@@ -1238,6 +1238,8 @@ struct SaveBlock1
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
     struct DaycareMon route5DayCareMon;
 #endif
+    u32 extraFlagsMagic;                         // EXTRA_FLAGS_MAGIC cuando están inicializados
+    u8 extraFlags[EXTRA_FLAGS_COUNT / 8];        // EXTRA_FLAGS_START... (objetos ocultos de Kanto)
     // sizeof: 0x3???
 };
 

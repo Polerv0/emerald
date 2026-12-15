@@ -131,5 +131,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 7,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_BIG_MUSHROOM",
+      "flag": "FLAG_KANTO_HIDDEN_POKEMON_TOWER_5F_BIG_MUSHROOM",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

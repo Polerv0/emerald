@@ -241,6 +241,16 @@
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "KantoRoute11_EventScript_Sign0"
+    },
+    {
+      "type": "hidden_item",
+      "x": 58,
+      "y": 5,
+      "elevation": 0,
+      "item": "ITEM_ESCAPE_ROPE",
+      "flag": "FLAG_KANTO_HIDDEN_ROUTE11_ESCAPE_ROPE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

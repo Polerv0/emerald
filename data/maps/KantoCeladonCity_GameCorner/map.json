@@ -105,6 +105,126 @@
   "coord_events": [],
   "bg_events": [
     {
+      "type": "hidden_item",
+      "x": 2,
+      "y": 4,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 3,
+      "y": 8,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 2,
+      "y": 11,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B",
+      "quantity": 20,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 6,
+      "y": 12,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 9,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 8,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B",
+      "quantity": 20,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 10,
+      "y": 4,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 13,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B_B_B_B",
+      "quantity": 40,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 13,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B_B_B_B_B",
+      "quantity": 100,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 12,
+      "y": 12,
+      "elevation": 3,
+      "item": "ITEM_NONE",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_GAME_CORNER_NONE_B_B_B_B_B_B_B_B_B_B_B",
+      "quantity": 10,
+      "underfoot": false
+    },
+    {
       "type": "sign",
       "x": 11,
       "y": 1,

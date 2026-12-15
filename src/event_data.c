@@ -208,6 +208,8 @@ u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
         return NULL;
+    else if (id >= EXTRA_FLAGS_START && id < EXTRA_FLAGS_START + EXTRA_FLAGS_COUNT)
+        return &gSaveBlock1Ptr->extraFlags[(id - EXTRA_FLAGS_START) / 8];
     else if (id < SPECIAL_FLAGS_START)
         return &gSaveBlock1Ptr->flags[id / 8];
 #if TESTING

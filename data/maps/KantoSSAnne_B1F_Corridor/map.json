@@ -60,5 +60,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 21,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_HYPER_POTION",
+      "flag": "FLAG_KANTO_HIDDEN_SSANNE_B1F_CORRIDOR_HYPER_POTION",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

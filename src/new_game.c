@@ -202,6 +202,8 @@ void NewGameInitData(void)
     DeactivateAllRoamers();
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
     gSaveBlock3Ptr->bagStorageMagic = BAG_STORAGE_MAGIC;
+    memset(gSaveBlock1Ptr->extraFlags, 0, sizeof(gSaveBlock1Ptr->extraFlags));
+    gSaveBlock1Ptr->extraFlagsMagic = EXTRA_FLAGS_MAGIC;
     ClearBag();
     NewGameInitPCItems();
     ClearPokeblocks();

@@ -419,6 +419,15 @@ static void CrearSet(struct Pokemon *mon, const struct SetGuardado *s)
     GetSetPokedexFlag(SpeciesToNationalPokedexNum(s->sp), FLAG_SET_CAUGHT);
 }}
 
+static u32 HuecosUsadosObjetos(void)
+{{
+    u32 i, n = 0;
+    for (i = 0; i < gBagPockets[POCKET_ITEMS].capacity; i++)
+        if (GetBagItemId(POCKET_ITEMS, i) != ITEM_NONE)
+            n++;
+    return n;
+}}
+
 static void Saves_LlenarTodo(void)
 {{
     static struct BoxPokemon guardados[12];
@@ -431,7 +440,10 @@ static void Saves_LlenarTodo(void)
         if (sObjetos[i][2]) {{ AddPCItem(it, q); continue; }}
         ya = CountTotalItemQuantityInBag(it);
         if (ya >= q) continue;
-        if (!AddBagItem(it, q - ya)) AddPCItem(it, q - ya);
+        if (GetItemPocket(it) == POCKET_ITEMS && !ya && HuecosUsadosObjetos() >= BAG_ITEMS_EXT_COUNT - {competitivo.HUECOS_LIBRES})
+            AddPCItem(it, q);
+        else if (!AddBagItem(it, q - ya))
+            AddPCItem(it, q - ya);
     }}
     for (i = 0; i < gPlayerPartyCount && n < ARRAY_COUNT(guardados); i++)
         guardados[n++] = gPlayerParty[i].box;

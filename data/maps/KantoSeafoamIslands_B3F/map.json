@@ -81,5 +81,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 5,
+      "y": 12,
+      "elevation": 0,
+      "item": "ITEM_NUGGET",
+      "flag": "FLAG_KANTO_HIDDEN_SEAFOAM_ISLANDS_B3F_NUGGET",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

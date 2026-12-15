@@ -330,6 +330,16 @@
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "KantoFuchsiaCity_EventScript_Sign9"
+    },
+    {
+      "type": "hidden_item",
+      "x": 33,
+      "y": 26,
+      "elevation": 3,
+      "item": "ITEM_MAX_REVIVE",
+      "flag": "FLAG_KANTO_HIDDEN_FUCHSIA_CITY_MAX_REVIVE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

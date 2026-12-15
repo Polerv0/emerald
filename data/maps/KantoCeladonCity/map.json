@@ -259,6 +259,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "KantoCeladonCity_EventScript_Sign7"
+    },
+    {
+      "type": "hidden_item",
+      "x": 55,
+      "y": 20,
+      "elevation": 3,
+      "item": "ITEM_PP_UP",
+      "flag": "FLAG_KANTO_HIDDEN_CELADON_CITY_PP_UP",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

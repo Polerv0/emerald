@@ -110,6 +110,26 @@ def assign_flags(needed):
     open(P('include/constants/flags.h'), 'w').write(fl)
     return reg
 
+# ---------------------------------------------------------------- flags de objetos ocultos
+# Van en el bloque de flags extra (EXTRA_FLAGS_START, al final de SaveBlock1), porque los
+# objetos ocultos necesitan flags >= FLAG_HIDDEN_ITEMS_START y ya no quedan libres.
+OCULTOS = P('tools/kanto/flags_ocultos.json')
+def assign_hidden_flags(needed):
+    reg = json.load(open(OCULTOS)) if os.path.exists(OCULTOS) else {}
+    for n in needed:
+        if n not in reg:
+            reg[n] = max(reg.values(), default=-1) + 1
+    if reg and max(reg.values()) >= 256:
+        raise SystemExit('no quedan flags extra para objetos ocultos (EXTRA_FLAGS_COUNT)')
+    dump(OCULTOS, reg)
+    defs = ''.join(f'#define {n:<60} (EXTRA_FLAGS_START + 0x{v:02X})\n' for n, v in sorted(reg.items(), key=lambda x: x[1]))
+    fl = open(P('include/constants/flags.h')).read()
+    a, b = '// KANTO_OCULTOS_INICIO\n', '// KANTO_OCULTOS_FIN\n'
+    if a not in fl:
+        fl = fl.replace('#define SPECIAL_FLAGS_START ', a + b + '\n#define SPECIAL_FLAGS_START ', 1)
+    i, j = fl.index(a) + len(a), fl.index(b)
+    open(P('include/constants/flags.h'), 'w').write(fl[:i] + defs + fl[j:])
+
 # ---------------------------------------------------------------- conversión de un mapa
 def convert(name, spec, rename):
     src = load(spec['src'])
@@ -197,6 +217,14 @@ def convert(name, spec, rename):
     out['coord_events'] = coords
     bgs = []
     for i, b in enumerate(src.get('bg_events', [])):
+        if b.get('type') == 'hidden_item' and i not in spec.get('hidden_skip', ()):
+            flag = f'FLAG_KANTO_HIDDEN_{U.replace("KANTO_", "")}_{b["item"].replace("ITEM_", "")}'
+            while flag in spec.get('_hidden', []): flag += '_B'
+            spec.setdefault('_hidden', []).append(flag)
+            bgs.append({'type': 'hidden_item', 'x': b['x'], 'y': b['y'], 'elevation': b.get('elevation', 3),
+                        'item': b['item'], 'flag': flag, 'quantity': b.get('quantity', 1),
+                        'underfoot': b.get('underfoot', False)})
+            continue
         t = spec.get('signs', {}).get(i)
         if t is None or b.get('type') != 'sign': continue
         if isinstance(t, tuple) and t[0] == 'script':  # cartel con script propio (p. ej. panel de ascensor)
@@ -251,6 +279,9 @@ def main():
     flags = []
     for name, spec in K.MAPS.items(): flags += spec.get('_flags', [])
     assign_flags(flags)
+    ocultos = []
+    for name, spec in K.MAPS.items(): ocultos += spec.get('_hidden', [])
+    assign_hidden_flags(ocultos)
     for name, (m, inc) in converted.items():
         os.makedirs(P('data/maps', name), exist_ok=True)
         dump(P('data/maps', name, 'map.json'), m)

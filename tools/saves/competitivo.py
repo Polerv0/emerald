@@ -50,19 +50,24 @@ def _items():
         yield trozos[i], bolsillo, tipo.group(1) if tipo else 'ITEM_TYPE_UNCATEGORIZED'
 
 
+# 900 y no 999: así se pueden seguir recogiendo objetos sin que salga "MOCHILA llena"
+CANTIDAD = 900
+HUECOS_LIBRES = 40   # huecos que se dejan vacíos en el bolsillo Objetos
+
+
 def objetos():
     """[(ITEM_X, cantidad, solo_pc)] en el orden en que se deben añadir."""
     todos = list(_items())
     tms = [n for n, b, _ in todos if b == 'POCKET_TM_HM']
     movs_tm = set(re.findall(r'F\((\w+)\)', open(f'{R}/include/constants/tms_hms.h').read()))
     lista = [(n, 1, False) for n in tms if re.match(r'ITEM_[TH]M_(\w+)$', n) and n[8:] in movs_tm]
-    lista += [(n, 999, False) for n, b, _ in todos if b == 'POCKET_POKE_BALLS']
-    lista += [(n, 999, False) for n, b, _ in todos if b == 'POCKET_BERRIES']
+    lista += [(n, CANTIDAD, False) for n, b, _ in todos if b == 'POCKET_POKE_BALLS']
+    lista += [(n, CANTIDAD, False) for n, b, _ in todos if b == 'POCKET_BERRIES']
     lista += [(f'ITEM_{n}', 1, False) for n in CLAVE_MOCHILA]
     lista += [(f'ITEM_{n}', 1, True) for n in CLAVE_PC]
     objs = [(n, tipo) for n, b, tipo in todos if b == 'POCKET_ITEMS' and tipo not in CATEGORIAS_FUERA]
     objs.sort(key=lambda o: ORDEN.index(o[1][10:]) if o[1][10:] in ORDEN else len(ORDEN))
-    lista += [(n, 999, False) for n, _ in objs]
+    lista += [(n, CANTIDAD, False) for n, _ in objs]
     return lista
 
 

@@ -159,5 +159,16 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 17,
+      "elevation": 0,
+      "item": "ITEM_PP_UP",
+      "flag": "FLAG_KANTO_HIDDEN_ROCKET_HIDEOUT_B1F_PP_UP",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

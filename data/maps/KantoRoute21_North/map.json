@@ -71,5 +71,16 @@
   ],
   "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 42,
+      "elevation": 3,
+      "item": "ITEM_PEARL",
+      "flag": "FLAG_KANTO_HIDDEN_ROUTE21_NORTH_PEARL",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }

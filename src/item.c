@@ -519,6 +519,11 @@ void SwapRegisteredBike(void)
 // pasan de SaveBlock1 (30 y 50 huecos) a SaveBlock3 y PokemonStorage.
 void MigrateBagStorage(void)
 {
+    if (gSaveBlock1Ptr->extraFlagsMagic != EXTRA_FLAGS_MAGIC)
+    {
+        memset(gSaveBlock1Ptr->extraFlags, 0, sizeof(gSaveBlock1Ptr->extraFlags));
+        gSaveBlock1Ptr->extraFlagsMagic = EXTRA_FLAGS_MAGIC;
+    }
     if (gSaveBlock3Ptr->bagStorageMagic == BAG_STORAGE_MAGIC)
         return;
     memset(gSaveBlock3Ptr->bagItemsExt, 0, sizeof(gSaveBlock3Ptr->bagItemsExt));

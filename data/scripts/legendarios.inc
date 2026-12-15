@@ -23,6 +23,7 @@ Leg_EventScript_Investigador::
 	call_if_eq VAR_RESULT, 12, Leg_EventScript_PistaArticuno
 	call_if_eq VAR_RESULT, 13, Leg_EventScript_PistaMewtwo
 	call_if_eq VAR_RESULT, 14, Leg_EventScript_PistaHeatran
+	call_if_eq VAR_RESULT, 15, Leg_EventScript_PistaPalkia
 	call_if_eq VAR_0x8005, TRUE, Leg_EventScript_Vuelve
 	release
 	end
@@ -99,6 +100,10 @@ Leg_EventScript_PistaMewtwo::
 
 Leg_EventScript_PistaHeatran::
 	msgbox Leg_Text_PistaHeatran, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaPalkia::
+	msgbox Leg_Text_PistaPalkia, MSGBOX_DEFAULT
 	return
 
 Leg_EventScript_Lugia::
@@ -281,6 +286,18 @@ Leg_EventScript_Heatran::
 	goto Leg_EventScript_Combate
 	end
 
+Leg_EventScript_Palkia::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PALKIA, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	seteventmon SPECIES_PALKIA, 70
+	setvar VAR_0x8007, 15
+	goto Leg_EventScript_Combate
+	end
+
 Leg_EventScript_Combate::
 	special Legendarios_AntesDelCombate
 	special BattleSetup_StartLegendaryBattle
@@ -406,3 +423,9 @@ Leg_Text_PistaHeatran:
 	.string "sola. Allí vive HEATRAN. Coge el\l"
 	.string "SURCAMAR en el puerto de CIUDAD\l"
 	.string "CARMÍN.$"
+
+Leg_Text_PistaPalkia:
+	.string "En las ISLAS SETE, en lo más hondo de la\n"
+	.string "CUEVA PUNTEADA del VALLE de las RUINAS\l"
+	.string "de ISLA EXTA, el espacio se retuerce.\l"
+	.string "Allí espera PALKIA.$"

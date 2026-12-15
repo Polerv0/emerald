@@ -66,7 +66,7 @@ static const struct BgTemplate sBGTemplates[] = {
 };
 
 // Fuera de RojoFuego/VerdeHoja (el postgame de Kanto en Esmeralda), el SURCAMAR lleva a las copias de
-// Kanto de cada puerto (data/maps/Kanto*, generadas por tools/kanto). Las islas 6 y 7 aún no están convertidas.
+// Kanto de cada puerto (data/maps/Kanto*, generadas por tools/kanto).
 #if IS_FRLG
 #define SEAG_VERMILION MAP_VERMILION_CITY
 #define SEAG_CINNABAR  MAP_CINNABAR_ISLAND
@@ -75,6 +75,8 @@ static const struct BgTemplate sBGTemplates[] = {
 #define SEAG_THREE     MAP_THREE_ISLAND_HARBOR
 #define SEAG_FOUR      MAP_FOUR_ISLAND_HARBOR
 #define SEAG_FIVE      MAP_FIVE_ISLAND_HARBOR
+#define SEAG_SIX       MAP_SIX_ISLAND_HARBOR
+#define SEAG_SEVEN     MAP_SEVEN_ISLAND_HARBOR
 #else
 #define SEAG_VERMILION MAP_KANTO_VERMILION_CITY
 #define SEAG_CINNABAR  MAP_KANTO_CINNABAR_ISLAND
@@ -83,9 +85,9 @@ static const struct BgTemplate sBGTemplates[] = {
 #define SEAG_THREE     MAP_KANTO_THREE_ISLAND_HARBOR
 #define SEAG_FOUR      MAP_KANTO_FOUR_ISLAND_HARBOR
 #define SEAG_FIVE      MAP_KANTO_FIVE_ISLAND_HARBOR
+#define SEAG_SIX       MAP_KANTO_SIX_ISLAND_HARBOR
+#define SEAG_SEVEN     MAP_KANTO_SEVEN_ISLAND_HARBOR
 #endif
-#define SEAG_SIX       MAP_SIX_ISLAND_HARBOR
-#define SEAG_SEVEN     MAP_SEVEN_ISLAND_HARBOR
 
 static const s8 sSeag[][4] = {
     [SEAGALLOP_VERMILION_CITY]  = {MAP_GROUP(SEAG_VERMILION), MAP_NUM(SEAG_VERMILION), 0x17, 0x20},

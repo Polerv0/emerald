@@ -36,6 +36,7 @@ LEGENDARIOS = [
     ('ARTICUNO',  'KantoSeafoamIslands_B4F',     9,  2, True),
     ('MEWTWO',    'KantoCeruleanCave_B1F',       7, 12, True),
     ('HEATRAN',   'KantoMtEmber_Summit',         9,  6, True),
+    ('PALKIA',    'KantoSixIsland_DottedHole_SapphireRoom', 7, 8, True),
 ]
 PRIMER_FLAG = 0x3F
 
@@ -55,6 +56,7 @@ PISTAS = {
     'ZAPDOS': 'En KANTO, dentro de la CENTRAL DE ENERGÍA abandonada de la RUTA 10, se ven rayos aunque no haya tormenta. Es ZAPDOS.',
     'ARTICUNO': 'En KANTO, en el fondo de las ISLAS ESPUMA, al sur de CIUDAD FUCSIA, el agua se congela sola. Allí vive ARTICUNO.',
     'HEATRAN': 'En las ISLAS SETE, en la cima del MONTE ASCUAS de ISLA PRIMA, la lava se mueve sola. Allí vive HEATRAN. Coge el SURCAMAR en el puerto de CIUDAD CARMÍN.',
+    'PALKIA': 'En las ISLAS SETE, en lo más hondo de la CUEVA PUNTEADA del VALLE de las RUINAS de ISLA EXTA, el espacio se retuerce. Allí espera PALKIA.',
     'MEWTWO': 'Al norte de CIUDAD CELESTE hay una cueva a la que solo entran los CAMPEONES. Dentro espera MEWTWO, el POKéMON creado en la MANSIÓN de CANELA.',
 }
 INVESTIGADOR = ('EverGrandeCity_PokemonCenter_1F', 2, 3)

@@ -1181,6 +1181,57 @@
 #define TRAINER_KANTO_TOBY                  1168
 #define TRAINER_KANTO_LAWSON                1169
 #define TRAINER_KANTO_LAURA                 1170
+#define TRAINER_KANTO_ROSE                  1171
+#define TRAINER_KANTO_EDWARD                1172
+#define TRAINER_KANTO_SAMIR                 1173
+#define TRAINER_KANTO_DENISE                1174
+#define TRAINER_KANTO_MIU                   1175
+#define TRAINER_KANTO_MIA                   1176
+#define TRAINER_KANTO_EARL                  1177
+#define TRAINER_KANTO_STANLY                1178
+#define TRAINER_KANTO_FOSTER                1179
+#define TRAINER_KANTO_LARRY                 1180
+#define TRAINER_KANTO_DARYL                 1181
+#define TRAINER_KANTO_HECTOR                1182
+#define TRAINER_KANTO_JACLYN                1183
+#define TRAINER_KANTO_BETHANY               1184
+#define TRAINER_KANTO_ALLISON               1185
+#define TRAINER_KANTO_GARRET                1186
+#define TRAINER_KANTO_JONAH                 1187
+#define TRAINER_KANTO_VANCE                 1188
+#define TRAINER_KANTO_NASH                  1189
+#define TRAINER_KANTO_CORDELL               1190
+#define TRAINER_KANTO_DALIA                 1191
+#define TRAINER_KANTO_JOANA                 1192
+#define TRAINER_KANTO_RILEY                 1193
+#define TRAINER_KANTO_MARCY                 1194
+#define TRAINER_KANTO_LAYTON                1195
+#define TRAINER_KANTO_GRUNT_52              1196
+#define TRAINER_KANTO_TYLOR                 1197
+#define TRAINER_KANTO_MYMO                  1198
+#define TRAINER_KANTO_NICOLE                1199
+#define TRAINER_KANTO_AVA                   1200
+#define TRAINER_KANTO_GEB                   1201
+#define TRAINER_KANTO_DARIO                 1202
+#define TRAINER_KANTO_RODETTE               1203
+#define TRAINER_KANTO_MIAH                  1204
+#define TRAINER_KANTO_EVE                   1205
+#define TRAINER_KANTO_JON                   1206
+#define TRAINER_KANTO_NICOLAS               1207
+#define TRAINER_KANTO_MADELINE              1208
+#define TRAINER_KANTO_MASON                 1209
+#define TRAINER_KANTO_CYNDY                 1210
+#define TRAINER_KANTO_EVAN                  1211
+#define TRAINER_KANTO_JACKSON               1212
+#define TRAINER_KANTO_KATELYN               1213
+#define TRAINER_KANTO_LEROY                 1214
+#define TRAINER_KANTO_MICHELLE              1215
+#define TRAINER_KANTO_LEX                   1216
+#define TRAINER_KANTO_NYA                   1217
+#define TRAINER_KANTO_BRANDON               1218
+#define TRAINER_KANTO_BENJAMIN              1219
+#define TRAINER_KANTO_EDNA                  1220
+#define TRAINER_KANTO_CLIFFORD              1221
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):
@@ -1192,7 +1243,7 @@
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     1171
+#define TRAINERS_COUNT_EMERALD     1222
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

@@ -43557,6 +43557,1677 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND",
+          "base_label": "gKantoSixIsland",
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 74,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 72,
+                "max_level": 76,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_WATER_PATH",
+          "base_label": "gKantoSixIsland_WaterPath",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_SPINARAK"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_ARIADOS"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_HOPPIP"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_JUMPLUFF"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_PSYDUCK"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MEOWTH"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_ARIADOS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_SLOWKING"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GIRAFARIG"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 74,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 72,
+                "max_level": 76,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_RUIN_VALLEY",
+          "base_label": "gKantoSixIsland_RuinValley",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_YANMA"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_WOOPER"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_QUAGSIRE"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MARILL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_AZUMARILL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SPINARAK"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_YANMEGA"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_SLOWKING"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_SUDOWOODO"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 75,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 77,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 75,
+                "max_level": 79,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 75,
+                "max_level": 79,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 77,
+                "max_level": 81,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_DOTTED_HOLE_1F",
+          "base_label": "gKantoSixIsland_DottedHole_1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_DROWZEE"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_HYPNO"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_GIRAFARIG"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_CROBAT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_DOTTED_HOLE_B1F",
+          "base_label": "gKantoSixIsland_DottedHole_B1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_DROWZEE"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_HYPNO"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GIRAFARIG"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_CROBAT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_DOTTED_HOLE_B2F",
+          "base_label": "gKantoSixIsland_DottedHole_B2F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_DROWZEE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_HYPNO"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_GIRAFARIG"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_CROBAT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_DOTTED_HOLE_B3F",
+          "base_label": "gKantoSixIsland_DottedHole_B3F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_DROWZEE"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_HYPNO"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_GIRAFARIG"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
+                "min_level": 78,
+                "max_level": 80,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 78,
+                "max_level": 80,
+                "species": "SPECIES_CROBAT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_DOTTED_HOLE_B4F",
+          "base_label": "gKantoSixIsland_DottedHole_B4F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_DROWZEE"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_HYPNO"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_GIRAFARIG"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 78,
+                "max_level": 80,
+                "species": "SPECIES_XATU"
+              },
+              {
+                "min_level": 78,
+                "max_level": 80,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
+                "min_level": 79,
+                "max_level": 81,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 79,
+                "max_level": 81,
+                "species": "SPECIES_CROBAT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_GREEN_PATH",
+          "base_label": "gKantoSixIsland_GreenPath",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_PSYDUCK"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_HOPPIP"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_SKIPLOOM"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_JUMPLUFF"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_MEOWTH"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_JUMPLUFF"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_SLOWKING"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GIRAFARIG"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 74,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 72,
+                "max_level": 76,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_PATTERN_BUSH",
+          "base_label": "gKantoSixIsland_PatternBush",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_HERACROSS"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_LEDIAN"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_ARIADOS"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_BEEDRILL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_BUTTERFREE"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_YANMA"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SCYTHER"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_HERACROSS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_FORRETRESS"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_SCIZOR"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_HERACROSS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_OUTCAST_ISLAND",
+          "base_label": "gKantoSixIsland_OutcastIsland",
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 75,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 77,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 75,
+                "max_level": 79,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 75,
+                "max_level": 79,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 77,
+                "max_level": 81,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SIX_ISLAND_ALTERING_CAVE",
+          "base_label": "gKantoSixIsland_AlteringCave",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_MAREEP"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_PINECO"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_HOUNDOUR"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_TEDDIURSA"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_AIPOM"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_SHUCKLE"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_STANTLER"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SMEARGLE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_HOUNDOOM"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND",
+          "base_label": "gKantoSevenIsland",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_MEOWTH"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SNUBBULL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_GRANBULL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SLUGMA"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MAGCARGO"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_HITMONTOP"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_GRANBULL"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_PERSIAN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TRAINER_TOWER",
+          "base_label": "gKantoSevenIsland_TrainerTower",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_GRANBULL"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MAGCARGO"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_HITMONTOP"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_MILTANK"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GRANBULL"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_FEAROW"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_HITMONTOP"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_MAGCARGO"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 76,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 78,
+                "max_level": 82,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE",
+          "base_label": "gKantoSevenIsland_SevaultCanyon_Entrance",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_MAROWAK"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_SKARMORY"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_GOLEM"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_DONPHAN"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GLIGAR"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_PUPITAR"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_GLISCOR"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_TYRANITAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_SEVAULT_CANYON",
+          "base_label": "gKantoSevenIsland_SevaultCanyon",
+          "land_mons": {
+            "encounter_rate": 21,
+            "mons": [
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MAROWAK"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_SKARMORY"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_GOLEM"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_DONPHAN"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_GLIGAR"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_PUPITAR"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_GLISCOR"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 77,
+                "max_level": 79,
+                "species": "SPECIES_TYRANITAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS",
+          "base_label": "gKantoSevenIsland_TanobyRuins",
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 76,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 74,
+                "max_level": 78,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_MANTINE"
+              },
+              {
+                "min_level": 76,
+                "max_level": 80,
+                "species": "SPECIES_KINGDRA"
+              },
+              {
+                "min_level": 78,
+                "max_level": 82,
+                "species": "SPECIES_STARMIE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_DilfordChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_LiptooChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_MoneanChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_RIXY_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_RixyChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_SCUFIB_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_ScufibChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_ViapoisChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEVEN_ISLAND_TANOBY_RUINS_WEEPTH_CHAMBER",
+          "base_label": "gKantoSevenIsland_TanobyRuins_WeepthChamber",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 54,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 53,
+                "max_level": 55,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 54,
+                "max_level": 56,
+                "species": "SPECIES_UNOWN"
+              }
+            ]
+          }
         }
       ]
     },

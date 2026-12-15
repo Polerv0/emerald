@@ -12,7 +12,7 @@ from kanto_zona6 import surf
 PUERTOS = [('Vermilion', 'SEAGALLOP_VERMILION_CITY'), ('One', 'SEAGALLOP_ONE_ISLAND'), ('Two', 'SEAGALLOP_TWO_ISLAND'),
            ('Three', 'SEAGALLOP_THREE_ISLAND'), ('Four', 'SEAGALLOP_FOUR_ISLAND'), ('Five', 'SEAGALLOP_FIVE_ISLAND'),
            ('Six', 'SEAGALLOP_SIX_ISLAND'), ('Seven', 'SEAGALLOP_SEVEN_ISLAND')]
-ULTIMO_PUERTO = 'SEAGALLOP_FIVE_ISLAND'  # islas sin convertir todavía: el marinero no zarpa hacia ellas
+ULTIMO_PUERTO = 'SEAGALLOP_SEVEN_ISLAND'  # todas las islas convertidas: el marinero zarpa a cualquier puerto
 
 FERRY_S = ''.join(f'''KantoSeagallop_EventScript_From{n}::
 	lock

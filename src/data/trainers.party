@@ -23942,6 +23942,939 @@ Level: 71
 Slowking
 Level: 72
 
+=== TRAINER_KANTO_ROSE ===
+Name: ROSA
+Class: Aroma Lady Frlg
+Pic: Aroma Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 72
+
+Bellossom
+Level: 73
+
+Roserade
+Level: 72
+
+=== TRAINER_KANTO_EDWARD ===
+Name: EDUARDO
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Mr. Mime
+Level: 72
+
+Hypno
+Level: 73
+
+Electrode
+Level: 72
+
+=== TRAINER_KANTO_SAMIR ===
+Name: SAMEL
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 72
+
+Kingdra
+Level: 73
+
+Tentacruel
+Level: 72
+
+=== TRAINER_KANTO_DENISE ===
+Name: DESIRÉ
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Starmie
+Level: 72
+
+Milotic
+Level: 73
+
+Lanturn
+Level: 72
+
+=== TRAINER_KANTO_MIU ===
+Name: MARU
+Class: Twins Frlg
+Pic: Twins Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 72
+
+Wigglytuff
+Level: 73
+
+=== TRAINER_KANTO_MIA ===
+Name: MÍA
+Class: Twins Frlg
+Pic: Twins Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Pikachu
+Level: 72
+
+Raichu
+Level: 73
+
+=== TRAINER_KANTO_EARL ===
+Name: VÍCTOR
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 73
+
+Steelix
+Level: 74
+
+Rhyperior
+Level: 73
+
+=== TRAINER_KANTO_STANLY ===
+Name: SILVANO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Graveler
+Level: 72
+
+Golem
+Level: 73
+
+Onix
+Level: 72
+
+Probopass
+Level: 73
+
+=== TRAINER_KANTO_FOSTER ===
+Name: FAUSTO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 72
+
+Golem
+Level: 73
+
+Donphan
+Level: 72
+
+=== TRAINER_KANTO_LARRY ===
+Name: LEANDRO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rhydon
+Level: 73
+
+Marowak
+Level: 74
+
+Sudowoodo
+Level: 73
+
+=== TRAINER_KANTO_DARYL ===
+Name: CIPRI
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Steelix
+Level: 73
+
+Gigalith
+Level: 74
+
+Golem
+Level: 73
+
+=== TRAINER_KANTO_HECTOR ===
+Name: HÉCTOR
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 73
+
+Kangaskhan
+Level: 74
+
+Tyranitar
+Level: 73
+
+=== TRAINER_KANTO_JACLYN ===
+Name: JACINTA
+Class: Psychic
+Pic: Psychic F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 72
+
+Xatu
+Level: 73
+
+Espeon
+Level: 72
+
+=== TRAINER_KANTO_BETHANY ===
+Name: MARISA
+Class: Pkmn Breeder Frlg
+Pic: Pokemon Breeder Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Blissey
+Level: 72
+
+Togekiss
+Level: 73
+
+Ampharos
+Level: 72
+
+=== TRAINER_KANTO_ALLISON ===
+Name: ARACELI
+Class: Pkmn Breeder Frlg
+Pic: Pokemon Breeder Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Bellossom
+Level: 72
+
+Azumarill
+Level: 73
+
+Miltank
+Level: 72
+
+=== TRAINER_KANTO_GARRET ===
+Name: GABRIEL
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Heracross
+Level: 72
+
+Scizor
+Level: 73
+
+Pinsir
+Level: 72
+
+=== TRAINER_KANTO_JONAH ===
+Name: JONÁS
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Ledian
+Level: 72
+
+Ariados
+Level: 73
+
+Yanmega
+Level: 72
+
+Forretress
+Level: 73
+
+=== TRAINER_KANTO_VANCE ===
+Name: VAN
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Beedrill
+Level: 72
+
+Butterfree
+Level: 73
+
+Venomoth
+Level: 72
+
+=== TRAINER_KANTO_NASH ===
+Name: NEMO
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 72
+
+Sandslash
+Level: 73
+
+Primeape
+Level: 72
+
+=== TRAINER_KANTO_CORDELL ===
+Name: JUACO
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Nidoking
+Level: 72
+
+Fearow
+Level: 73
+
+Raticate
+Level: 72
+
+=== TRAINER_KANTO_DALIA ===
+Name: DALILA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Jumpluff
+Level: 72
+
+Clefable
+Level: 73
+
+Granbull
+Level: 72
+
+=== TRAINER_KANTO_JOANA ===
+Name: SONIA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Butterfree
+Level: 72
+
+Ledian
+Level: 73
+
+Volbeat
+Level: 72
+
+Illumise
+Level: 73
+
+=== TRAINER_KANTO_RILEY ===
+Name: RAÚL
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Ursaring
+Level: 72
+
+Arcanine
+Level: 73
+
+Sandslash
+Level: 72
+
+=== TRAINER_KANTO_MARCY ===
+Name: MARCELA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Meganium
+Level: 72
+
+Vileplume
+Level: 73
+
+Sunflora
+Level: 72
+
+=== TRAINER_KANTO_LAYTON ===
+Name: LANTEO
+Class: Ruin Maniac Frlg
+Pic: Ruin Maniac Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 73
+
+Claydol
+Level: 74
+
+Rhyperior
+Level: 73
+
+=== TRAINER_KANTO_GRUNT_52 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom
+Level: 72
+
+Crobat
+Level: 73
+
+Muk
+Level: 72
+
+Weezing
+Level: 73
+
+=== TRAINER_KANTO_TYLOR ===
+Name: TONIO
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 72
+
+Kingler
+Level: 73
+
+Quagsire
+Level: 72
+
+Seaking
+Level: 73
+
+=== TRAINER_KANTO_MYMO ===
+Name: JUAN
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Starmie
+Level: 72
+
+Golduck
+Level: 73
+
+Poliwrath
+Level: 72
+
+=== TRAINER_KANTO_NICOLE ===
+Name: NICOLASA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Lapras
+Level: 72
+
+Dewgong
+Level: 73
+
+Vaporeon
+Level: 72
+
+=== TRAINER_KANTO_AVA ===
+Name: ALI
+Class: Sis And Bro
+Pic: Sis And Bro
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Lapras
+Level: 72
+
+Starmie
+Level: 73
+
+=== TRAINER_KANTO_GEB ===
+Name: ROS
+Class: Sis And Bro
+Pic: Sis And Bro
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Kingdra
+Level: 72
+
+Golduck
+Level: 73
+
+=== TRAINER_KANTO_DARIO ===
+Name: FERMÍN
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 73
+
+Slowbro
+Level: 74
+
+Gallade
+Level: 73
+
+=== TRAINER_KANTO_RODETTE ===
+Name: ROSANA
+Class: Psychic
+Pic: Psychic F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Gardevoir
+Level: 73
+
+Espeon
+Level: 74
+
+Bronzong
+Level: 73
+
+=== TRAINER_KANTO_MIAH ===
+Name: JAZMÍN
+Class: Aroma Lady Frlg
+Pic: Aroma Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Venusaur
+Level: 73
+
+Meganium
+Level: 74
+
+Lilligant
+Level: 73
+
+=== TRAINER_KANTO_EVE ===
+Name: ELE
+Class: Young Couple Frlg
+Pic: Young Couple Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales
+Level: 73
+
+Lopunny
+Level: 74
+
+=== TRAINER_KANTO_JON ===
+Name: RUS
+Class: Young Couple Frlg
+Pic: Young Couple Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 73
+
+Lucario
+Level: 74
+
+=== TRAINER_KANTO_NICOLAS ===
+Name: NICOLÁS
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tauros
+Level: 73
+
+Exeggutor
+Level: 74
+
+Venusaur
+Level: 73
+
+=== TRAINER_KANTO_MADELINE ===
+Name: MIRANDA
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Bellossom
+Level: 73
+
+Ninetales
+Level: 74
+
+Blissey
+Level: 73
+
+=== TRAINER_KANTO_MASON ===
+Name: MARIANO
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electrode
+Level: 73
+
+Magnezone
+Level: 74
+
+Mr. Mime
+Level: 73
+
+Porygon2
+Level: 74
+
+=== TRAINER_KANTO_CYNDY ===
+Name: CECILIA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 74
+
+Hitmonlee
+Level: 75
+
+Lucario
+Level: 74
+
+=== TRAINER_KANTO_EVAN ===
+Name: BLASCO
+Class: Tamer Frlg
+Pic: Tamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 74
+
+Sandslash
+Level: 75
+
+Ursaring
+Level: 74
+
+Arcanine
+Level: 75
+
+=== TRAINER_KANTO_JACKSON ===
+Name: JOAQUÍN
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Skarmory
+Level: 74
+
+Golem
+Level: 75
+
+Donphan
+Level: 74
+
+=== TRAINER_KANTO_KATELYN ===
+Name: CATALINA
+Class: Pkmn Ranger Frlg
+Pic: Pokemon Ranger F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Chansey
+Level: 74
+
+Tauros
+Level: 75
+
+Marowak
+Level: 74
+
+=== TRAINER_KANTO_LEROY ===
+Name: LORENZO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tyranitar
+Level: 75
+
+Salamence
+Level: 76
+
+Metagross
+Level: 75
+
+Gyarados
+Level: 76
+
+=== TRAINER_KANTO_MICHELLE ===
+Name: MICAELA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Dragonite
+Level: 75
+
+Gardevoir
+Level: 76
+
+Milotic
+Level: 75
+
+Togekiss
+Level: 76
+
+=== TRAINER_KANTO_LEX ===
+Name: LINO
+Class: Cool Couple Frlg
+Pic: Cool Couple Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Nidoking
+Level: 75
+
+Garchomp
+Level: 76
+
+Aerodactyl
+Level: 75
+
+=== TRAINER_KANTO_NYA ===
+Name: ABA
+Class: Cool Couple Frlg
+Pic: Cool Couple Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Nidoqueen
+Level: 75
+
+Kingdra
+Level: 76
+
+Ninetales
+Level: 75
+
+=== TRAINER_KANTO_BRANDON ===
+Name: BARTOLO
+Class: Ruin Maniac Frlg
+Pic: Ruin Maniac Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 74
+
+Claydol
+Level: 75
+
+Omastar
+Level: 74
+
+Kabutops
+Level: 75
+
+=== TRAINER_KANTO_BENJAMIN ===
+Name: BENJAMÍN
+Class: Ruin Maniac Frlg
+Pic: Ruin Maniac Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 74
+
+Aerodactyl
+Level: 75
+
+Steelix
+Level: 74
+
+=== TRAINER_KANTO_EDNA ===
+Name: ELSA
+Class: Painter Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Smeargle
+Level: 74
+
+Smeargle
+Level: 75
+
+Smeargle
+Level: 74
+
+=== TRAINER_KANTO_CLIFFORD ===
+Name: CLEN
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 75
+
+Persian
+Level: 76
+
+Ninetales
+Level: 75
+
+Kangaskhan
+Level: 76
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

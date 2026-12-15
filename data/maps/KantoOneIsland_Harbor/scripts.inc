@@ -77,7 +77,7 @@ KantoSeagallop_EventScript_Chosen::
 	end
 
 KantoSeagallop_EventScript_CheckDest::
-	goto_if_gt VAR_0x8006, SEAGALLOP_FIVE_ISLAND, KantoSeagallop_EventScript_NotYet
+	goto_if_gt VAR_0x8006, SEAGALLOP_SEVEN_ISLAND, KantoSeagallop_EventScript_NotYet
 KantoSeagallop_EventScript_Sail::
 	specialvar VAR_RESULT, GetSeagallopNumber
 	buffernumberstring STR_VAR_1, VAR_RESULT

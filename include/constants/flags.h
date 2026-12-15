@@ -1299,10 +1299,10 @@
 #define FLAG_KANTO_ITEM_VICTORY_ROAD_2F_FULL_RESTORE 0x4DD // Kanto (postgame)
 #define FLAG_KANTO_ITEM_VICTORY_ROAD_3F_MAX_REVIVE 0x4DE // Kanto (postgame)
 #define FLAG_KANTO_ITEM_VICTORY_ROAD_3F_TM50 0x4DF // Kanto (postgame)
-#define FLAG_UNUSED_0x4E0                                           0x4E0 // Unused Flag
-#define FLAG_UNUSED_0x4E1                                           0x4E1 // Unused Flag
-#define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
-#define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
+#define FLAG_KANTO_ITEM_ROUTE11_HP_UP 0x4E0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE11_ULTRA_BALL 0x4E1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROUTE11_MAX_REPEL 0x4E2 // Kanto (postgame)
+#define FLAG_KANTO_ROUTE16_SNORLAX 0x4E3 // Kanto (postgame)
 #define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
 #define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
 #define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag

@@ -267,10 +267,10 @@ KantoPewterCity_Gym_EventScript_GiveAerodactylite::
 }
 
 # ------------------------------------------------------------------ entrenadores (IDs desde 866)
-def party(const, name, cls, pic, mons, gender='Male', music='Male', items=None, ai='Smart Trainer', extra=''):
+def party(const, name, cls, pic, mons, gender='Male', music='Male', items=None, ai='Smart Trainer', extra='', double=False):
     t = f'=== {const} ===\nName: {name}\nClass: {cls}\nPic: {pic}\nGender: {gender}\nMusic: {music}\n'
     if items: t += 'Items: ' + ' / '.join(items) + '\n'
-    t += f'Double Battle: No\nAI: {ai}\n' + (extra + '\n' if extra else '') + '\n'
+    t += f'Double Battle: {"Yes" if double else "No"}\nAI: {ai}\n' + (extra + '\n' if extra else '') + '\n'
     for m in mons:
         t += m.strip('\n') + '\n\n'
     return (const, t)
@@ -396,3 +396,5 @@ import kanto_zona7 as _Z7
 MAPS.update(_Z7.MAPS); TRAINERS += _Z7.TRAINERS; WILD += _Z7.WILD; HEAL += _Z7.HEAL
 import kanto_zona8 as _Z8
 MAPS.update(_Z8.MAPS); TRAINERS += _Z8.TRAINERS; WILD += _Z8.WILD; HEAL += _Z8.HEAL
+import kanto_zona9 as _Z9
+MAPS.update(_Z9.MAPS); TRAINERS += _Z9.TRAINERS; WILD += _Z9.WILD; HEAL += _Z9.HEAL

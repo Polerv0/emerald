@@ -1257,6 +1257,23 @@
     "KantoPokemonLeague_LoreleisRoom",
     "KantoPokemonLeague_BrunosRoom",
     "KantoPokemonLeague_AgathasRoom",
-    "KantoPokemonLeague_LancesRoom"
+    "KantoPokemonLeague_LancesRoom",
+    "KantoRoute11",
+    "KantoRoute11_EastEntrance_1F",
+    "KantoDiglettsCave_NorthEntrance",
+    "KantoDiglettsCave_SouthEntrance",
+    "KantoDiglettsCave_B1F",
+    "KantoUndergroundPath_NorthEntrance",
+    "KantoUndergroundPath_NorthSouthTunnel",
+    "KantoUndergroundPath_SouthEntrance",
+    "KantoUndergroundPath_WestEntrance",
+    "KantoUndergroundPath_EastWestTunnel",
+    "KantoUndergroundPath_EastEntrance",
+    "KantoRoute16",
+    "KantoRoute16_NorthEntrance_1F",
+    "KantoRoute16_House",
+    "KantoRoute17",
+    "KantoRoute18",
+    "KantoRoute18_EastEntrance_1F"
   ]
 }

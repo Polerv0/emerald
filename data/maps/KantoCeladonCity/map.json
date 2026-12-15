@@ -15,6 +15,11 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
+      "map": "MAP_KANTO_ROUTE16",
+      "offset": 10,
+      "direction": "left"
+    },
+    {
       "map": "MAP_KANTO_ROUTE7",
       "offset": 10,
       "direction": "right"

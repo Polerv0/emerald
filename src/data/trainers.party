@@ -20892,6 +20892,567 @@ Nature: Adamant
 - Dragon Claw
 - Earthquake
 
+=== TRAINER_KANTO_EDDIE ===
+Name: EDU
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Raticate
+Level: 60
+
+Ekans
+Level: 61
+
+Sandslash
+Level: 60
+
+=== TRAINER_KANTO_HUGO ===
+Name: HUGUE
+Class: Gamer Frlg
+Pic: Gamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 60
+
+Hypno
+Level: 61
+
+Persian
+Level: 60
+
+=== TRAINER_KANTO_DILLON ===
+Name: DIONI
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 60
+
+Sandslash
+Level: 61
+
+Nidorino
+Level: 60
+
+=== TRAINER_KANTO_DAVE ===
+Name: DAVI
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Nidoking
+Level: 61
+
+Nidoqueen
+Level: 62
+
+=== TRAINER_KANTO_JASPER ===
+Name: JAREN
+Class: Gamer Frlg
+Pic: Gamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 61
+
+Exeggutor
+Level: 62
+
+Tangrowth
+Level: 61
+
+=== TRAINER_KANTO_DARIAN ===
+Name: DARIAN
+Class: Gamer Frlg
+Pic: Gamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Growlithe
+Level: 61
+
+Arcanine
+Level: 62
+
+Ninetales
+Level: 61
+
+=== TRAINER_KANTO_BRAXTON ===
+Name: PERICO
+Class: Engineer Frlg
+Pic: Engineer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 62
+
+Electrode
+Level: 63
+
+Klinklang
+Level: 62
+
+=== TRAINER_KANTO_YASU ===
+Name: YASU
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 62
+
+Raticate
+Level: 63
+
+Dodrio
+Level: 62
+
+=== TRAINER_KANTO_DIRK ===
+Name: GASPAR
+Class: Gamer Frlg
+Pic: Gamer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golduck
+Level: 62
+
+Clefable
+Level: 63
+
+Starmie
+Level: 62
+
+=== TRAINER_KANTO_BERNIE ===
+Name: BERNARDO
+Class: Engineer Frlg
+Pic: Engineer Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magneton
+Level: 63
+
+Electivire
+Level: 64
+
+Rotom-Heat
+Level: 63
+
+=== TRAINER_KANTO_LAO ===
+Name: LAO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 65
+
+Muk
+Level: 66
+
+Crobat
+Level: 65
+
+=== TRAINER_KANTO_KOJI ===
+Name: KOJI
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 65
+
+Primeape
+Level: 66
+
+Hitmonlee
+Level: 65
+
+=== TRAINER_KANTO_LUKE ===
+Name: LEO
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Poliwrath
+Level: 65
+
+Conkeldurr
+Level: 66
+
+Hitmonchan
+Level: 65
+
+=== TRAINER_KANTO_RUBEN ===
+Name: RUBÉN
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing-Galar
+Level: 66
+
+Skuntank
+Level: 67
+
+Toxicroak
+Level: 66
+
+=== TRAINER_KANTO_HIDEO ===
+Name: HIDEO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Muk-Alola
+Level: 66
+
+Drapion
+Level: 67
+
+=== TRAINER_KANTO_CAMRON ===
+Name: CADEL
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 66
+
+Hariyama
+Level: 67
+
+Pangoro
+Level: 66
+
+=== TRAINER_KANTO_LEA_JED ===
+Name: LIZ Y JOEL
+Class: Young Couple Frlg
+Pic: Young Couple Frlg
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Smart Trainer
+
+Clefable @ Leftovers
+Level: 66
+Ability: Magic Guard
+Nature: Calm
+- Moonblast
+- Follow Me
+- Thunder Wave
+- Moonlight
+
+Togekiss @ Sitrus Berry
+Level: 66
+Ability: Serene Grace
+Nature: Timid
+- Air Slash
+- Dazzling Gleam
+- Tailwind
+- Protect
+
+Gardevoir @ Choice Specs
+Level: 67
+Ability: Trace
+Nature: Modest
+- Psychic
+- Moonblast
+- Shadow Ball
+- Mystical Fire
+
+Gallade @ Life Orb
+Level: 67
+Ability: Sharpness
+Nature: Adamant
+- Sacred Sword
+- Psycho Cut
+- Leaf Blade
+- Protect
+
+=== TRAINER_KANTO_VIRGIL ===
+Name: VIRGILIO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 66
+
+Koffing
+Level: 67
+
+Salazzle
+Level: 66
+
+=== TRAINER_KANTO_ISAIAH ===
+Name: ISAÍAS
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 66
+
+Sawk
+Level: 67
+
+Throh
+Level: 66
+
+=== TRAINER_KANTO_RAUL ===
+Name: RALE
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Primeape
+Level: 66
+
+Annihilape
+Level: 67
+
+=== TRAINER_KANTO_NIKOLAS ===
+Name: NICO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Electrode
+Level: 67
+
+Electrode-Hisui
+Level: 68
+
+Magnezone
+Level: 67
+
+=== TRAINER_KANTO_BILLY ===
+Name: BERTO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 67
+
+Garbodor
+Level: 68
+
+Weezing
+Level: 67
+
+=== TRAINER_KANTO_JAMAL ===
+Name: JAVI
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 67
+
+Hitmontop
+Level: 68
+
+Lucario
+Level: 67
+
+=== TRAINER_KANTO_ZEEK ===
+Name: DERO
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 67
+
+Rhydon
+Level: 68
+
+Machamp
+Level: 67
+
+=== TRAINER_KANTO_COREY ===
+Name: CEFE
+Class: Cue Ball Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Hitmonlee
+Level: 68
+
+Hitmonchan
+Level: 69
+
+Hitmontop
+Level: 68
+
+=== TRAINER_KANTO_WILLIAM ===
+Name: GUILLERMO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 68
+
+Toxapex
+Level: 69
+
+Weezing
+Level: 68
+
+=== TRAINER_KANTO_JAXON ===
+Name: JULIO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 68
+
+Revavroom
+Level: 69
+
+Scolipede
+Level: 68
+
+=== TRAINER_KANTO_JACOB ===
+Name: JACOBO
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Fearow
+Level: 67
+
+Pidgeot
+Level: 68
+
+Dodrio
+Level: 67
+
+=== TRAINER_KANTO_RAMIRO ===
+Name: RAMIRO
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Staraptor
+Level: 67
+
+Talonflame
+Level: 68
+
+Noctowl
+Level: 67
+
+=== TRAINER_KANTO_WILTON ===
+Name: VALENTÍN
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeot
+Level: 68
+
+Swellow
+Level: 69
+
+Braviary
+Level: 68
+
+Corviknight
+Level: 69
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

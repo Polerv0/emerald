@@ -1018,18 +1018,48 @@
 #define TRAINER_KANTO_BRUNO                 1003
 #define TRAINER_KANTO_AGATHA                1004
 #define TRAINER_KANTO_LANCE                 1005
+#define TRAINER_KANTO_EDDIE                 1006
+#define TRAINER_KANTO_HUGO                  1007
+#define TRAINER_KANTO_DILLON                1008
+#define TRAINER_KANTO_DAVE                  1009
+#define TRAINER_KANTO_JASPER                1010
+#define TRAINER_KANTO_DARIAN                1011
+#define TRAINER_KANTO_BRAXTON               1012
+#define TRAINER_KANTO_YASU                  1013
+#define TRAINER_KANTO_DIRK                  1014
+#define TRAINER_KANTO_BERNIE                1015
+#define TRAINER_KANTO_LAO                   1016
+#define TRAINER_KANTO_KOJI                  1017
+#define TRAINER_KANTO_LUKE                  1018
+#define TRAINER_KANTO_RUBEN                 1019
+#define TRAINER_KANTO_HIDEO                 1020
+#define TRAINER_KANTO_CAMRON                1021
+#define TRAINER_KANTO_LEA_JED               1022
+#define TRAINER_KANTO_VIRGIL                1023
+#define TRAINER_KANTO_ISAIAH                1024
+#define TRAINER_KANTO_RAUL                  1025
+#define TRAINER_KANTO_NIKOLAS               1026
+#define TRAINER_KANTO_BILLY                 1027
+#define TRAINER_KANTO_JAMAL                 1028
+#define TRAINER_KANTO_ZEEK                  1029
+#define TRAINER_KANTO_COREY                 1030
+#define TRAINER_KANTO_WILLIAM               1031
+#define TRAINER_KANTO_JAXON                 1032
+#define TRAINER_KANTO_JACOB                 1033
+#define TRAINER_KANTO_RAMIRO                1034
+#define TRAINER_KANTO_WILTON                1035
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):
-// el jugador controla a uno de los dos con su equipo.
-#define TRAINER_POLER_EXHIBICION            1006
-#define TRAINER_ADRIAN_EXHIBICION           1007
+// el jugador controla a uno de los dos con su equipo. Al final del rango para no chocar con Kanto.
+#define TRAINER_POLER_EXHIBICION            1150
+#define TRAINER_ADRIAN_EXHIBICION           1151
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 7 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     1008
+#define TRAINERS_COUNT_EMERALD     1152
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

@@ -135,6 +135,13 @@
     },
     {
       "x": 17,
+      "y": 11,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_DIGLETTS_CAVE_NORTH_ENTRANCE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 17,
       "y": 22,
       "elevation": 0,
       "dest_map": "MAP_KANTO_ROUTE2_HOUSE",

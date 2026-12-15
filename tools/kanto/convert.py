@@ -159,7 +159,9 @@ def convert(name, spec, rename):
             lab = 'EventScript_CutTree'
         elif kind == 'script':
             lab = act[1]
-            if len(act) > 2: o = {'local_id': act[2], **o}
+            if len(act) > 2 and act[2]: o = {'local_id': act[2], **o}
+            if len(act) > 3:  # flag propio: el objeto desaparece cuando está activo
+                o['flag'] = act[3]; spec.setdefault('_flags', []).append(act[3])
         else:
             raise SystemExit(f'{name}: acción desconocida {kind}')
         if 'gfx' in spec.get('objects_gfx', {}).get(i, {}): o['graphics_id'] = spec['objects_gfx'][i]['gfx']

@@ -42,3 +42,87 @@ EVs: 252 Atk / 252 SpA / 6 SpD
 - Protect
 - Solar Beam
 - Dragon Claw
+
+=== PARTNER_MAY ===
+Name: AURA
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+AI: Smart Trainer
+
+Blaziken @ Blazikenite
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Speed Boost
+Nature: Adamant
+EVs: 252 Atk / 4 Def / 252 Spe
+- Flare Blitz
+- Brave Bird
+- Rock Slide
+- Protect
+
+Tyranitar @ Weakness Policy
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Sand Stream
+Nature: Adamant
+EVs: 252 HP / 252 Atk / 4 SpD
+- Rock Slide
+- Crunch
+- Ice Punch
+- Protect
+
+Salamence @ Life Orb
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Intimidate
+Nature: Naive
+EVs: 252 SpA / 4 Atk / 252 Spe
+- Fire Blast
+- Draco Meteor
+- Rock Slide
+- Protect
+
+
+=== PARTNER_BRENDAN ===
+Name: BRUNO
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+AI: Smart Trainer
+
+Gyarados @ Gyaradosite
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Intimidate
+Nature: Jolly
+EVs: 252 Atk / 4 Def / 252 Spe
+- Waterfall
+- Ice Fang
+- Dragon Dance
+- Protect
+
+Mamoswine @ Life Orb
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Thick Fat
+Nature: Adamant
+EVs: 252 Atk / 4 Def / 252 Spe
+- Icicle Crash
+- Rock Slide
+- Ice Shard
+- Protect
+
+Rhyperior @ Weakness Policy
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Solid Rock
+Nature: Adamant
+EVs: 252 HP / 252 Atk / 4 SpD
+- Rock Slide
+- High Horsepower
+- Ice Punch
+- Protect
+

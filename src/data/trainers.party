@@ -25355,6 +25355,90 @@ Level: 82
 Lucario
 Level: 83
 
+=== TRAINER_KANTO_POLER_TORRE ===
+Name: POLER
+Class: Rival
+Pic: Poler
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Manectric @ Manectite
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Lightning Rod
+Nature: Timid
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Thunderbolt
+- Overheat
+- Snarl
+- Protect
+
+Breloom @ Focus Sash
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Technician
+Nature: Jolly
+EVs: 252 Atk / 4 Def / 252 Spe
+- Spore
+- Mach Punch
+- Bullet Seed
+- Rock Slide
+
+Swellow @ Flame Orb
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Guts
+Nature: Jolly
+EVs: 252 Atk / 4 Def / 252 Spe
+- Facade
+- Brave Bird
+- Quick Attack
+- Protect
+
+=== TRAINER_KANTO_ADRIAN_TORRE ===
+Name: ADRIAN
+Class: Champion
+Pic: Adrian
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Togekiss @ Sitrus Berry
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Serene Grace
+Nature: Bold
+EVs: 252 HP / 252 Def / 4 SpD
+- Follow Me
+- Air Slash
+- Dazzling Gleam
+- Protect
+
+Sceptile @ Sceptilite
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Overgrow
+Nature: Timid
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Protect
+
+Volcarona @ Lum Berry
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Flame Body
+Nature: Timid
+EVs: 252 SpA / 4 SpD / 252 Spe
+- Quiver Dance
+- Heat Wave
+- Bug Buzz
+- Protect
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

@@ -5093,6 +5093,9 @@ u16 GetBattleBGM(void)
 {
     if (IsExhibitionBattle())
         return MUS_VS_POLER_ADRIAN;
+    // Reto final de la TORRE DESAFÍO: POLER y ADRIAN juntos
+    if (HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && TRAINER_BATTLE_PARAM.opponentA == TRAINER_KANTO_POLER_TORRE)
+        return MUS_VS_POLER_ADRIAN;
     if (HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK)
      && TRAINER_BATTLE_PARAM.opponentA >= TRAINER_POLER_FIRST && TRAINER_BATTLE_PARAM.opponentA <= TRAINER_POLER_LAST)
         return MUS_VS_POLER;

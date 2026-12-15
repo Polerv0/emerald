@@ -43,7 +43,6 @@ KantoSevenIsland_PokemonCenter_1F_Text_Obj2:
 	.string "Pero no sé las rutas que cubren.$"
 
 KantoSevenIsland_PokemonCenter_1F_Text_Obj3:
-	.string "La TORRE DESAFÍO está cerrada por\n"
-	.string "obras.\p"
-	.string "¡Qué rabia! Con lo que me apetecía ir...$"
+	.string "Si te sientes con fuerzas, deberías\n"
+	.string "visitar la TORRE DESAFÍO.$"
 

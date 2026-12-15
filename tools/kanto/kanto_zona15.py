@@ -1,7 +1,7 @@
 # Kanto (postgame), tanda 15: ISLAS SETE 6-7 (ISLA EXTA e ISLA SÉTIMA). Última tanda de las islas.
 # Textos: los oficiales de RojoFuego en español (pokefirered, rama pret_europe), adaptados al postgame:
 # sin el ZAFIRO ni el TEAM ROCKET de la historia, sin el puzle de la LLAVE SETE (las cámaras están abiertas
-# y UNOWN aparece desde el principio) y con la TORRE DESAFÍO cerrada (no está convertida).
+# y UNOWN aparece desde el principio). La TORRE DESAFÍO por dentro está en kanto_zona16.
 from kanto_maps import simple
 from kanto_zona3 import wild
 from kanto_zona6 import surf
@@ -148,7 +148,7 @@ MAPS = {
 'KantoSevenIsland_PokemonCenter_1F': pc1f('KantoSevenIsland_PokemonCenter_1F', 'SevenIsland_PokemonCenter_1F_Frlg', 'HEAL_LOCATION_KANTO_SEVEN_ISLAND', {
     1: ('npc', 'En la isla, ocurren distintas cosas según las conexiones.|¿Que qué son las conexiones?|Eso tendrás que descubrirlo sin ayuda de nadie.'),
     2: ('npc', '¿Has venido a bordo del SURCAMAR?|Creo que en total hay diez barcos rápidos de esos.|Pero no sé las rutas que cubren.'),
-    3: ('npc', 'La TORRE DESAFÍO está cerrada por obras.|¡Qué rabia! Con lo que me apetecía ir...'),
+    3: ('npc', 'Si te sientes con fuerzas, deberías visitar la TORRE DESAFÍO.'),
 }),
 'KantoSevenIsland_TrainerTower': dict(
     src='SevenIsland_TrainerTower_Frlg',
@@ -156,7 +156,7 @@ MAPS = {
         0: ('trainer', 'TRAINER_KANTO_DARIO', 'He notado que te acercabas.', 'Me rindo...', 'Siento que te vas a encontrar con mucha gente.|Establecerás cierta conexión mediante una extraña fuerza.'),
         1: ('trainer', 'TRAINER_KANTO_RODETTE', 'En alguna parte de esta isla, hay extraños POKéMON durmiendo.', '¡Tú sí que sabes entrenar POKéMON!', 'En alguna parte de esta isla, hay extraños POKéMON durmiendo.|¿Te estarán esperando?'),
     },
-    signs={3: 'TORRE DESAFÍO|Cerrada por obras. ¡Disculpen las molestias!', 4: 'HACIA LA TORRE DESAFÍO'},
+    signs={3: 'ENTRADA A LA TORRE DESAFÍO|¡A por todas, ENTRENADORES!', 4: 'HACIA LA TORRE DESAFÍO'},
 ),
 'KantoSevenIsland_SevaultCanyon_Entrance': dict(
     src='SevenIsland_SevaultCanyon_Entrance_Frlg',

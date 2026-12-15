@@ -24875,6 +24875,486 @@ Level: 75
 Kangaskhan
 Level: 76
 
+=== TRAINER_KANTO_TT_1A ===
+Name: ÓSCAR
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 74
+
+Starmie
+Level: 75
+
+Jolteon
+Level: 74
+
+=== TRAINER_KANTO_TT_1B ===
+Name: NURIA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Clefable
+Level: 74
+
+Wigglytuff
+Level: 75
+
+Togekiss
+Level: 74
+
+=== TRAINER_KANTO_TT_1C ===
+Name: BRUNO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 75
+
+Steelix
+Level: 76
+
+Rhyperior
+Level: 75
+
+=== TRAINER_KANTO_TT_2A ===
+Name: ALBA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Venusaur
+Level: 75
+
+Bellossom
+Level: 76
+
+Ludicolo
+Level: 75
+
+=== TRAINER_KANTO_TT_2B ===
+Name: ROBER
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Ursaring
+Level: 75
+
+Sandslash
+Level: 76
+
+Ninetales
+Level: 75
+
+=== TRAINER_KANTO_TT_2C ===
+Name: KENJI
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 76
+
+Hitmontop
+Level: 77
+
+Lucario
+Level: 76
+
+Conkeldurr
+Level: 77
+
+=== TRAINER_KANTO_TT_3A ===
+Name: ESTELA
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Gengar
+Level: 76
+
+Mismagius
+Level: 77
+
+Chandelure
+Level: 76
+
+=== TRAINER_KANTO_TT_3B ===
+Name: ALFONSO
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 76
+
+Arcanine
+Level: 77
+
+Kangaskhan
+Level: 76
+
+=== TRAINER_KANTO_TT_3C ===
+Name: LUCÍA
+Class: Beauty
+Pic: Beauty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Milotic
+Level: 77
+
+Vaporeon
+Level: 78
+
+Lopunny
+Level: 77
+
+=== TRAINER_KANTO_TT_4A ===
+Name: HAYATE
+Class: Ninja Boy
+Pic: Ninja Boy
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 77
+
+Weavile
+Level: 78
+
+Greninja
+Level: 77
+
+=== TRAINER_KANTO_TT_4B ===
+Name: IRENE
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Sylveon
+Level: 77
+
+Gardevoir
+Level: 78
+
+Azumarill
+Level: 77
+
+=== TRAINER_KANTO_TT_4C ===
+Name: TEO
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 78
+
+Espeon
+Level: 79
+
+Slowking
+Level: 78
+
+Bronzong
+Level: 79
+
+=== TRAINER_KANTO_TT_5A ===
+Name: AMPARO
+Class: Expert
+Pic: Expert F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Blissey
+Level: 78
+
+Machamp
+Level: 79
+
+Gyarados
+Level: 78
+
+=== TRAINER_KANTO_TT_5B ===
+Name: VERA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Dragonite
+Level: 78
+
+Ninetales
+Level: 79
+
+Lapras
+Level: 78
+
+=== TRAINER_KANTO_TT_5C ===
+Name: CRISTIAN
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Rhyperior
+Level: 79
+
+Kangaskhan
+Level: 80
+
+Tyranitar
+Level: 79
+
+Aerodactyl
+Level: 80
+
+=== TRAINER_KANTO_TT_6A ===
+Name: RIKI
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Hariyama
+Level: 79
+
+Breloom
+Level: 80
+
+Gallade
+Level: 79
+
+Hitmonlee
+Level: 80
+
+=== TRAINER_KANTO_TT_6B ===
+Name: MARINA
+Class: Beauty
+Pic: Beauty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Milotic
+Level: 79
+
+Togekiss
+Level: 80
+
+Ninetales
+Level: 79
+
+Primarina
+Level: 80
+
+=== TRAINER_KANTO_TT_6C ===
+Name: ANSELMO
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Machamp
+Level: 80
+
+Snorlax
+Level: 81
+
+Heracross
+Level: 80
+
+Scizor
+Level: 81
+
+=== TRAINER_KANTO_TT_7A ===
+Name: GERARDO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Salamence
+Level: 80
+
+Metagross
+Level: 81
+
+Gyarados
+Level: 80
+
+Magnezone
+Level: 81
+
+=== TRAINER_KANTO_TT_7B ===
+Name: SELENE
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Gengar
+Level: 80
+
+Dusknoir
+Level: 81
+
+Spiritomb
+Level: 80
+
+Aegislash
+Level: 81
+
+=== TRAINER_KANTO_TT_7C ===
+Name: FAUSTINO
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 81
+
+Metagross
+Level: 82
+
+Gardevoir
+Level: 81
+
+Starmie
+Level: 82
+
+=== TRAINER_KANTO_TT_8A ===
+Name: CARMELA
+Class: Expert
+Pic: Expert F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Blissey
+Level: 81
+
+Gyarados
+Level: 82
+
+Alakazam
+Level: 81
+
+Dragonite
+Level: 82
+
+Scizor
+Level: 81
+
+=== TRAINER_KANTO_TT_8B ===
+Name: VALERIA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Garchomp
+Level: 81
+
+Gardevoir
+Level: 82
+
+Volcarona
+Level: 81
+
+Milotic
+Level: 82
+
+Togekiss
+Level: 81
+
+=== TRAINER_KANTO_TT_8C ===
+Name: MARCOS
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Tyranitar
+Level: 82
+
+Metagross
+Level: 83
+
+Salamence
+Level: 82
+
+Gyarados
+Level: 83
+
+Garchomp
+Level: 82
+
+Lucario
+Level: 83
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

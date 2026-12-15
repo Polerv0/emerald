@@ -258,6 +258,8 @@ KANTO_DESTINOS = [
     ('16_Kanto_Gimnasio_Isla_Canela_Blaine', 'MAP_KANTO_CINNABAR_ISLAND', 20, 5, 'HEAL_LOCATION_KANTO_CINNABAR_ISLAND', 140000, 77),
     ('17_Kanto_Gimnasio_Ciudad_Verde_Giovanni', 'MAP_KANTO_VIRIDIAN_CITY', 36, 11, 'HEAL_LOCATION_KANTO_VIRIDIAN_CITY', 150000, 79),
     ('18_Kanto_Liga_Meseta_Anil', 'MAP_KANTO_INDIGO_PLATEAU_EXTERIOR', 11, 7, 'HEAL_LOCATION_KANTO_INDIGO_PLATEAU', 170000, 83),
+    # 19: las ocho medallas de Kanto, junto al marinero del SURCAMAR (ISLAS SETE y TORRE DESAFÍO)
+    ('19_Islas_Sete_Puerto_Carmin', 'MAP_KANTO_VERMILION_CITY', 24, 31, 'HEAL_LOCATION_KANTO_VERMILION_CITY', 200000, 85),
 ]
 KANTO_LIDERES = [('BROCK', 'AERODACTYLITE'), ('MISTY', 'SLOWBRONITE'), ('LT_SURGE', 'EELEKTROSSITE'),
                  ('ERIKA', 'VICTREEBELITE'), ('KOGA', 'GLIMMORANITE'), ('SABRINA', 'MEOWSTICITE'),
@@ -284,15 +286,15 @@ def salon_de_la_fama():
 
 
 def codigo_kanto(n):
-    """Partida 10-18: Hoenn completo (estado de la 9 + Salón de la Fama) y las medallas de Kanto anteriores."""
-    k = n - 10                       # medallas de Kanto ya ganadas
-    nivel = KANTO_DESTINOS[k][6]
+    """Partida 10-19: Hoenn completo (estado de la 9 + Salón de la Fama) y las medallas de Kanto anteriores."""
+    k = min(n - 10, len(KANTO_LIDERES))  # medallas de Kanto ya ganadas (la 19 tiene las ocho)
+    nivel = KANTO_DESTINOS[n - 10][6]
     base = codigo(9, equipo=False)
     c = base + salon_de_la_fama()
     for i in range(k):
         lider, piedra = KANTO_LIDERES[i]
         c.append(f'FlagSet(FLAG_KANTO_BADGE0{i + 1}_GET); FlagSet(FLAG_KANTO_RECEIVED_{piedra}); '
-                 f'AddBagItem(ITEM_{piedra}, 1); FlagSet(TRAINER_FLAGS_START + TRAINER_KANTO_{lider});')
+                 f'AddBagItem(ITEM_{piedra}, 1); FlagSet(TRAINER_FLAG(TRAINER_KANTO_{lider}));')
     c.append(f'AddBagItem(ITEM_FULL_RESTORE, {5 + 2 * k}); AddBagItem(ITEM_MAX_REVIVE, {3 + k}); AddBagItem(ITEM_ULTRA_BALL, 20);')
     # mismo equipo que en la Liga de HOENN, subido de nivel
     sube = nivel - EQUIPOS[8][0][1]
@@ -541,7 +543,7 @@ def guardar(n, rom, sav):
 
 def main():
     os.makedirs(TMP, exist_ok=True)
-    cuales = [int(a) for a in sys.argv[1:]] or list(range(1, 19))
+    cuales = [int(a) for a in sys.argv[1:]] or list(range(1, len(DESTINOS) + 1))
     for n in cuales:
         carpeta = DESTINOS[n - 1][0]
         rom = f'{TMP}/partida_{n}.gba'

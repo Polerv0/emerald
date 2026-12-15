@@ -1232,6 +1232,30 @@
 #define TRAINER_KANTO_BENJAMIN              1219
 #define TRAINER_KANTO_EDNA                  1220
 #define TRAINER_KANTO_CLIFFORD              1221
+#define TRAINER_KANTO_TT_1A                 1222
+#define TRAINER_KANTO_TT_1B                 1223
+#define TRAINER_KANTO_TT_1C                 1224
+#define TRAINER_KANTO_TT_2A                 1225
+#define TRAINER_KANTO_TT_2B                 1226
+#define TRAINER_KANTO_TT_2C                 1227
+#define TRAINER_KANTO_TT_3A                 1228
+#define TRAINER_KANTO_TT_3B                 1229
+#define TRAINER_KANTO_TT_3C                 1230
+#define TRAINER_KANTO_TT_4A                 1231
+#define TRAINER_KANTO_TT_4B                 1232
+#define TRAINER_KANTO_TT_4C                 1233
+#define TRAINER_KANTO_TT_5A                 1234
+#define TRAINER_KANTO_TT_5B                 1235
+#define TRAINER_KANTO_TT_5C                 1236
+#define TRAINER_KANTO_TT_6A                 1237
+#define TRAINER_KANTO_TT_6B                 1238
+#define TRAINER_KANTO_TT_6C                 1239
+#define TRAINER_KANTO_TT_7A                 1240
+#define TRAINER_KANTO_TT_7B                 1241
+#define TRAINER_KANTO_TT_7C                 1242
+#define TRAINER_KANTO_TT_8A                 1243
+#define TRAINER_KANTO_TT_8B                 1244
+#define TRAINER_KANTO_TT_8C                 1245
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):
@@ -1243,7 +1267,7 @@
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     1222
+#define TRAINERS_COUNT_EMERALD     1246
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG

@@ -1548,7 +1548,7 @@
 #define FLAG_KANTO_ITEM_SEVEN_ISLAND_SEVAULT_CANYON_MAX_ELIXIR                           (SYSTEM_FLAGS + 0xAB) // Kanto (postgame)
 #define FLAG_KANTO_ITEM_SEVEN_ISLAND_SEVAULT_CANYON_NUGGET                           (SYSTEM_FLAGS + 0xAC) // Kanto (postgame)
 #define FLAG_KANTO_ITEM_SEVEN_ISLAND_SEVAULT_CANYON_HOUSE_LUCKY_PUNCH                           (SYSTEM_FLAGS + 0xAD) // Kanto (postgame)
-#define FLAG_UNUSED_0x90E                           (SYSTEM_FLAGS + 0xAE) // Unused Flag
+#define FLAG_KANTO_TRAINER_TOWER_PRIZE                           (SYSTEM_FLAGS + 0xAE) // Kanto (postgame)
 #define FLAG_UNUSED_0x90F                           (SYSTEM_FLAGS + 0xAF) // Unused Flag
 #define FLAG_UNUSED_0x910                           (SYSTEM_FLAGS + 0xB0) // Unused Flag
 #define FLAG_UNUSED_0x911                           (SYSTEM_FLAGS + 0xB1) // Unused Flag

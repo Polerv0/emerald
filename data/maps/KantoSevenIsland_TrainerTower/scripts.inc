@@ -47,9 +47,8 @@ KantoSevenIsland_TrainerTower_Text_Obj1_After:
 	.string "¿Te estarán esperando?$"
 
 KantoSevenIsland_TrainerTower_Text_Sign3:
-	.string "TORRE DESAFÍO\p"
-	.string "Cerrada por obras. ¡Disculpen las\n"
-	.string "molestias!$"
+	.string "ENTRADA A LA TORRE DESAFÍO\p"
+	.string "¡A por todas, ENTRENADORES!$"
 
 KantoSevenIsland_TrainerTower_Text_Sign4:
 	.string "HACIA LA TORRE DESAFÍO$"

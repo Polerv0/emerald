@@ -1473,6 +1473,16 @@
     "KantoSevenIsland_TanobyRuins_RixyChamber",
     "KantoSevenIsland_TanobyRuins_ScufibChamber",
     "KantoSevenIsland_TanobyRuins_ViapoisChamber",
-    "KantoSevenIsland_TanobyRuins_WeepthChamber"
+    "KantoSevenIsland_TanobyRuins_WeepthChamber",
+    "KantoTrainerTower_Lobby",
+    "KantoTrainerTower_1F",
+    "KantoTrainerTower_2F",
+    "KantoTrainerTower_3F",
+    "KantoTrainerTower_4F",
+    "KantoTrainerTower_5F",
+    "KantoTrainerTower_6F",
+    "KantoTrainerTower_7F",
+    "KantoTrainerTower_8F",
+    "KantoTrainerTower_Roof"
   ]
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sprites de espaldas de POLER y ADRIAN para la exhibición de Ciudad Algaria
 (el jugador combate como uno de ellos). Recoloreados a partir de los de STEVEN
-(POLER: pelo negro y sudadera verde) y WALLY (ADRIAN: rubio y camiseta roja).
+(POLER: pelo negro y cazadora roja) y WALLY (ADRIAN: rubio y camiseta roja).
 Mismo formato que el original: 64x256 indexado, 4 fotogramas.
 
 Uso: python3 tools/poler/espaldas.py  (desde la raíz del repo)."""
@@ -10,7 +10,7 @@ from PIL import Image
 SPRITES = {
     'poler': ('steven', {
         9: (90, 90, 110), 10: (41, 41, 54), 11: (16, 16, 24),     # pelo negro
-        7: (72, 152, 72), 8: (40, 104, 48),                       # sudadera verde
+        7: (236, 74, 66), 8: (184, 36, 44),                       # cazadora roja
         5: (82, 82, 90), 6: (49, 49, 57),                         # ojo y sombras de la cara (antes compartían color con el traje)
     }, {7: 5, 8: 6}),
     'adrian': ('wally', {

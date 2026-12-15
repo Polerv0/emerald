@@ -1240,6 +1240,8 @@ struct SaveBlock1
 #endif
     u32 extraFlagsMagic;                         // EXTRA_FLAGS_MAGIC cuando están inicializados
     u8 extraFlags[EXTRA_FLAGS_COUNT / 8];        // EXTRA_FLAGS_START... (objetos ocultos de Kanto)
+    u32 trainerFlagsExtMagic;                    // TRAINER_FLAGS_EXT_MAGIC cuando están inicializados
+    u8 trainerFlagsExt[TRAINER_FLAGS_EXT_COUNT / 8]; // TRAINER_FLAGS_EXT_START... (entrenadores >= MAX_TRAINERS_COUNT)
     // sizeof: 0x3???
 };
 

@@ -328,19 +328,27 @@ def replace_between(path, begin, end, content, anchor_after=None, anchor_before=
 def write_trainers():
     ids, party = '', ''
     first = 866
+    # Ids ya usados fuera del bloque de Kanto (p. ej. la exhibición de POLER/ADRIAN): se saltan.
+    op = open(P('include/constants/opponents.h')).read()
+    a, b = op.index('// KANTO_ENTRENADORES_INICIO'), op.index('// KANTO_ENTRENADORES_FIN')
+    fuera = op[:a] + op[b:]
+    reservados = {int(n) for n in re.findall(r'#define TRAINER_\w+\s+(\d+)', fuera)}
     # Nombres oficiales en español (Rojo Fuego europeo, pokefirered rama pret_europe)
     nombres = json.load(open(os.path.join(os.path.dirname(__file__), 'nombres_es.json'), encoding='utf-8'))
-    for n, (const, text) in enumerate(K.TRAINERS):
+    tid = first
+    for const, text in K.TRAINERS:
+        while tid in reservados: tid += 1
         if const in nombres:
             text = re.sub(r'^Name: .*$', 'Name: ' + nombres[const], text, count=1, flags=re.M)
-        ids += f'#define {const:<36}{first + n}\n'
+        ids += f'#define {const:<36}{tid}\n'
         party += text.strip('\n') + '\n\n'
-    count = first + len(K.TRAINERS)
+        tid += 1
+    count = tid
     replace_between(P('include/constants/opponents.h'), '// KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py)',
                     '// KANTO_ENTRENADORES_FIN', ids, anchor_before='// NOTE: Because each Trainer uses a flag')
     op = open(P('include/constants/opponents.h')).read()
     # Cuenta también los entrenadores definidos después de Kanto (exhibición POLER/ADRIAN)
-    count = max([count] + [int(n) + 1 for n in re.findall(r'#define TRAINER_\w+\s+(\d+)', op) if int(n) < 1152])
+    count = max([count] + [int(n) + 1 for n in re.findall(r'#define TRAINER_\w+\s+(\d+)', op)])
     op = re.sub(r'#define TRAINERS_COUNT_EMERALD\s+\d+', f'#define TRAINERS_COUNT_EMERALD     {count}', op)
     open(P('include/constants/opponents.h'), 'w').write(op)
     replace_between(P('src/data/trainers.party'), '/* KANTO_ENTRENADORES_INICIO (generado por tools/kanto/convert.py) */',

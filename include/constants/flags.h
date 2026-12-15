@@ -1520,24 +1520,24 @@
 #define FLAG_KANTO_ITEM_THREE_ISLAND_BERRY_FOREST_MAX_ETHER                           (SYSTEM_FLAGS + 0x8F) // Kanto (postgame)
 #define FLAG_KANTO_ITEM_THREE_ISLAND_BERRY_FOREST_FULL_HEAL                           (SYSTEM_FLAGS + 0x90) // Kanto (postgame)
 #define FLAG_KANTO_ITEM_THREE_ISLAND_BERRY_FOREST_MAX_ELIXIR                           (SYSTEM_FLAGS + 0x91) // Kanto (postgame)
-#define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
-#define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag
-#define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
-#define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
-#define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
-#define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag
-#define FLAG_UNUSED_0x8F8                           (SYSTEM_FLAGS + 0x98) // Unused Flag
-#define FLAG_UNUSED_0x8F9                           (SYSTEM_FLAGS + 0x99) // Unused Flag
-#define FLAG_UNUSED_0x8FA                           (SYSTEM_FLAGS + 0x9A) // Unused Flag
-#define FLAG_UNUSED_0x8FB                           (SYSTEM_FLAGS + 0x9B) // Unused Flag
-#define FLAG_UNUSED_0x8FC                           (SYSTEM_FLAGS + 0x9C) // Unused Flag
-#define FLAG_UNUSED_0x8FD                           (SYSTEM_FLAGS + 0x9D) // Unused Flag
-#define FLAG_UNUSED_0x8FE                           (SYSTEM_FLAGS + 0x9E) // Unused Flag
-#define FLAG_UNUSED_0x8FF                           (SYSTEM_FLAGS + 0x9F) // Unused Flag
-#define FLAG_UNUSED_0x900                           (SYSTEM_FLAGS + 0xA0) // Unused Flag
-#define FLAG_UNUSED_0x901                           (SYSTEM_FLAGS + 0xA1) // Unused Flag
-#define FLAG_UNUSED_0x902                           (SYSTEM_FLAGS + 0xA2) // Unused Flag
-#define FLAG_UNUSED_0x903                           (SYSTEM_FLAGS + 0xA3) // Unused Flag
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_STAR_PIECE                           (SYSTEM_FLAGS + 0x92) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_STARDUST                           (SYSTEM_FLAGS + 0x93) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_ICEFALL_CAVE_1F_ULTRA_BALL                           (SYSTEM_FLAGS + 0x94) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_ICEFALL_CAVE_1F_HM07                           (SYSTEM_FLAGS + 0x95) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_ICEFALL_CAVE_B1F_FULL_RESTORE                           (SYSTEM_FLAGS + 0x96) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FOUR_ISLAND_ICEFALL_CAVE_B1F_NEVER_MELT_ICE                           (SYSTEM_FLAGS + 0x97) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_MEADOW_MAX_POTION                           (SYSTEM_FLAGS + 0x98) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_MEADOW_PP_UP                           (SYSTEM_FLAGS + 0x99) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_BIG_PEARL                           (SYSTEM_FLAGS + 0x9A) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_TM36                           (SYSTEM_FLAGS + 0x9B) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_PEARL                           (SYSTEM_FLAGS + 0x9C) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_ROCKET_WAREHOUSE_UP_GRADE                           (SYSTEM_FLAGS + 0x9D) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_MEMORIAL_PILLAR_METAL_COAT                           (SYSTEM_FLAGS + 0x9E) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_LOST_CAVE_ROOM10_SILK_SCARF                           (SYSTEM_FLAGS + 0x9F) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_LOST_CAVE_ROOM11_LAX_INCENSE                           (SYSTEM_FLAGS + 0xA0) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_LOST_CAVE_ROOM12_SEA_INCENSE                           (SYSTEM_FLAGS + 0xA1) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_LOST_CAVE_ROOM13_MAX_REVIVE                           (SYSTEM_FLAGS + 0xA2) // Kanto (postgame)
+#define FLAG_KANTO_ITEM_FIVE_ISLAND_LOST_CAVE_ROOM14_RARE_CANDY                           (SYSTEM_FLAGS + 0xA3) // Kanto (postgame)
 #define FLAG_UNUSED_0x904                           (SYSTEM_FLAGS + 0xA4) // Unused Flag
 #define FLAG_UNUSED_0x905                           (SYSTEM_FLAGS + 0xA5) // Unused Flag
 #define FLAG_UNUSED_0x906                           (SYSTEM_FLAGS + 0xA6) // Unused Flag
@@ -1647,6 +1647,13 @@
 #define EXTRA_FLAGS_START                       0x2000
 #define EXTRA_FLAGS_COUNT                       256
 #define EXTRA_FLAGS_MAGIC                       0x464C4147
+// Flags de entrenador para los ids >= MAX_TRAINERS_COUNT (Kanto e ISLAS SETE): ampliar MAX_TRAINERS_COUNT
+// movería los flags de sistema y rompería las partidas, así que van en otro bloque al final de SaveBlock1.
+#define TRAINER_FLAGS_EXT_START                 0x2100
+#define TRAINER_FLAGS_EXT_COUNT                 256
+#define TRAINER_FLAGS_EXT_MAGIC                 0x54524E52
+#define TRAINER_FLAG(trainerId) ((trainerId) < MAX_TRAINERS_COUNT ? TRAINER_FLAGS_START + (trainerId) \
+                                 : TRAINER_FLAGS_EXT_START + (trainerId) - MAX_TRAINERS_COUNT)
 
 // KANTO_OCULTOS_INICIO
 #define FLAG_KANTO_HIDDEN_VIRIDIAN_FOREST_POTION                     (EXTRA_FLAGS_START + 0x00)
@@ -1802,6 +1809,18 @@
 #define FLAG_KANTO_HIDDEN_THREE_ISLAND_BERRY_FOREST_PERSIM_BERRY     (EXTRA_FLAGS_START + 0x96)
 #define FLAG_KANTO_HIDDEN_THREE_ISLAND_BERRY_FOREST_PINAP_BERRY      (EXTRA_FLAGS_START + 0x97)
 #define FLAG_KANTO_HIDDEN_THREE_ISLAND_BERRY_FOREST_LUM_BERRY        (EXTRA_FLAGS_START + 0x98)
+#define FLAG_KANTO_HIDDEN_FOUR_ISLAND_PEARL                          (EXTRA_FLAGS_START + 0x99)
+#define FLAG_KANTO_HIDDEN_FOUR_ISLAND_ULTRA_BALL                     (EXTRA_FLAGS_START + 0x9A)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_ROCKET_WAREHOUSE_NEST_BALL     (EXTRA_FLAGS_START + 0x9B)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_ROCKET_WAREHOUSE_NET_BALL      (EXTRA_FLAGS_START + 0x9C)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_MEMORIAL_PILLAR_BIG_PEARL      (EXTRA_FLAGS_START + 0x9D)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_MEMORIAL_PILLAR_RAZZ_BERRY     (EXTRA_FLAGS_START + 0x9E)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_MEMORIAL_PILLAR_SITRUS_BERRY   (EXTRA_FLAGS_START + 0x9F)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_MEMORIAL_PILLAR_BLUK_BERRY     (EXTRA_FLAGS_START + 0xA0)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_RESORT_GORGEOUS_NEST_BALL      (EXTRA_FLAGS_START + 0xA1)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_RESORT_GORGEOUS_STARDUST       (EXTRA_FLAGS_START + 0xA2)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_RESORT_GORGEOUS_STAR_PIECE     (EXTRA_FLAGS_START + 0xA3)
+#define FLAG_KANTO_HIDDEN_FIVE_ISLAND_RESORT_GORGEOUS_STARDUST_B     (EXTRA_FLAGS_START + 0xA4)
 // KANTO_OCULTOS_FIN
 
 #define SPECIAL_FLAGS_START                     0x4000

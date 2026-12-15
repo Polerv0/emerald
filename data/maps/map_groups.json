@@ -76,7 +76,8 @@
     "gMapGroup_IndoorSixIslandRoute_Frlg",
     "gMapGroup_IndoorSevenIslandRoute_Frlg",
     "gMapGroup_KantoPostgame",
-    "gMapGroup_KantoPostgame2"
+    "gMapGroup_KantoPostgame2",
+    "gMapGroup_KantoPostgame3"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1394,6 +1395,46 @@
     "KantoThreeIsland_Port",
     "KantoThreeIsland_DunsparceTunnel",
     "KantoThreeIsland_BondBridge",
-    "KantoThreeIsland_BerryForest"
+    "KantoThreeIsland_BerryForest",
+    "KantoFourIsland",
+    "KantoFourIsland_Harbor",
+    "KantoFourIsland_House1",
+    "KantoFourIsland_House2",
+    "KantoFourIsland_PokemonDayCare",
+    "KantoFourIsland_LoreleisHouse",
+    "KantoFourIsland_Mart",
+    "KantoFourIsland_PokemonCenter_1F",
+    "KantoFourIsland_IcefallCave_Entrance",
+    "KantoFourIsland_IcefallCave_1F",
+    "KantoFourIsland_IcefallCave_B1F",
+    "KantoFourIsland_IcefallCave_Back",
+    "KantoFiveIsland",
+    "KantoFiveIsland_Harbor",
+    "KantoFiveIsland_House1",
+    "KantoFiveIsland_House2",
+    "KantoFiveIsland_PokemonCenter_1F",
+    "KantoFiveIsland_Meadow",
+    "KantoFiveIsland_RocketWarehouse",
+    "KantoFiveIsland_MemorialPillar",
+    "KantoFiveIsland_WaterLabyrinth",
+    "KantoFiveIsland_ResortGorgeous",
+    "KantoFiveIsland_ResortGorgeous_House",
+    "KantoFiveIsland_LostCave_Entrance",
+    "KantoFiveIsland_LostCave_Room1",
+    "KantoFiveIsland_LostCave_Room4",
+    "KantoFiveIsland_LostCave_Room10"
+  ],
+  "gMapGroup_KantoPostgame3": [
+    "KantoFiveIsland_LostCave_Room11",
+    "KantoFiveIsland_LostCave_Room12",
+    "KantoFiveIsland_LostCave_Room13",
+    "KantoFiveIsland_LostCave_Room14",
+    "KantoFiveIsland_LostCave_Room2",
+    "KantoFiveIsland_LostCave_Room3",
+    "KantoFiveIsland_LostCave_Room5",
+    "KantoFiveIsland_LostCave_Room6",
+    "KantoFiveIsland_LostCave_Room7",
+    "KantoFiveIsland_LostCave_Room8",
+    "KantoFiveIsland_LostCave_Room9"
   ]
 }

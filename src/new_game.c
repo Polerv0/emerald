@@ -204,6 +204,8 @@ void NewGameInitData(void)
     gSaveBlock3Ptr->bagStorageMagic = BAG_STORAGE_MAGIC;
     memset(gSaveBlock1Ptr->extraFlags, 0, sizeof(gSaveBlock1Ptr->extraFlags));
     gSaveBlock1Ptr->extraFlagsMagic = EXTRA_FLAGS_MAGIC;
+    memset(gSaveBlock1Ptr->trainerFlagsExt, 0, sizeof(gSaveBlock1Ptr->trainerFlagsExt));
+    gSaveBlock1Ptr->trainerFlagsExtMagic = TRAINER_FLAGS_EXT_MAGIC;
     ClearBag();
     NewGameInitPCItems();
     ClearPokeblocks();

@@ -1159,6 +1159,28 @@
 #define TRAINER_KANTO_TISHA                 1144
 #define TRAINER_KANTO_JOY                   1145
 #define TRAINER_KANTO_MEG                   1146
+#define TRAINER_KANTO_GRUNT_51              1147
+#define TRAINER_KANTO_GRUNT_49              1148
+#define TRAINER_KANTO_GRUNT_50              1149
+#define TRAINER_KANTO_GRUNT_47              1152
+#define TRAINER_KANTO_GRUNT_48              1153
+#define TRAINER_KANTO_GRUNT_42              1154
+#define TRAINER_KANTO_ROCKET_ADMIN          1155
+#define TRAINER_KANTO_ROCKET_ADMIN_2        1156
+#define TRAINER_KANTO_GIDEON                1157
+#define TRAINER_KANTO_MILO                  1158
+#define TRAINER_KANTO_CHAZ                  1159
+#define TRAINER_KANTO_HAROLD                1160
+#define TRAINER_KANTO_ALIZE                 1161
+#define TRAINER_KANTO_DAISY                 1162
+#define TRAINER_KANTO_CELINA                1163
+#define TRAINER_KANTO_RAYNA                 1164
+#define TRAINER_KANTO_JACKI                 1165
+#define TRAINER_KANTO_GILLIAN               1166
+#define TRAINER_KANTO_DESTIN                1167
+#define TRAINER_KANTO_TOBY                  1168
+#define TRAINER_KANTO_LAWSON                1169
+#define TRAINER_KANTO_LAURA                 1170
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):
@@ -1170,7 +1192,7 @@
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     1152
+#define TRAINERS_COUNT_EMERALD     1171
 #define MAX_TRAINERS_COUNT_EMERALD 1152 // Ampliado de 864 para POLER y Kanto en el postgame (rompe partidas guardadas anteriores)
 
 #if IS_FRLG
@@ -1180,6 +1202,7 @@
 #define TRAINERS_COUNT                      TRAINERS_COUNT_EMERALD
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_EMERALD
 #endif
-#define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
+// Desplazado 256 (TRAINER_FLAGS_EXT_COUNT): los ids MAX_TRAINERS_COUNT... son entrenadores de Kanto con flag extra.
+#define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + 256 + partner)
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

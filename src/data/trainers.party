@@ -23525,6 +23525,423 @@ Level: 69
 Togekiss
 Level: 68
 
+=== TRAINER_KANTO_GRUNT_51 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 69
+
+Weezing
+Level: 70
+
+Golbat
+Level: 69
+
+=== TRAINER_KANTO_GRUNT_49 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 69
+
+Raticate
+Level: 70
+
+Crobat
+Level: 69
+
+=== TRAINER_KANTO_GRUNT_50 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom
+Level: 70
+
+Weezing
+Level: 71
+
+Hypno
+Level: 70
+
+=== TRAINER_KANTO_GRUNT_47 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 70
+
+Muk
+Level: 71
+
+Persian
+Level: 70
+
+=== TRAINER_KANTO_GRUNT_48 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 71
+
+Arbok
+Level: 72
+
+Sneasel
+Level: 71
+
+=== TRAINER_KANTO_GRUNT_42 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 70
+
+Hypno
+Level: 71
+
+Raticate
+Level: 70
+
+=== TRAINER_KANTO_ROCKET_ADMIN ===
+Name: ADMIN
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 72
+
+Vileplume
+Level: 73
+
+Houndoom
+Level: 72
+
+Weavile
+Level: 73
+
+=== TRAINER_KANTO_ROCKET_ADMIN_2 ===
+Name: ADMIN
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 73
+
+Weezing
+Level: 74
+
+Houndoom
+Level: 73
+
+Tyranitar
+Level: 74
+
+Honchkrow
+Level: 73
+
+=== TRAINER_KANTO_GIDEON ===
+Name: GIL
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 72
+
+Porygon-Z
+Level: 73
+
+Electrode
+Level: 72
+
+Rotom
+Level: 73
+
+=== TRAINER_KANTO_MILO ===
+Name: MILO
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeot
+Level: 69
+
+Fearow
+Level: 70
+
+Staraptor
+Level: 69
+
+=== TRAINER_KANTO_CHAZ ===
+Name: TEO
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Dodrio
+Level: 69
+
+Noctowl
+Level: 70
+
+Swellow
+Level: 69
+
+=== TRAINER_KANTO_HAROLD ===
+Name: HORACIO
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Skarmory
+Level: 70
+
+Altaria
+Level: 71
+
+Talonflame
+Level: 70
+
+=== TRAINER_KANTO_ALIZE ===
+Name: FLOR
+Class: Pkmn Breeder Frlg
+Pic: Pokemon Breeder Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Blissey
+Level: 70
+
+Miltank
+Level: 71
+
+Togekiss
+Level: 70
+
+Lapras
+Level: 71
+
+=== TRAINER_KANTO_DAISY ===
+Name: AZUCENA
+Class: Painter Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Smeargle
+Level: 70
+
+Smeargle
+Level: 71
+
+Smeargle
+Level: 70
+
+=== TRAINER_KANTO_CELINA ===
+Name: ANABEL
+Class: Painter Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Smeargle
+Level: 70
+
+Delcatty
+Level: 71
+
+Furfrou
+Level: 70
+
+=== TRAINER_KANTO_RAYNA ===
+Name: RANIA
+Class: Painter Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Smeargle
+Level: 71
+
+Milotic
+Level: 72
+
+Gardevoir
+Level: 71
+
+=== TRAINER_KANTO_JACKI ===
+Name: JADE
+Class: Lady Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 71
+
+Bellossom
+Level: 72
+
+Togekiss
+Level: 71
+
+=== TRAINER_KANTO_GILLIAN ===
+Name: GALENIA
+Class: Lady Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Milotic
+Level: 71
+
+Lopunny
+Level: 72
+
+Sylveon
+Level: 71
+
+=== TRAINER_KANTO_DESTIN ===
+Name: DIEGO
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Ninjask
+Level: 70
+
+Jolteon
+Level: 71
+
+Crobat
+Level: 70
+
+=== TRAINER_KANTO_TOBY ===
+Name: TANIO
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Kingdra
+Level: 70
+
+Sharpedo
+Level: 71
+
+Starmie
+Level: 70
+
+=== TRAINER_KANTO_LAWSON ===
+Name: LENI
+Class: Ruin Maniac Frlg
+Pic: Ruin Maniac Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Golem
+Level: 71
+
+Rhyperior
+Level: 72
+
+Marowak
+Level: 71
+
+Claydol
+Level: 72
+
+=== TRAINER_KANTO_LAURA ===
+Name: LAURA
+Class: Psychic
+Pic: Psychic F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Alakazam
+Level: 71
+
+Gardevoir
+Level: 72
+
+Espeon
+Level: 71
+
+Slowking
+Level: 72
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

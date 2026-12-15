@@ -7,33 +7,47 @@ from kanto_zona6 import surf
 
 # ------------------------------------------------------------------ SURCAMAR (ferri entre CARMÍN y las islas)
 # VAR_0x8004 = puerto de salida, VAR_0x8006 = destino (constantes de constants/seagallop.h).
-# src/seagallop.c lleva a los mapas de Kanto cuando el juego no es RojoFuego/VerdeHoja.
-def _ferry(lab, origen, menu, destinos):
-    casos = ''.join(f'\tcase {i}, KantoSeagallop_EventScript_To{d}\n' for i, d in enumerate(destinos))
-    return f'''{lab}::
+# El menú paginado es el de RojoFuego (DrawSeagallopDestinationMenu). src/seagallop.c lleva a los
+# mapas de Kanto cuando el juego no es RojoFuego/VerdeHoja.
+PUERTOS = [('Vermilion', 'SEAGALLOP_VERMILION_CITY'), ('One', 'SEAGALLOP_ONE_ISLAND'), ('Two', 'SEAGALLOP_TWO_ISLAND'),
+           ('Three', 'SEAGALLOP_THREE_ISLAND'), ('Four', 'SEAGALLOP_FOUR_ISLAND'), ('Five', 'SEAGALLOP_FIVE_ISLAND'),
+           ('Six', 'SEAGALLOP_SIX_ISLAND'), ('Seven', 'SEAGALLOP_SEVEN_ISLAND')]
+ULTIMO_PUERTO = 'SEAGALLOP_FIVE_ISLAND'  # islas sin convertir todavía: el marinero no zarpa hacia ellas
+
+FERRY_S = ''.join(f'''KantoSeagallop_EventScript_From{n}::
 	lock
 	faceplayer
+	setvar VAR_0x8004, {c}
+	goto KantoSeagallop_EventScript_Ask
+	end
+''' for n, c in PUERTOS) + f'''KantoSeagallop_EventScript_Ask::
 	message KantoSeagallop_Text_Where
 	waitmessage
-	setvar VAR_0x8004, {origen}
-	multichoice 19, 5, {menu}, FALSE
-	switch VAR_RESULT
-{casos}	goto KantoSeagallop_EventScript_Cancel
+KantoSeagallop_EventScript_Page1::
+	setvar VAR_0x8005, 0
+	special DrawSeagallopDestinationMenu
+	waitstate
+	goto KantoSeagallop_EventScript_Chosen
 	end
-'''
 
-FERRY_S = (
-    _ferry('KantoSeagallop_EventScript_FromVermilion', 'SEAGALLOP_VERMILION_CITY', 'MULTI_SEAGALLOP_123', ['One', 'Two', 'Three'])
-    + _ferry('KantoSeagallop_EventScript_FromOne', 'SEAGALLOP_ONE_ISLAND', 'MULTI_SEAGALLOP_V23', ['Vermilion', 'Two', 'Three'])
-    + _ferry('KantoSeagallop_EventScript_FromTwo', 'SEAGALLOP_TWO_ISLAND', 'MULTI_SEAGALLOP_V13', ['Vermilion', 'One', 'Three'])
-    + _ferry('KantoSeagallop_EventScript_FromThree', 'SEAGALLOP_THREE_ISLAND', 'MULTI_SEAGALLOP_V12', ['Vermilion', 'One', 'Two'])
-    + ''.join(f'''KantoSeagallop_EventScript_To{d}::
-	setvar VAR_0x8006, {c}
-	goto KantoSeagallop_EventScript_Sail
+KantoSeagallop_EventScript_Page2::
+	setvar VAR_0x8005, 1
+	special DrawSeagallopDestinationMenu
+	waitstate
+	goto KantoSeagallop_EventScript_Chosen
 	end
-''' for d, c in [('Vermilion', 'SEAGALLOP_VERMILION_CITY'), ('One', 'SEAGALLOP_ONE_ISLAND'),
-                 ('Two', 'SEAGALLOP_TWO_ISLAND'), ('Three', 'SEAGALLOP_THREE_ISLAND')])
-    + '''KantoSeagallop_EventScript_Sail::
+
+KantoSeagallop_EventScript_Chosen::
+	specialvar VAR_0x8006, GetSelectedSeagallopDestination
+	goto_if_eq VAR_0x8006, MULTI_B_PRESSED, KantoSeagallop_EventScript_Cancel
+	goto_if_ne VAR_0x8006, SEAGALLOP_MORE, KantoSeagallop_EventScript_CheckDest
+	goto_if_eq VAR_0x8005, 0, KantoSeagallop_EventScript_Page2
+	goto KantoSeagallop_EventScript_Page1
+	end
+
+KantoSeagallop_EventScript_CheckDest::
+	goto_if_gt VAR_0x8006, {ULTIMO_PUERTO}, KantoSeagallop_EventScript_NotYet
+KantoSeagallop_EventScript_Sail::
 	specialvar VAR_RESULT, GetSeagallopNumber
 	buffernumberstring STR_VAR_1, VAR_RESULT
 	msgbox KantoSeagallop_Text_AllAboard, MSGBOX_DEFAULT
@@ -44,14 +58,20 @@ FERRY_S = (
 	waitstate
 	end
 
+KantoSeagallop_EventScript_NotYet::
+	msgbox KantoSeagallop_Text_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
 KantoSeagallop_EventScript_Cancel::
 	msgbox KantoSeagallop_Text_Cancel, MSGBOX_DEFAULT
 	release
 	end
-''')
+'''
 FERRY_T = {
     'KantoSeagallop_Text_Where': '¡Hola, caracola! ¿Adónde vamos?',
     'KantoSeagallop_Text_AllAboard': '¡Muy bien!|¡Todos a bordo del SURCAMAR VELOCE {STR_VAR_1}!',
+    'KantoSeagallop_Text_NotYet': 'Lo siento, a esa isla no zarpamos por ahora.|Hay corrientes muy fuertes. ¡Prueba más adelante!',
     'KantoSeagallop_Text_Cancel': '¡Cuando quieras zarpar, aquí estaré!',
 }
 

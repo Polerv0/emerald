@@ -4,7 +4,7 @@
 
 // If you would like to ensure save compatibility, update the values below with those for your hack. You can find these through the debug menu.
 // Please note that this simple check is not 100% foolproof, but should be able to catch most unintended shifts.
-#define T_SAVEBLOCK1_SIZE 15640 // +36: flags de entrenador ampliados; +36: flags extra al final (objetos ocultos de Kanto)
+#define T_SAVEBLOCK1_SIZE 15676 // +36: flags de entrenador extra (ids >= MAX_TRAINERS_COUNT); +36: flags de entrenador ampliados; +36: flags extra al final (objetos ocultos de Kanto)
 #define T_SAVEBLOCK2_SIZE 3884
 #define T_SAVEBLOCK3_SIZE 1608 // Mochila ampliada: bolsillo Objetos de 400 (MigrateBagStorage)
 #define T_POKEMONSTORAGE_SIZE 35144 // +1000: PC de objetos de 250

@@ -183,6 +183,13 @@
   ],
   "warp_events": [
     {
+      "x": 34,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_KANTO_CELADON_CITY_GAME_CORNER",
+      "dest_warp_id": "0"
+    },
+    {
       "x": 11,
       "y": 14,
       "elevation": 0,

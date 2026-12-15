@@ -21453,6 +21453,1136 @@ Level: 68
 Corviknight
 Level: 69
 
+=== TRAINER_KANTO_PATRICIA ===
+Name: PATRICIA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Haunter
+Level: 64
+
+Misdreavus
+Level: 65
+
+Banette
+Level: 64
+
+=== TRAINER_KANTO_CARLY ===
+Name: CARI
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Gengar
+Level: 64
+
+Dusclops
+Level: 65
+
+=== TRAINER_KANTO_HOPE ===
+Name: ESPE
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Sableye
+Level: 64
+
+Haunter
+Level: 65
+
+Mismagius
+Level: 64
+
+=== TRAINER_KANTO_LAUREL ===
+Name: LORENA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Chandelure
+Level: 65
+
+Drifblim
+Level: 66
+
+=== TRAINER_KANTO_JODY ===
+Name: JIMENA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Gengar
+Level: 65
+
+Froslass
+Level: 66
+
+Cofagrigus
+Level: 65
+
+=== TRAINER_KANTO_PAULA ===
+Name: PAULA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Golurk
+Level: 65
+
+Dusknoir
+Level: 66
+
+=== TRAINER_KANTO_RUTH ===
+Name: RENATA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Mismagius
+Level: 65
+
+Sableye
+Level: 66
+
+Banette
+Level: 65
+
+=== TRAINER_KANTO_TAMMY ===
+Name: TAMARA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Gourgeist
+Level: 65
+
+Trevenant
+Level: 66
+
+=== TRAINER_KANTO_KARINA ===
+Name: LINA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Marowak-Alola
+Level: 66
+
+Runerigus
+Level: 67
+
+Gengar
+Level: 66
+
+=== TRAINER_KANTO_JANAE ===
+Name: JANA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Dragapult
+Level: 66
+
+Mimikyu
+Level: 67
+
+=== TRAINER_KANTO_ANGELICA ===
+Name: ANGÉLICA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Chandelure
+Level: 66
+
+Dusknoir
+Level: 67
+
+Spiritomb
+Level: 66
+
+=== TRAINER_KANTO_JENNIFER ===
+Name: JULIANA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Aegislash
+Level: 66
+
+Gengar
+Level: 67
+
+=== TRAINER_KANTO_EMILIA ===
+Name: EMILIA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Mismagius
+Level: 67
+
+Froslass
+Level: 68
+
+Polteageist
+Level: 67
+
+=== TRAINER_KANTO_TOWER_GRUNT_1 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 66
+
+Arbok
+Level: 67
+
+Raticate
+Level: 66
+
+=== TRAINER_KANTO_TOWER_GRUNT_2 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 66
+
+Muk
+Level: 67
+
+Hypno
+Level: 66
+
+=== TRAINER_KANTO_TOWER_GRUNT_3 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 67
+
+Houndoom
+Level: 68
+
+Weezing
+Level: 67
+
+=== TRAINER_KANTO_GAMECORNER_GRUNT ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Raticate
+Level: 66
+
+Golbat
+Level: 67
+
+Arbok
+Level: 66
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_1 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Muk
+Level: 66
+
+Weezing
+Level: 67
+
+Golbat
+Level: 66
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_2 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 66
+
+Arbok
+Level: 67
+
+Raticate
+Level: 66
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_3 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom
+Level: 67
+
+Crobat
+Level: 68
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_4 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing-Galar
+Level: 67
+
+Skuntank
+Level: 68
+
+Hypno
+Level: 67
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_5 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Drapion
+Level: 67
+
+Honchkrow
+Level: 68
+
+Muk
+Level: 67
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_6 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 67
+
+Mightyena
+Level: 68
+
+Arbok
+Level: 67
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_7 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 68
+
+Toxicroak
+Level: 69
+
+Houndoom
+Level: 68
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_8 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weavile
+Level: 68
+
+Muk-Alola
+Level: 69
+
+Weezing
+Level: 68
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_9 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Hypno
+Level: 68
+
+Persian-Alola
+Level: 69
+
+Arbok
+Level: 68
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_10 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Drapion
+Level: 69
+
+Crobat
+Level: 70
+
+Bisharp
+Level: 69
+
+=== TRAINER_KANTO_HIDEOUT_GRUNT_11 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Honchkrow
+Level: 69
+
+Houndoom
+Level: 70
+
+Weezing-Galar
+Level: 69
+
+=== TRAINER_KANTO_ATLAS ===
+Name: ATLAS
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom @ Houndoominite
+Level: 71
+Ability: Flash Fire
+Nature: Timid
+- Dark Pulse
+- Fire Blast
+- Sludge Bomb
+- Nasty Plot
+
+Crobat @ Leftovers
+Level: 70
+Ability: Infiltrator
+Nature: Jolly
+- Brave Bird
+- Cross Poison
+- U-turn
+- Roost
+
+Weezing-Galar @ Black Sludge
+Level: 70
+Ability: Neutralizing Gas
+Nature: Bold
+- Strange Steam
+- Sludge Bomb
+- Will-O-Wisp
+- Pain Split
+
+Tyranitar @ Choice Band
+Level: 71
+Ability: Sand Stream
+Nature: Adamant
+- Stone Edge
+- Crunch
+- Earthquake
+- Ice Punch
+
+Honchkrow @ Life Orb
+Level: 72
+Ability: Moxie
+Nature: Adamant
+- Brave Bird
+- Sucker Punch
+- Night Slash
+- Superpower
+
+=== TRAINER_KANTO_SILPH_GRUNT_1 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 68
+
+Weezing
+Level: 69
+
+Raticate
+Level: 68
+
+=== TRAINER_KANTO_JERRY ===
+Name: JERÓNIMO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 68
+
+Porygon2
+Level: 69
+
+Electrode
+Level: 68
+
+=== TRAINER_KANTO_SILPH_GRUNT_2 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 68
+
+Muk
+Level: 69
+
+Persian
+Level: 68
+
+=== TRAINER_KANTO_CONNOR ===
+Name: ROGELIO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 68
+
+Magneton
+Level: 69
+
+Rotom-Wash
+Level: 68
+
+=== TRAINER_KANTO_SILPH_GRUNT_3 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Hypno
+Level: 68
+
+Crobat
+Level: 69
+
+Skuntank
+Level: 68
+
+=== TRAINER_KANTO_JOSE ===
+Name: JOSE
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Porygon-Z
+Level: 68
+
+Klinklang
+Level: 69
+
+Electrode
+Level: 68
+
+=== TRAINER_KANTO_SILPH_GRUNT_4 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 69
+
+Golbat
+Level: 70
+
+Houndoom
+Level: 69
+
+=== TRAINER_KANTO_SILPH_GRUNT_5 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Raticate-Alola
+Level: 69
+
+Arbok
+Level: 70
+
+Muk
+Level: 69
+
+=== TRAINER_KANTO_RODNEY ===
+Name: RODOLFO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Metagross
+Level: 69
+
+Magnezone
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_6 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 69
+
+Weezing-Galar
+Level: 70
+
+Koffing
+Level: 69
+
+=== TRAINER_KANTO_DALTON ===
+Name: RODRIGO
+Class: Juggler Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Mr. Mime
+Level: 69
+
+Hypno
+Level: 70
+
+Alakazam
+Level: 69
+
+=== TRAINER_KANTO_BEAU ===
+Name: BENITO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 69
+
+Electivire
+Level: 70
+
+Klefki
+Level: 69
+
+=== TRAINER_KANTO_SILPH_GRUNT_7 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Electrode
+Level: 69
+
+Weezing
+Level: 70
+
+Muk
+Level: 69
+
+=== TRAINER_KANTO_SILPH_GRUNT_8 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 70
+
+Drapion
+Level: 71
+
+Houndoom
+Level: 70
+
+=== TRAINER_KANTO_TAYLOR ===
+Name: TIRSO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Porygon2
+Level: 70
+
+Magnezone
+Level: 71
+
+Rotom-Frost
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_9 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Honchkrow
+Level: 70
+
+Muk-Alola
+Level: 71
+
+Arbok
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_10 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 70
+
+Weavile
+Level: 71
+
+Weezing
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_11 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom
+Level: 70
+
+Skuntank
+Level: 71
+
+Hypno
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_19 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 70
+
+Muk
+Level: 71
+
+Weezing
+Level: 70
+
+=== TRAINER_KANTO_JOSHUA ===
+Name: JOSUÉ
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Metagross
+Level: 70
+
+Porygon-Z
+Level: 71
+
+Electrode-Hisui
+Level: 70
+
+=== TRAINER_KANTO_SILPH_GRUNT_12 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Drapion
+Level: 71
+
+Toxicroak
+Level: 72
+
+Golbat
+Level: 71
+
+=== TRAINER_KANTO_SILPH_GRUNT_13 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 71
+
+Houndoom
+Level: 72
+
+Bisharp
+Level: 71
+
+=== TRAINER_KANTO_PARKER ===
+Name: PASCUAL
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 71
+
+Rotom-Heat
+Level: 72
+
+Klinklang
+Level: 71
+
+=== TRAINER_KANTO_ED ===
+Name: MANU
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Porygon-Z
+Level: 71
+
+Electivire
+Level: 72
+
+Magmortar
+Level: 71
+
+=== TRAINER_KANTO_SILPH_GRUNT_14 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing-Galar
+Level: 71
+
+Honchkrow
+Level: 72
+
+Muk
+Level: 71
+
+=== TRAINER_KANTO_SILPH_GRUNT_15 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 71
+
+Persian-Alola
+Level: 72
+
+Crobat
+Level: 71
+
+=== TRAINER_KANTO_TRAVIS ===
+Name: TOBÍAS
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Metagross
+Level: 72
+
+Magnezone
+Level: 73
+
+Porygon2
+Level: 72
+
+=== TRAINER_KANTO_SILPH_GRUNT_16 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Houndoom
+Level: 72
+
+Drapion
+Level: 73
+
+Crobat
+Level: 72
+
+=== TRAINER_KANTO_SILPH_GRUNT_17 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weavile
+Level: 72
+
+Toxicroak
+Level: 73
+
+Honchkrow
+Level: 72
+
+=== TRAINER_KANTO_SILPH_GRUNT_18 ===
+Name: SOLDADO
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Bisharp
+Level: 72
+
+Muk-Alola
+Level: 73
+
+Weezing
+Level: 72
+
+=== TRAINER_KANTO_ATENEA ===
+Name: ATENEA
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Suspicious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Arbok @ Black Sludge
+Level: 73
+Ability: Intimidate
+Nature: Jolly
+- Gunk Shot
+- Sucker Punch
+- Coil
+- Earthquake
+
+Vileplume @ Leftovers
+Level: 73
+Ability: Effect Spore
+Nature: Bold
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Moonlight
+
+Toxicroak @ Life Orb
+Level: 73
+Ability: Dry Skin
+Nature: Adamant
+- Drain Punch
+- Gunk Shot
+- Sucker Punch
+- Swords Dance
+
+Hydreigon @ Choice Specs
+Level: 74
+Ability: Levitate
+Nature: Timid
+- Dark Pulse
+- Draco Meteor
+- Flamethrower
+- Earth Power
+
+Gengar @ Gengarite
+Level: 75
+Ability: Cursed Body
+Nature: Timid
+- Shadow Ball
+- Sludge Wave
+- Focus Blast
+- Nasty Plot
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

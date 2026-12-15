@@ -76,6 +76,13 @@
   ],
   "warp_events": [
     {
+      "x": 18,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_KANTO_POKEMON_TOWER_1F",
+      "dest_warp_id": "1"
+    },
+    {
       "x": 6,
       "y": 5,
       "elevation": 0,

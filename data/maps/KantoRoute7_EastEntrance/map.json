@@ -50,14 +50,14 @@
       "y": 5,
       "elevation": 3,
       "dest_map": "MAP_KANTO_SAFFRON_CITY",
-      "dest_warp_id": "3"
+      "dest_warp_id": "4"
     },
     {
       "x": 11,
       "y": 6,
       "elevation": 3,
       "dest_map": "MAP_KANTO_SAFFRON_CITY",
-      "dest_warp_id": "3"
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [],

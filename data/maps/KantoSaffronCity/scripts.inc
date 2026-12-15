@@ -48,7 +48,8 @@ KantoSaffronCity_Text_Obj8:
 	.string "El edificio grande es SILPH S.A.\n"
 	.string "Fabrican POKé BALLS y muchas cosas\l"
 	.string "más.\p"
-	.string "Ahora no dejan entrar a nadie.$"
+	.string "Dicen que el TEAM ROCKET ha vuelto a\n"
+	.string "ocuparlo. ¡Qué miedo!$"
 
 KantoSaffronCity_Text_Obj9:
 	.string "Estamos reparando el DOJO KARATE.\n"
@@ -81,8 +82,7 @@ KantoSaffronCity_Text_Sign3:
 	.string "tipo bicho, fantasma y siniestro.$"
 
 KantoSaffronCity_Text_Sign4:
-	.string "SILPH S.A. - Oficina central\p"
-	.string "Cerrado al público.$"
+	.string "SILPH S.A. - Oficina central$"
 
 KantoSaffronCity_Text_Sign6:
 	.string "GIMNASIO POKéMON de CIUDAD AZAFRÁN\p"

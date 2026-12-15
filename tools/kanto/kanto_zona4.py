@@ -27,7 +27,7 @@ MAPS = {
         2: ('npc', 'POLIWRATH: ¡Poli! ¡Poliii!'),
         3: ('npc', '¡Mi POLIWRATH y yo nadamos juntos en el estanque!'),
         4: ('npc', 'ERIKA, la líder del GIMNASIO, es muy elegante.|¡Pero se duerme en cualquier parte!'),
-        5: ('npc', 'El CASINO lleva años cerrado.|Mejor así: era una tapadera del TEAM ROCKET.'),
+        5: ('npc', 'El CASINO lleva años cerrado.|Pero por las noches se ve entrar a gente vestida de negro… ¿Habrá vuelto el TEAM ROCKET?'),
         6: ('npc', 'De joven enseñaba movimientos a los POKéMON.|Hoy prefiero tomar el sol junto al estanque.'),
         8: ('npc', 'La RUTA 16 está cortada por obras.|Al este tienes la RUTA 7, que lleva a AZAFRÁN.'),
         9: ('cut', 'FLAG_TEMP_14'),
@@ -105,12 +105,12 @@ MAPS = {
 'KantoLavenderTown': dict(
     src='LavenderTown_Frlg',
     objects={
-        0: ('npc', 'En la TORRE POKéMON descansan los POKéMON que ya no están con nosotros.|Ahora solo pueden entrar sus familias.'),
+        0: ('npc', 'En la TORRE POKéMON descansan los POKéMON que ya no están con nosotros.|Hoy han subido unos tipos de negro, y el SEÑOR FUJI ha ido tras ellos…'),
         1: ('npc', 'La RUTA 12 baja hacia el sur hasta CIUDAD FUCSIA.|Antes un SNORLAX dormía en el puente, pero ya se ha ido.'),
         2: ('npc', 'Hay quien dice que en la TORRE se ven fantasmas…|¡Yo no me lo creo! … Bueno, un poco sí.'),
     },
     signs={
-        0: 'TORRE POKéMON|Solo para familiares.',
+        0: 'TORRE POKéMON|Lugar de descanso de los POKéMON.',
         1: 'PUEBLO LAVANDA|El noble pueblo púrpura.',
         2: 'TORRE POKéMON|Descansen en paz.',
         3: 'CASA DEL VOLUNTARIADO POKéMON|Cerrada temporalmente.',

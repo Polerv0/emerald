@@ -83,9 +83,14 @@ def flag_registry():
     return reg
 
 def assign_flags(needed):
-    """needed: lista de nombres FLAG_KANTO_... ; los asigna a FLAG_UNUSED_0x4C0..0x4FF y 0x493..0x4BF."""
+    """needed: lista de nombres FLAG_KANTO_... ; los asigna a flags libres (FLAG_UNUSED_0x...)."""
     reg = flag_registry()
-    pool = [f'0x{v:03X}' for v in list(range(0x4C0, 0x500)) + list(range(0x493, 0x4C0))]
+    # Solo flags que flags.h marca como libres (FLAG_UNUSED_0x...), por este orden de zonas.
+    # 0x2A0-0x2A7 quedan de reserva para las megapiedras (tools/megapiedras usa 0x264 + índice).
+    libres = {int(v, 16) for v in re.findall(r'#define FLAG_UNUSED_0x([0-9A-F]{3})\s+0x[0-9A-F]+\s*// Unused Flag',
+                                               open(P('include/constants/flags.h')).read())}
+    orden = list(range(0x4C0, 0x500)) + list(range(0x493, 0x4C0)) + list(range(0x2A8, 0x2BC)) + list(range(0x1DA, 0x1E4))
+    pool = [f'0x{v:03X}' for v in orden if v in libres]
     used = set(reg.values())
     for n in needed:
         if n in reg: continue
@@ -192,6 +197,10 @@ def convert(name, spec, rename):
     for i, b in enumerate(src.get('bg_events', [])):
         t = spec.get('signs', {}).get(i)
         if t is None or b.get('type') != 'sign': continue
+        if isinstance(t, tuple) and t[0] == 'script':  # cartel con script propio (p. ej. panel de ascensor)
+            bgs.append({'type': 'sign', 'x': b['x'], 'y': b['y'], 'elevation': b.get('elevation', 0),
+                        'player_facing_dir': b.get('player_facing_dir', 'BG_EVENT_PLAYER_FACING_ANY'), 'script': t[1]})
+            continue
         lab = f'{name}_EventScript_Sign{i}'; txt = f'{name}_Text_Sign{i}'
         scripts.append(f'{lab}::\n\tmsgbox {txt}, MSGBOX_SIGN\n\tend\n')
         texts.append((txt, t))
@@ -222,13 +231,14 @@ def main():
     # segunda pasada: warps
     kept = {}
     for name, (m, _) in converted.items():
-        ws = [w for w in m['warp_events'] if w['dest_map'] in rename]
+        ws = [w for w in m['warp_events'] if w['dest_map'] in rename or w['dest_map'] == 'MAP_DYNAMIC']
         kept[m['id']] = {w['_old']: i for i, w in enumerate(ws)}
         m['warp_events'] = ws
     src_of = {('MAP_' + upper_snake(n)): load(s['src']) for n, s in K.MAPS.items()}
     for name, (m, _) in converted.items():
         for w in m['warp_events']:
             w.pop('_old')
+            if w['dest_map'] == 'MAP_DYNAMIC': continue  # ascensores: destino fijado por script
             dest = rename[w['dest_map']]
             w['dest_map'] = dest
             old = int(w['dest_warp_id'])
@@ -245,9 +255,16 @@ def main():
         open(P('data/maps', name, 'scripts.inc'), 'w').write(inc)
     # grupos de mapas
     g = json.load(open(P('data/maps/map_groups.json')))
-    grp = g['gMapGroup_KantoPostgame']
+    # WarpData.mapNum es s8: un grupo no puede pasar de 128 mapas, así que
+    # los que no caben van a gMapGroup_KantoPostgame2, gMapGroup_KantoPostgame3...
+    grupos = ['gMapGroup_KantoPostgame'] + [k for k in g['group_order'] if k.startswith('gMapGroup_KantoPostgame') and k != 'gMapGroup_KantoPostgame']
     for name in K.MAPS:
-        if name not in grp: grp.append(name)
+        if any(name in g[k] for k in grupos): continue
+        destino = next((k for k in grupos if len(g[k]) < 128), None)
+        if destino is None:
+            destino = 'gMapGroup_KantoPostgame%d' % (len(grupos) + 1)
+            g[destino] = []; g['group_order'].append(destino); grupos.append(destino)
+        g[destino].append(name)
     dump(P('data/maps/map_groups.json'), g)
     # includes de scripts
     es = open(P('data/event_scripts.s')).read()

@@ -106,21 +106,21 @@
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_KANTO_CELADON_CITY",
-      "dest_warp_id": "3"
+      "dest_warp_id": "4"
     },
     {
       "x": 6,
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_KANTO_CELADON_CITY",
-      "dest_warp_id": "3"
+      "dest_warp_id": "4"
     },
     {
       "x": 7,
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_KANTO_CELADON_CITY",
-      "dest_warp_id": "3"
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [],

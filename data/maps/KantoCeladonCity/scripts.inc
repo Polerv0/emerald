@@ -80,8 +80,9 @@ KantoCeladonCity_Text_Obj4:
 
 KantoCeladonCity_Text_Obj5:
 	.string "El CASINO lleva años cerrado.\p"
-	.string "Mejor así: era una tapadera del TEAM\n"
-	.string "ROCKET.$"
+	.string "Pero por las noches se ve entrar a\n"
+	.string "gente vestida de negro… ¿Habrá vuelto\l"
+	.string "el TEAM ROCKET?$"
 
 KantoCeladonCity_Text_Obj6:
 	.string "De joven enseñaba movimientos a los\n"

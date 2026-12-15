@@ -106,21 +106,21 @@
       "y": 23,
       "elevation": 3,
       "dest_map": "MAP_KANTO_SAFFRON_CITY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "1"
     },
     {
       "x": 14,
       "y": 23,
       "elevation": 3,
       "dest_map": "MAP_KANTO_SAFFRON_CITY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "1"
     },
     {
       "x": 15,
       "y": 23,
       "elevation": 3,
       "dest_map": "MAP_KANTO_SAFFRON_CITY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "1"
     },
     {
       "x": 18,

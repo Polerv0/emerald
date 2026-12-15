@@ -56,7 +56,7 @@ MAPS = {
 'KantoSaffronCity': dict(
     src='SaffronCity_Frlg',
     objects={
-        8: ('npc', 'El edificio grande es SILPH S.A. Fabrican POKé BALLS y muchas cosas más.|Ahora no dejan entrar a nadie.'),
+        8: ('npc', 'El edificio grande es SILPH S.A. Fabrican POKé BALLS y muchas cosas más.|Dicen que el TEAM ROCKET ha vuelto a ocuparlo. ¡Qué miedo!'),
         9: ('npc', 'Estamos reparando el DOJO KARATE. ¡Algún día volverá a abrir!'),
         10: ('npc', 'SABRINA, la líder del GIMNASIO, puede ver el futuro.|Seguro que ya sabe que estás aquí.'),
         11: ('npc', '¡Mi PIDGEOT me lleva volando a cualquier ciudad de KANTO!'),
@@ -66,7 +66,7 @@ MAPS = {
     signs={
         0: 'CIUDAD AZAFRÁN|Brillante, dorada y llena de vida.',
         3: 'TRUCOS DEL ENTRENADOR|Los POKéMON psíquicos temen a los de tipo bicho, fantasma y siniestro.',
-        4: 'SILPH S.A. - Oficina central|Cerrado al público.',
+        4: 'SILPH S.A. - Oficina central',
         6: 'GIMNASIO POKéMON de CIUDAD AZAFRÁN|LÍDER: SABRINA|La maestra de los POKéMON psíquicos.',
     },
 ),

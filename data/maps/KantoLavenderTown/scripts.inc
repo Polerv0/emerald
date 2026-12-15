@@ -35,7 +35,8 @@ KantoLavenderTown_EventScript_Sign3::
 KantoLavenderTown_Text_Obj0:
 	.string "En la TORRE POKéMON descansan los\n"
 	.string "POKéMON que ya no están con nosotros.\p"
-	.string "Ahora solo pueden entrar sus familias.$"
+	.string "Hoy han subido unos tipos de negro, y el\n"
+	.string "SEÑOR FUJI ha ido tras ellos…$"
 
 KantoLavenderTown_Text_Obj1:
 	.string "La RUTA 12 baja hacia el sur hasta\n"
@@ -50,7 +51,7 @@ KantoLavenderTown_Text_Obj2:
 
 KantoLavenderTown_Text_Sign0:
 	.string "TORRE POKéMON\p"
-	.string "Solo para familiares.$"
+	.string "Lugar de descanso de los POKéMON.$"
 
 KantoLavenderTown_Text_Sign1:
 	.string "PUEBLO LAVANDA\p"

@@ -1222,33 +1222,33 @@
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET                     0x491
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
-#define FLAG_UNUSED_0x493                                           0x493 // Unused Flag
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
-#define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
-#define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
-#define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
-#define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
-#define FLAG_UNUSED_0x49A                                           0x49A // Unused Flag
-#define FLAG_UNUSED_0x49B                                           0x49B // Unused Flag
-#define FLAG_UNUSED_0x49C                                           0x49C // Unused Flag
-#define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
-#define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
-#define FLAG_UNUSED_0x49F                                           0x49F // Unused Flag
-#define FLAG_UNUSED_0x4A0                                           0x4A0 // Unused Flag
-#define FLAG_UNUSED_0x4A1                                           0x4A1 // Unused Flag
-#define FLAG_UNUSED_0x4A2                                           0x4A2 // Unused Flag
-#define FLAG_UNUSED_0x4A3                                           0x4A3 // Unused Flag
-#define FLAG_UNUSED_0x4A4                                           0x4A4 // Unused Flag
-#define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
-#define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag
-#define FLAG_UNUSED_0x4A7                                           0x4A7 // Unused Flag
-#define FLAG_UNUSED_0x4A8                                           0x4A8 // Unused Flag
-#define FLAG_UNUSED_0x4A9                                           0x4A9 // Unused Flag
-#define FLAG_UNUSED_0x4AA                                           0x4AA // Unused Flag
-#define FLAG_UNUSED_0x4AB                                           0x4AB // Unused Flag
-#define FLAG_UNUSED_0x4AC                                           0x4AC // Unused Flag
-#define FLAG_UNUSED_0x4AD                                           0x4AD // Unused Flag
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B3F_RARE_CANDY 0x493 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B3F_TM_TAUNT 0x494 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B3F_BLACK_GLASSES 0x495 // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_VENUSAURITE 0x496 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B4F_TM_SLUDGE_BOMB 0x497 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B4F_MAX_ETHER 0x498 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B4F_CALCIUM 0x499 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_3F_HYPER_POTION 0x49A // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_4F_MAX_REVIVE 0x49B // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_4F_ESCAPE_ROPE 0x49C // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_4F_FULL_HEAL 0x49D // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_4F_TM_FLAMETHROWER 0x49E // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_5F_PROTEIN 0x49F // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_5F_TM_FOCUS_PUNCH 0x4A0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_6F_HP_UP 0x4A1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_6F_ULTRA_BALL 0x4A2 // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_LAPRAS 0x4A3 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_7F_CALCIUM 0x4A4 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_7F_TM_HYPER_BEAM 0x4A5 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_8F_IRON 0x4A6 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_10F_CARBOS 0x4A7 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_10F_ULTRA_BALL 0x4A8 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_10F_RARE_CANDY 0x4A9 // Kanto (postgame)
+#define FLAG_KANTO_DEFEATED_ATENEA_REWARD 0x4AA // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_CHARIZARDITES 0x4AB // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SILPH_CO_11F_ZINC 0x4AC // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_AUDINITE 0x4AD // Kanto (postgame)
 #define FLAG_UNUSED_0x4AE                                           0x4AE // Unused Flag
 #define FLAG_UNUSED_0x4AF                                           0x4AF // Unused Flag
 #define FLAG_UNUSED_0x4B0                                           0x4B0 // Unused Flag
@@ -1303,18 +1303,18 @@
 #define FLAG_KANTO_ITEM_ROUTE11_ULTRA_BALL 0x4E1 // Kanto (postgame)
 #define FLAG_KANTO_ITEM_ROUTE11_MAX_REPEL 0x4E2 // Kanto (postgame)
 #define FLAG_KANTO_ROUTE16_SNORLAX 0x4E3 // Kanto (postgame)
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
-#define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
-#define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
-#define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
-#define FLAG_UNUSED_0x4EB                                           0x4EB // Unused Flag
-#define FLAG_UNUSED_0x4EC                                           0x4EC // Unused Flag
-#define FLAG_UNUSED_0x4ED                                           0x4ED // Unused Flag
-#define FLAG_UNUSED_0x4EE                                           0x4EE // Unused Flag
-#define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_3F_SPELL_TAG 0x4E4 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_4F_MAX_ELIXIR 0x4E5 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_4F_REAPER_CLOTH 0x4E6 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_4F_DUSK_BALL 0x4E7 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_5F_NUGGET 0x4E8 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_5F_CLEANSE_TAG 0x4E9 // Kanto (postgame)
+#define FLAG_KANTO_MAROWAK_GHOST 0x4EA // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_6F_RARE_CANDY 0x4EB // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_TOWER_6F_PP_UP 0x4EC // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B1F_MAX_REPEL 0x4ED // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B1F_HYPER_POTION 0x4EE // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B2F_FULL_RESTORE 0x4EF // Kanto (postgame)
 
 #define FLAG_DEFEATED_RUSTBORO_GYM                                  0x4F0
 #define FLAG_DEFEATED_DEWFORD_GYM                                   0x4F1
@@ -1326,15 +1326,15 @@
 #define FLAG_DEFEATED_SOOTOPOLIS_GYM                                0x4F7
 #define FLAG_DEFEATED_METEOR_FALLS_STEVEN                           0x4F8
 
-#define FLAG_UNUSED_0x4F9                                           0x4F9 // Unused Flag
-#define FLAG_UNUSED_0x4FA                                           0x4FA // Unused Flag
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B2F_MOON_STONE 0x4F9 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B2F_PP_UP 0x4FA // Kanto (postgame)
 
 #define FLAG_DEFEATED_ELITE_4_SIDNEY                                0x4FB
 #define FLAG_DEFEATED_ELITE_4_PHOEBE                                0x4FC
 #define FLAG_DEFEATED_ELITE_4_GLACIA                                0x4FD
 #define FLAG_DEFEATED_ELITE_4_DRAKE                                 0x4FE
 
-#define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
+#define FLAG_KANTO_ITEM_ROCKET_HIDEOUT_B2F_MAX_POTION 0x4FF // Kanto (postgame)
 
 // Trainer Flags
 // Trainer flags occupy 0x500 - 0x97F (ampliado para POLER y Kanto en el postgame); los no usados quedan libres para entrenadores nuevos

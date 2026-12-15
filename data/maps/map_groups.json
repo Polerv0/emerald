@@ -75,7 +75,8 @@
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
     "gMapGroup_IndoorSevenIslandRoute_Frlg",
-    "gMapGroup_KantoPostgame"
+    "gMapGroup_KantoPostgame",
+    "gMapGroup_KantoPostgame2"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1274,6 +1275,33 @@
     "KantoRoute16_House",
     "KantoRoute17",
     "KantoRoute18",
-    "KantoRoute18_EastEntrance_1F"
+    "KantoRoute18_EastEntrance_1F",
+    "KantoPokemonTower_1F",
+    "KantoPokemonTower_2F",
+    "KantoPokemonTower_3F",
+    "KantoPokemonTower_4F",
+    "KantoPokemonTower_5F",
+    "KantoPokemonTower_6F",
+    "KantoPokemonTower_7F",
+    "KantoCeladonCity_GameCorner",
+    "KantoRocketHideout_B1F",
+    "KantoRocketHideout_B2F",
+    "KantoRocketHideout_B3F",
+    "KantoRocketHideout_B4F",
+    "KantoRocketHideout_Elevator",
+    "KantoSilphCo_1F",
+    "KantoSilphCo_2F",
+    "KantoSilphCo_3F"
+  ],
+  "gMapGroup_KantoPostgame2": [
+    "KantoSilphCo_4F",
+    "KantoSilphCo_5F",
+    "KantoSilphCo_6F",
+    "KantoSilphCo_7F",
+    "KantoSilphCo_8F",
+    "KantoSilphCo_9F",
+    "KantoSilphCo_10F",
+    "KantoSilphCo_11F",
+    "KantoSilphCo_Elevator"
   ]
 }

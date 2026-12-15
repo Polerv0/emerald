@@ -131,6 +131,7 @@
 .include "sound/voicegroups/vs_rival.inc"
 .include "sound/voicegroups/adrian_epico.inc"
 .include "sound/voicegroups/poler_combate.inc"
+.include "sound/voicegroups/poler_vs_adrian.inc"
 .include "sound/voicegroups/vs_elite_four.inc"
 .include "sound/voicegroups/vs_aqua_magma_leader.inc"
 .include "sound/voicegroups/rs_sfx_1.inc"

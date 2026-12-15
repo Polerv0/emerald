@@ -75,7 +75,7 @@ void m4aSoundInit(void)
     m4aSoundMode(SOUND_MODE_DA_BIT_8
                | SOUND_MODE_FREQ_13379
                | (12 << SOUND_MODE_MASVOL_SHIFT)
-               | (5 << SOUND_MODE_MAXCHN_SHIFT));
+               | (10 << SOUND_MODE_MAXCHN_SHIFT)); // 5 en el original: la música de POLER y ADRIAN usa más voces digitales
 
     for (i = 0; i < NUM_MUSIC_PLAYERS; i++)
     {

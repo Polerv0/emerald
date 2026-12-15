@@ -78,6 +78,7 @@ HOF = LEAGUE + 'HallOfFame'
 CHAMP_SCRIPTS = f'''{CHAMP}_EventScript_Adrian::
 	lock
 	faceplayer
+	playbgm MUS_ENCOUNTER_ADRIAN, TRUE
 	msgbox {CHAMP}_Text_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_ADRIAN, {CHAMP}_Text_Defeat
 	msgbox {CHAMP}_Text_Post, MSGBOX_DEFAULT

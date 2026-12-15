@@ -6,6 +6,7 @@ KantoPokemonLeague_ChampionsRoom_MapScripts::
 KantoPokemonLeague_ChampionsRoom_EventScript_Adrian::
 	lock
 	faceplayer
+	playbgm MUS_ENCOUNTER_ADRIAN, TRUE
 	msgbox KantoPokemonLeague_ChampionsRoom_Text_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_ADRIAN, KantoPokemonLeague_ChampionsRoom_Text_Defeat
 	msgbox KantoPokemonLeague_ChampionsRoom_Text_Post, MSGBOX_DEFAULT

@@ -72,7 +72,7 @@ Poler_EventScript_Rustboro::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_RUSTBORO
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_RUSTBORO, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -107,7 +107,7 @@ Poler_EventScript_Dewford::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_DEWFORD
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_DEWFORD, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -153,7 +153,7 @@ Poler_EventScript_Mauville::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_MAUVILLE
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_MAUVILLE, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -204,7 +204,7 @@ Poler_EventScript_Lavaridge::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_LAVARIDGE
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_LAVARIDGE, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -255,7 +255,7 @@ Poler_EventScript_Petalburg::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_PETALBURG
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_PETALBURG, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -306,7 +306,7 @@ Poler_EventScript_Fortree::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_FORTREE
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_FORTREE, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -357,7 +357,7 @@ Poler_EventScript_Mossdeep::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_MOSSDEEP
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_MOSSDEEP, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -408,7 +408,7 @@ Poler_EventScript_Sootopolis::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_SOOTOPOLIS
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_SOOTOPOLIS, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -459,7 +459,7 @@ Poler_EventScript_VictoryRoad::
 	lockall
 	clearflag FLAG_HIDE_POLER
 	addobject LOCALID_POLER_VICTORY_ROAD
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	applymovement LOCALID_POLER_VICTORY_ROAD, Common_Movement_ExclamationMark
 	playse SE_PIN
 	waitmovement 0
@@ -518,7 +518,7 @@ Poler_EventScript_Return:
 Poler_EventScript_Postgame::
 	lock
 	faceplayer
-	playbgm MUS_ENCOUNTER_COOL, TRUE
+	playbgm MUS_ENCOUNTER_POLER, TRUE
 	msgbox Poler_Text_Postgame_Intro, MSGBOX_DEFAULT
 	call Poler_EventScript_GetRecord
 	call_if_eq VAR_RESULT, POLER_RECORD_PLAYER_SWEEP, Poler_EventScript_Postgame_PlayerSweep

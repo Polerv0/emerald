@@ -17,6 +17,11 @@ const u32 gTrainerFrontPic_Adrian[] = INCGFX_U32("graphics/trainers/front_pics/a
 const u16 gTrainerPalette_Adrian[] = INCGFX_U16("graphics/trainers/front_pics/adrian.png", ".gbapal");
 const u32 gTrainerFrontPic_Poler[] = INCGFX_U32("graphics/trainers/front_pics/poler.png", ".4bpp.smol");
 const u16 gTrainerPalette_Poler[] = INCGFX_U16("graphics/trainers/front_pics/poler.png", ".gbapal");
+// Espaldas de POLER y ADRIAN (exhibición de Algaria): tools/poler/espaldas.py
+const u8 gTrainerBackPic_Poler[] = INCGFX_U8("graphics/trainers/back_pics/poler.png", ".4bpp");
+const u16 gTrainerBackPicPalette_Poler[] = INCGFX_U16("graphics/trainers/back_pics/poler.png", ".gbapal");
+const u8 gTrainerBackPic_Adrian[] = INCGFX_U8("graphics/trainers/back_pics/adrian.png", ".4bpp");
+const u16 gTrainerBackPicPalette_Adrian[] = INCGFX_U16("graphics/trainers/back_pics/adrian.png", ".gbapal");
 const u32 gTrainerFrontPic_CoolTrainerM[] = INCGFX_U32("graphics/trainers/front_pics/cooltrainer_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_CoolTrainerM[] = INCGFX_U16("graphics/trainers/front_pics/cooltrainer_m.png", ".gbapal");
 
@@ -1233,9 +1238,11 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_POLER] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Poler, gTrainerPalette_Poler),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_Poler, gTrainerBackPicPalette_Poler, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_ADRIAN] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Adrian, gTrainerPalette_Adrian),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_Adrian, gTrainerBackPicPalette_Adrian, sBackAnims_Hoenn),
     },
 };

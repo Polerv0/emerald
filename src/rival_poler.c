@@ -3,6 +3,8 @@
 #include "data.h"
 #include "event_data.h"
 #include "load_save.h"
+#include "string_util.h"
+#include "constants/characters.h"
 #include "pokemon.h"
 #include "rival_poler.h"
 #include "constants/species.h"
@@ -115,6 +117,9 @@ bool32 IsExhibitionBattle(void)
     return VarGet(VAR_EXHIBICION) != 0;
 }
 
+// Nombre del jugador mientras dura la exhibición (los mensajes dicen "POLER usó…")
+static EWRAM_DATA u8 sNombreJugador[PLAYER_NAME_LENGTH + 1] = {0};
+
 void Exhibicion_Preparar(void)
 {
     u32 trainerId = (gSpecialVar_0x8004 == 0) ? TRAINER_POLER_EXHIBICION : TRAINER_ADRIAN_EXHIBICION;
@@ -125,12 +130,18 @@ void Exhibicion_Preparar(void)
     if (trainerId == TRAINER_POLER_EXHIBICION)
         Poler_ApplyRandomStats(gParties[B_TRAINER_PLAYER], TRAINER_POLER_POSTGAME);
     CalculatePlayerPartyCount();
-    VarSet(VAR_EXHIBICION, 1);
+    StringCopy(sNombreJugador, gSaveBlock2Ptr->playerName);
+    StringCopyN(gSaveBlock2Ptr->playerName, (trainerId == TRAINER_POLER_EXHIBICION) ? COMPOUND_STRING("POLER") : COMPOUND_STRING("ADRIAN"), PLAYER_NAME_LENGTH);
+    gSaveBlock2Ptr->playerName[PLAYER_NAME_LENGTH] = EOS;
+    // 1 = juegas como POLER, 2 = como ADRIAN (elige el sprite de espaldas; ver GetPlayerTrainerPic)
+    VarSet(VAR_EXHIBICION, (trainerId == TRAINER_POLER_EXHIBICION) ? 1 : 2);
 }
 
 void Exhibicion_Restaurar(void)
 {
     LoadPlayerParty();
     CalculatePlayerPartyCount();
+    if (sNombreJugador[0] != EOS && sNombreJugador[0] != 0)
+        StringCopy(gSaveBlock2Ptr->playerName, sNombreJugador);
     VarSet(VAR_EXHIBICION, 0);
 }

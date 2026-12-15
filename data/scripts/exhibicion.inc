@@ -16,6 +16,7 @@ Exhibicion_EventScript_Return:
 Exhibicion_EventScript_Talk::
 	lock
 	faceplayer
+	playbgm MUS_ENCOUNTER_ADRIAN, TRUE
 	goto_if_set FLAG_TEMP_1, Exhibicion_EventScript_Choose
 	msgbox Exhibicion_Text_Intro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_1
@@ -53,6 +54,7 @@ Exhibicion_EventScript_WinnerAdrian:
 Exhibicion_EventScript_End:
 	msgbox Exhibicion_Text_Goodbye, MSGBOX_DEFAULT
 	closemessage
+	fadedefaultbgm
 	setflag FLAG_EXHIBICION_HECHA
 	removeobject LOCALID_EXHIB_POLER
 	removeobject LOCALID_EXHIB_ADRIAN
@@ -69,6 +71,7 @@ Exhibicion_EventScript_ChoseAdrian:
 
 Exhibicion_EventScript_Later:
 	msgbox Exhibicion_Text_Later, MSGBOX_DEFAULT
+	fadedefaultbgm
 	release
 	end
 

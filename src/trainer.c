@@ -1,5 +1,7 @@
 #include "global.h"
 #include "constants/trainers.h"
+#include "event_data.h"
+#include "constants/vars.h"
 
 static enum TrainerPicID GetEmeraldTrainerPic(enum Gender gender)
 {
@@ -17,6 +19,14 @@ static enum TrainerPicID GetKantoTrainerPic(enum Gender gender)
 
 enum TrainerPicID GetPlayerTrainerPic(enum Gender gender, enum GameVersion version)
 {
+    // Exhibición de Algaria: el jugador combate como POLER (1) o ADRIAN (2)
+    switch (VarGet(VAR_EXHIBICION))
+    {
+    case 1:
+        return TRAINER_PIC_POLER;
+    case 2:
+        return TRAINER_PIC_ADRIAN;
+    }
     switch (version)
     {
         case VERSION_SAPPHIRE:

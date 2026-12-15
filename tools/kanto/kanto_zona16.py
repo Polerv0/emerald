@@ -33,7 +33,7 @@ OWNER_T = {
 
 
 # ------------------------------------------------------------------ Reto final: POLER y ADRIAN (combate doble)
-# Tú y tu rival original (AURA o BRUNO) contra POLER y ADRIAN, con 3 POKéMON cada uno.
+# Tú y tu rival original (AURA o BRUNO) contra POLER y ADRIAN, con 3 POKéMON cada uno. Repetible.
 DUO = 'KantoTrainerTower_Roof_EventScript_Duo'
 DUO_MS = '\tmap_script MAP_SCRIPT_ON_TRANSITION, KantoTrainerTower_Roof_OnTransition\n'
 DUO_S = f"""KantoTrainerTower_Roof_OnTransition::
@@ -94,6 +94,14 @@ KantoTrainerTower_Roof_OnTransitionEnd::
 
 {DUO}After::
 	msgbox KantoTrainerTower_Roof_Text_DuoAfter, MSGBOX_DEFAULT
+	msgbox KantoTrainerTower_Roof_Text_DuoRematch, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, {DUO}Bye
+	playbgm MUS_ENCOUNTER_ADRIAN, TRUE
+	goto {DUO}Ask
+	end
+
+{DUO}Bye::
+	msgbox KantoTrainerTower_Roof_Text_DuoBye, MSGBOX_DEFAULT
 	release
 	end
 
@@ -118,9 +126,11 @@ DUO_T = {
     'KantoTrainerTower_Roof_Text_PolerDefeat': '¡No puede ser! ¡Con ADRIAN a mi lado!',
     'KantoTrainerTower_Roof_Text_AdrianDefeat': 'Un equipo perfecto. Lo reconozco.',
     'KantoTrainerTower_Roof_Text_DuoWon': 'POLER: Uf... Ni con ADRIAN he podido...|ADRIAN: No te lamentes, POLER. Hoy hemos luchado contra los mejores de HOENN.|{RIVAL}: ¡Lo hemos conseguido, {PLAYER}! ¡Somos imparables!|POLER: La próxima vez seré yo quien gane. ¡Te lo juro!',
+    'KantoTrainerTower_Roof_Text_DuoRematch': 'POLER: ¿Qué? ¿Vienes a por otra? ¡Esta vez no pienso perder!',
+    'KantoTrainerTower_Roof_Text_DuoBye': 'ADRIAN: Cuando quieras la revancha, sube a la azotea.',
     'KantoTrainerTower_Roof_Text_DuoAfter': 'POLER: Este viento me despeja la cabeza... Seguiré entrenando hasta superarte.|ADRIAN: Y yo estaré con él para verlo.',
     'KantoTrainerTower_Roof_Text_Rival': '{RIVAL}: ¡{PLAYER}! Me enteré de que POLER y ADRIAN estaban aquí arriba.|No te voy a dejar luchar sin mí. ¡Mi equipo está listo para ellos!',
-    'KantoTrainerTower_Roof_Text_RivalAfter': '{RIVAL}: ¡Qué combate! Mi padre no se lo va a creer.|Cuando quieras, volvemos a formar equipo.',
+    'KantoTrainerTower_Roof_Text_RivalAfter': '{RIVAL}: ¡Qué combate! Mi padre no se lo va a creer.|Si quieres la revancha contra POLER y ADRIAN, aquí estoy. ¡Volvemos a formar equipo!',
 }
 
 # Por piso: (gráfico, constante, nombre, clase, retrato, ¿mujer?, equipo, intro, derrota, después)

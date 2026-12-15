@@ -80,6 +80,14 @@ KantoTrainerTower_Roof_EventScript_DuoLater::
 
 KantoTrainerTower_Roof_EventScript_DuoAfter::
 	msgbox KantoTrainerTower_Roof_Text_DuoAfter, MSGBOX_DEFAULT
+	msgbox KantoTrainerTower_Roof_Text_DuoRematch, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, KantoTrainerTower_Roof_EventScript_DuoBye
+	playbgm MUS_ENCOUNTER_ADRIAN, TRUE
+	goto KantoTrainerTower_Roof_EventScript_DuoAsk
+	end
+
+KantoTrainerTower_Roof_EventScript_DuoBye::
+	msgbox KantoTrainerTower_Roof_Text_DuoBye, MSGBOX_DEFAULT
 	release
 	end
 
@@ -160,6 +168,14 @@ KantoTrainerTower_Roof_Text_DuoWon:
 	.string "POLER: La próxima vez seré yo quien\n"
 	.string "gane. ¡Te lo juro!$"
 
+KantoTrainerTower_Roof_Text_DuoRematch:
+	.string "POLER: ¿Qué? ¿Vienes a por otra? ¡Esta\n"
+	.string "vez no pienso perder!$"
+
+KantoTrainerTower_Roof_Text_DuoBye:
+	.string "ADRIAN: Cuando quieras la revancha,\n"
+	.string "sube a la azotea.$"
+
 KantoTrainerTower_Roof_Text_DuoAfter:
 	.string "POLER: Este viento me despeja la\n"
 	.string "cabeza... Seguiré entrenando hasta\l"
@@ -175,6 +191,7 @@ KantoTrainerTower_Roof_Text_Rival:
 KantoTrainerTower_Roof_Text_RivalAfter:
 	.string "{RIVAL}: ¡Qué combate! Mi padre no se lo va a\n"
 	.string "creer.\p"
-	.string "Cuando quieras, volvemos a formar\n"
-	.string "equipo.$"
+	.string "Si quieres la revancha contra POLER y\n"
+	.string "ADRIAN, aquí estoy. ¡Volvemos a formar\l"
+	.string "equipo!$"
 

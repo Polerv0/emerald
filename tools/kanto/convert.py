@@ -114,7 +114,7 @@ def convert(name, spec, rename):
     mid = rename[src['id']]
     U = upper_snake(name)
     out = {
-        'id': mid, 'name': name, 'layout': src['layout'], 'music': spec.get('music', src['music']),
+        'id': mid, 'name': name, 'layout': spec.get('layout', src['layout']), 'music': spec.get('music', src['music']),
         'region': 'REGION_HOENN', 'region_map_section': src['region_map_section'],
         'requires_flash': spec.get('requires_flash', src.get('requires_flash', False)), 'weather': src.get('weather', 'WEATHER_NONE'),
         'map_type': src['map_type'], 'allow_cycling': src.get('allow_cycling', True),

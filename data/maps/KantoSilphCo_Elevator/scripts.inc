@@ -27,7 +27,7 @@ KantoSilphCo_Elevator_EventScript_Panel0::
 	setdynamicwarp MAP_KANTO_SILPH_CO_1F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived0, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -36,7 +36,7 @@ KantoSilphCo_Elevator_EventScript_Panel1::
 	setdynamicwarp MAP_KANTO_SILPH_CO_2F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived1, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -45,7 +45,7 @@ KantoSilphCo_Elevator_EventScript_Panel2::
 	setdynamicwarp MAP_KANTO_SILPH_CO_3F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived2, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -54,7 +54,7 @@ KantoSilphCo_Elevator_EventScript_Panel3::
 	setdynamicwarp MAP_KANTO_SILPH_CO_4F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived3, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -63,7 +63,7 @@ KantoSilphCo_Elevator_EventScript_Panel4::
 	setdynamicwarp MAP_KANTO_SILPH_CO_5F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived4, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -72,7 +72,7 @@ KantoSilphCo_Elevator_EventScript_Panel5::
 	setdynamicwarp MAP_KANTO_SILPH_CO_6F, 20, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived5, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -81,7 +81,7 @@ KantoSilphCo_Elevator_EventScript_Panel6::
 	setdynamicwarp MAP_KANTO_SILPH_CO_7F, 23, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived6, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -90,7 +90,7 @@ KantoSilphCo_Elevator_EventScript_Panel7::
 	setdynamicwarp MAP_KANTO_SILPH_CO_8F, 22, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived7, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -99,7 +99,7 @@ KantoSilphCo_Elevator_EventScript_Panel8::
 	setdynamicwarp MAP_KANTO_SILPH_CO_9F, 24, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived8, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -108,7 +108,7 @@ KantoSilphCo_Elevator_EventScript_Panel9::
 	setdynamicwarp MAP_KANTO_SILPH_CO_10F, 13, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived9, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -117,7 +117,7 @@ KantoSilphCo_Elevator_EventScript_Panel10::
 	setdynamicwarp MAP_KANTO_SILPH_CO_11F, 13, 3
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoSilphCo_Elevator_Text_Arrived10, MSGBOX_DEFAULT
 	releaseall
 	end

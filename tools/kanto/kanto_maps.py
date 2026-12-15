@@ -400,3 +400,5 @@ import kanto_zona9 as _Z9
 MAPS.update(_Z9.MAPS); TRAINERS += _Z9.TRAINERS; WILD += _Z9.WILD; HEAL += _Z9.HEAL
 import kanto_zona10 as _Z10
 MAPS.update(_Z10.MAPS); TRAINERS += _Z10.TRAINERS; WILD += _Z10.WILD; HEAL += _Z10.HEAL
+import kanto_zona11 as _Z11
+MAPS.update(_Z11.MAPS); TRAINERS += _Z11.TRAINERS; WILD += _Z11.WILD; HEAL += _Z11.HEAL

@@ -39331,6 +39331,1239 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_KANTO_SEAFOAM_ISLANDS_1F",
+          "base_label": "gKantoSeafoamIslands_1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SHELLDER"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_JYNX"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_WEAVILE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEAFOAM_ISLANDS_B1F",
+          "base_label": "gKantoSeafoamIslands_B1F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_SHELLDER"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_JYNX"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_WEAVILE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEAFOAM_ISLANDS_B2F",
+          "base_label": "gKantoSeafoamIslands_B2F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_SHELLDER"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_JYNX"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_WEAVILE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEAFOAM_ISLANDS_B3F",
+          "base_label": "gKantoSeafoamIslands_B3F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_SHELLDER"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_JYNX"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_WEAVILE"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 64,
+                "max_level": 68,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 66,
+                "max_level": 70,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 68,
+                "max_level": 72,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 68,
+                "max_level": 72,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 70,
+                "max_level": 74,
+                "species": "SPECIES_LAPRAS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SEAFOAM_ISLANDS_B4F",
+          "base_label": "gKantoSeafoamIslands_B4F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_SHELLDER"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_JYNX"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_WEAVILE"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 65,
+                "max_level": 69,
+                "species": "SPECIES_TENTACRUEL"
+              },
+              {
+                "min_level": 67,
+                "max_level": 71,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 69,
+                "max_level": 73,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 69,
+                "max_level": 73,
+                "species": "SPECIES_SLOWBRO"
+              },
+              {
+                "min_level": 71,
+                "max_level": 75,
+                "species": "SPECIES_LAPRAS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_POWER_PLANT",
+          "base_label": "gKantoPowerPlant",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_ELECTRODE"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_MAGNEMITE"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PIKACHU"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_RAICHU"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_ELECTABUZZ"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_ELECTRODE"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_MAGNEZONE"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_ROTOM"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_ELECTIVIRE"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_RAICHU_ALOLA"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_CERULEAN_CAVE_1F",
+          "base_label": "gKantoCeruleanCave_1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_ELECTRODE"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_RHYPERIOR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_CERULEAN_CAVE_2F",
+          "base_label": "gKantoCeruleanCave_2F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 70,
+                "max_level": 72,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 71,
+                "max_level": 73,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_ELECTRODE"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_RHYPERIOR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_CERULEAN_CAVE_B1F",
+          "base_label": "gKantoCeruleanCave_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 72,
+                "max_level": 74,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_KADABRA"
+              },
+              {
+                "min_level": 73,
+                "max_level": 75,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_ELECTRODE"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_WOBBUFFET"
+              },
+              {
+                "min_level": 74,
+                "max_level": 76,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 75,
+                "max_level": 77,
+                "species": "SPECIES_ALAKAZAM"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_CROBAT"
+              },
+              {
+                "min_level": 76,
+                "max_level": 78,
+                "species": "SPECIES_RHYPERIOR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_POKEMON_MANSION_1F",
+          "base_label": "gKantoPokemonMansion_1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_KOFFING"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_WEEZING"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_RAPIDASH"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_NINETALES"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_GROWLITHE"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_MAGMAR"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_MAGMORTAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_POKEMON_MANSION_2F",
+          "base_label": "gKantoPokemonMansion_2F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_KOFFING"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_WEEZING"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_RAPIDASH"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_NINETALES"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_GROWLITHE"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_MAGMAR"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_MAGMORTAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_POKEMON_MANSION_3F",
+          "base_label": "gKantoPokemonMansion_3F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_KOFFING"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_WEEZING"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_RAPIDASH"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_NINETALES"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_GROWLITHE"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_MAGMAR"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_MAGMORTAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_POKEMON_MANSION_B1F",
+          "base_label": "gKantoPokemonMansion_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_KOFFING"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_WEEZING"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_RAPIDASH"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_NINETALES"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_GROWLITHE"
+              },
+              {
+                "min_level": 68,
+                "max_level": 70,
+                "species": "SPECIES_MAGMAR"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_DITTO"
+              },
+              {
+                "min_level": 69,
+                "max_level": 71,
+                "species": "SPECIES_MAGMORTAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SAFARI_ZONE_CENTER",
+          "base_label": "gKantoSafariZone_Center",
+          "land_mons": {
+            "encounter_rate": 25,
+            "mons": [
+              {
+                "min_level": 60,
+                "max_level": 62,
+                "species": "SPECIES_NIDORAN_F"
+              },
+              {
+                "min_level": 60,
+                "max_level": 62,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_NIDORAN_M"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_EXEGGCUTE"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_RHYHORN"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_VENONAT"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SCYTHER"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_CHANSEY"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SAFARI_ZONE_EAST",
+          "base_label": "gKantoSafariZone_East",
+          "land_mons": {
+            "encounter_rate": 25,
+            "mons": [
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_NIDORINA"
+              },
+              {
+                "min_level": 61,
+                "max_level": 63,
+                "species": "SPECIES_NIDORINO"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_EXEGGCUTE"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_PARASECT"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_DODRIO"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_LOPUNNY"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_TAUROS"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SAFARI_ZONE_NORTH",
+          "base_label": "gKantoSafariZone_North",
+          "land_mons": {
+            "encounter_rate": 25,
+            "mons": [
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_RHYHORN"
+              },
+              {
+                "min_level": 62,
+                "max_level": 64,
+                "species": "SPECIES_RHYDON"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_NIDOKING"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_EXEGGUTOR"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_VENOMOTH"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_SCYTHER"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_LOPUNNY"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_KANTO_SAFARI_ZONE_WEST",
+          "base_label": "gKantoSafariZone_West",
+          "land_mons": {
+            "encounter_rate": 25,
+            "mons": [
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_TAUROS"
+              },
+              {
+                "min_level": 63,
+                "max_level": 65,
+                "species": "SPECIES_DODRIO"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_NIDOQUEEN"
+              },
+              {
+                "min_level": 64,
+                "max_level": 66,
+                "species": "SPECIES_NIDOKING"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_EXEGGUTOR"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_KANGASKHAN"
+              },
+              {
+                "min_level": 65,
+                "max_level": 67,
+                "species": "SPECIES_SCYTHER"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_PINSIR"
+              },
+              {
+                "min_level": 66,
+                "max_level": 68,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_TANGELA"
+              },
+              {
+                "min_level": 67,
+                "max_level": 69,
+                "species": "SPECIES_TANGROWTH"
+              }
+            ]
+          }
         }
       ]
     },

@@ -94,8 +94,8 @@
 #define FLAG_HIDE_LEG_KORAIDON 0x48 // Fase F: legendario del postgame oculto
 #define FLAG_HIDE_LEG_MOLTRES 0x49 // Fase F: legendario del postgame oculto
 #define FLAG_HIDE_LEG_ZAPDOS 0x4A // Fase F: legendario del postgame oculto
-#define FLAG_UNUSED_0x04B    0x4B // Unused Flag
-#define FLAG_UNUSED_0x04C    0x4C // Unused Flag
+#define FLAG_HIDE_LEG_ARTICUNO 0x4B // Fase F: legendario del postgame oculto
+#define FLAG_HIDE_LEG_MEWTWO 0x4C // Fase F: legendario del postgame oculto
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag
 #define FLAG_UNUSED_0x04E    0x4E // Unused Flag
 #define FLAG_UNUSED_0x04F    0x4F // Unused Flag
@@ -518,18 +518,18 @@
 #define FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL 0x1D8
 #define FLAG_ENABLE_JUAN_MATCH_CALL          0x1D9
 
-#define FLAG_UNUSED_0x1DA                    0x1DA // Unused Flag
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_NORTH_TM_STEEL_WING 0x1DA // Kanto (postgame)
 
 #define FLAG_SHOWN_MYSTIC_TICKET             0x1DB
 #define FLAG_DEFEATED_HO_OH                  0x1DC
 #define FLAG_DEFEATED_LUGIA                  0x1DD
 
-#define FLAG_UNUSED_0x1DE                    0x1DE // Unused Flag
-#define FLAG_UNUSED_0x1DF                    0x1DF // Unused Flag
-#define FLAG_UNUSED_0x1E0                    0x1E0 // Unused Flag
-#define FLAG_UNUSED_0x1E1                    0x1E1 // Unused Flag
-#define FLAG_UNUSED_0x1E2                    0x1E2 // Unused Flag
-#define FLAG_UNUSED_0x1E3                    0x1E3 // Unused Flag
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_NORTH_QUICK_CLAW 0x1DE // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_WEST_RARE_CANDY 0x1DF // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_WEST_TM_DOUBLE_TEAM 0x1E0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_WEST_MAX_POTION 0x1E1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_WEST_MAX_REVIVE 0x1E2 // Kanto (postgame)
+#define FLAG_KANTO_RECEIVED_LOPUNNITE 0x1E3 // Kanto (postgame)
 
 // Mystery Gift Flags (Unknown)
 #define FLAG_MYSTERY_GIFT_DONE               0x1E4
@@ -732,26 +732,26 @@
 #define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
 #define FLAG_UNUSED_0x2A6  0x2A6 // Unused Flag
 #define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
-#define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
-#define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
-#define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
-#define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag
-#define FLAG_UNUSED_0x2AC  0x2AC // Unused Flag
-#define FLAG_UNUSED_0x2AD  0x2AD // Unused Flag
-#define FLAG_UNUSED_0x2AE  0x2AE // Unused Flag
-#define FLAG_UNUSED_0x2AF  0x2AF // Unused Flag
-#define FLAG_UNUSED_0x2B0  0x2B0 // Unused Flag
-#define FLAG_UNUSED_0x2B1  0x2B1 // Unused Flag
-#define FLAG_UNUSED_0x2B2  0x2B2 // Unused Flag
-#define FLAG_UNUSED_0x2B3  0x2B3 // Unused Flag
-#define FLAG_UNUSED_0x2B4  0x2B4 // Unused Flag
-#define FLAG_UNUSED_0x2B5  0x2B5 // Unused Flag
-#define FLAG_UNUSED_0x2B6  0x2B6 // Unused Flag
-#define FLAG_UNUSED_0x2B7  0x2B7 // Unused Flag
-#define FLAG_UNUSED_0x2B8  0x2B8 // Unused Flag
-#define FLAG_UNUSED_0x2B9  0x2B9 // Unused Flag
-#define FLAG_UNUSED_0x2BA  0x2BA // Unused Flag
-#define FLAG_UNUSED_0x2BB  0x2BB // Unused Flag
+#define FLAG_KANTO_RECEIVED_EEVEE 0x2A8 // Kanto (postgame)
+#define FLAG_KANTO_MANSION_SWITCH 0x2A9 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_1F_CARBOS 0x2AA // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_1F_ESCAPE_ROPE 0x2AB // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_1F_PROTEIN 0x2AC // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_2F_CALCIUM 0x2AD // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_2F_ZINC 0x2AE // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_2F_HP_UP 0x2AF // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_3F_MAX_POTION 0x2B0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_3F_IRON 0x2B1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_B1F_TM_SOLAR_BEAM 0x2B2 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_B1F_TM_BLIZZARD 0x2B3 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_B1F_FULL_RESTORE 0x2B4 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POKEMON_MANSION_B1F_RARE_CANDY 0x2B5 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_CENTER_NUGGET 0x2B6 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_EAST_MAX_POTION 0x2B7 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_EAST_FULL_RESTORE 0x2B8 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_EAST_TM_SUNNY_DAY 0x2B9 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_EAST_LEAF_STONE 0x2BA // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SAFARI_ZONE_NORTH_PROTEIN 0x2BB // Kanto (postgame)
 
 // Event Flags
 #define FLAG_HIDE_ROUTE_101_BIRCH_STARTERS_BAG                      0x2BC
@@ -1249,24 +1249,24 @@
 #define FLAG_KANTO_RECEIVED_CHARIZARDITES 0x4AB // Kanto (postgame)
 #define FLAG_KANTO_ITEM_SILPH_CO_11F_ZINC 0x4AC // Kanto (postgame)
 #define FLAG_KANTO_RECEIVED_AUDINITE 0x4AD // Kanto (postgame)
-#define FLAG_UNUSED_0x4AE                                           0x4AE // Unused Flag
-#define FLAG_UNUSED_0x4AF                                           0x4AF // Unused Flag
-#define FLAG_UNUSED_0x4B0                                           0x4B0 // Unused Flag
-#define FLAG_UNUSED_0x4B1                                           0x4B1 // Unused Flag
-#define FLAG_UNUSED_0x4B2                                           0x4B2 // Unused Flag
-#define FLAG_UNUSED_0x4B3                                           0x4B3 // Unused Flag
-#define FLAG_UNUSED_0x4B4                                           0x4B4 // Unused Flag
-#define FLAG_UNUSED_0x4B5                                           0x4B5 // Unused Flag
-#define FLAG_UNUSED_0x4B6                                           0x4B6 // Unused Flag
-#define FLAG_UNUSED_0x4B7                                           0x4B7 // Unused Flag
-#define FLAG_UNUSED_0x4B8                                           0x4B8 // Unused Flag
-#define FLAG_UNUSED_0x4B9                                           0x4B9 // Unused Flag
-#define FLAG_UNUSED_0x4BA                                           0x4BA // Unused Flag
-#define FLAG_UNUSED_0x4BB                                           0x4BB // Unused Flag
-#define FLAG_UNUSED_0x4BC                                           0x4BC // Unused Flag
-#define FLAG_UNUSED_0x4BD                                           0x4BD // Unused Flag
-#define FLAG_UNUSED_0x4BE                                           0x4BE // Unused Flag
-#define FLAG_UNUSED_0x4BF                                           0x4BF // Unused Flag
+#define FLAG_KANTO_ITEM_SEAFOAM_ISLANDS_1F_ICE_HEAL 0x4AE // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SEAFOAM_ISLANDS_B1F_WATER_STONE 0x4AF // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SEAFOAM_ISLANDS_B1F_REVIVE 0x4B0 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SEAFOAM_ISLANDS_B2F_BIG_PEARL 0x4B1 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_SEAFOAM_ISLANDS_B4F_BLASTOISINITE 0x4B2 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POWER_PLANT_MAX_POTION 0x4B3 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POWER_PLANT_TM_PROTECT 0x4B4 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POWER_PLANT_TM_THUNDER 0x4B5 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POWER_PLANT_THUNDER_STONE 0x4B6 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_POWER_PLANT_ELIXIR 0x4B7 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_1F_NUGGET 0x4B8 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_1F_FULL_RESTORE 0x4B9 // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_1F_MAX_ELIXIR 0x4BA // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_2F_PP_UP 0x4BB // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_2F_ULTRA_BALL 0x4BC // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_2F_FULL_RESTORE 0x4BD // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_B1F_MEWTWONITE_X 0x4BE // Kanto (postgame)
+#define FLAG_KANTO_ITEM_CERULEAN_CAVE_B1F_MEWTWONITE_Y 0x4BF // Kanto (postgame)
 #define FLAG_KANTO_ITEM_VIRIDIAN_CITY_ULTRA_BALL 0x4C0 // Kanto (postgame)
 #define FLAG_KANTO_ITEM_ROUTE2_PP_UP 0x4C1 // Kanto (postgame)
 #define FLAG_KANTO_ITEM_ROUTE2_MAX_REVIVE 0x4C2 // Kanto (postgame)

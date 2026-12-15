@@ -1108,6 +1108,13 @@
 #define TRAINER_KANTO_SILPH_GRUNT_17        1093
 #define TRAINER_KANTO_SILPH_GRUNT_18        1094
 #define TRAINER_KANTO_ATENEA                1095
+#define TRAINER_KANTO_TED                   1096
+#define TRAINER_KANTO_JOHNSON               1097
+#define TRAINER_KANTO_ARNIE                 1098
+#define TRAINER_KANTO_SIMON                 1099
+#define TRAINER_KANTO_BRAYDON               1100
+#define TRAINER_KANTO_LEWIS                 1101
+#define TRAINER_KANTO_IVAN                  1102
 // KANTO_ENTRENADORES_FIN
 
 // Combate de exhibición POLER contra ADRIAN (Ciudad Algaria, postgame):

@@ -22583,6 +22583,138 @@ Nature: Timid
 - Focus Blast
 - Nasty Plot
 
+=== TRAINER_KANTO_TED ===
+Name: TICO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 64
+
+Electrode
+Level: 65
+
+Porygon-Z
+Level: 64
+
+=== TRAINER_KANTO_JOHNSON ===
+Name: FLAVIO
+Class: Youngster
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Haunter
+Level: 64
+
+Mismagius
+Level: 65
+
+Dusknoir
+Level: 64
+
+=== TRAINER_KANTO_ARNIE ===
+Name: AMADEO
+Class: Burglar Frlg
+Pic: Burglar Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Arcanine
+Level: 65
+
+Ninetales
+Level: 66
+
+Magmortar
+Level: 65
+
+=== TRAINER_KANTO_SIMON ===
+Name: SIMÓN
+Class: Burglar Frlg
+Pic: Burglar Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Rapidash
+Level: 65
+
+Houndoom
+Level: 66
+
+Flareon
+Level: 65
+
+=== TRAINER_KANTO_BRAYDON ===
+Name: ARTURO
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 66
+
+Muk
+Level: 67
+
+Ditto
+Level: 66
+
+Rotom-Wash
+Level: 67
+
+=== TRAINER_KANTO_LEWIS ===
+Name: LAUREN
+Class: Burglar Frlg
+Pic: Burglar Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Camerupt
+Level: 66
+
+Torkoal
+Level: 67
+
+Typhlosion
+Level: 66
+
+=== TRAINER_KANTO_IVAN ===
+Name: IVÁN
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Smart Trainer
+
+Magnezone
+Level: 67
+
+Weezing-Galar
+Level: 68
+
+Porygon2
+Level: 67
+
+Klinklang
+Level: 68
+
 /* KANTO_ENTRENADORES_FIN */
 
 /*

@@ -20,6 +20,8 @@ Leg_EventScript_Investigador::
 	call_if_eq VAR_RESULT, 9, Leg_EventScript_PistaKoraidon
 	call_if_eq VAR_RESULT, 10, Leg_EventScript_PistaMoltres
 	call_if_eq VAR_RESULT, 11, Leg_EventScript_PistaZapdos
+	call_if_eq VAR_RESULT, 12, Leg_EventScript_PistaArticuno
+	call_if_eq VAR_RESULT, 13, Leg_EventScript_PistaMewtwo
 	call_if_eq VAR_0x8005, TRUE, Leg_EventScript_Vuelve
 	release
 	end
@@ -84,6 +86,14 @@ Leg_EventScript_PistaMoltres::
 
 Leg_EventScript_PistaZapdos::
 	msgbox Leg_Text_PistaZapdos, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaArticuno::
+	msgbox Leg_Text_PistaArticuno, MSGBOX_DEFAULT
+	return
+
+Leg_EventScript_PistaMewtwo::
+	msgbox Leg_Text_PistaMewtwo, MSGBOX_DEFAULT
 	return
 
 Leg_EventScript_Lugia::
@@ -230,6 +240,30 @@ Leg_EventScript_Zapdos::
 	goto Leg_EventScript_Combate
 	end
 
+Leg_EventScript_Articuno::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	seteventmon SPECIES_ARTICUNO, 70
+	setvar VAR_0x8007, 12
+	goto Leg_EventScript_Combate
+	end
+
+Leg_EventScript_Mewtwo::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	seteventmon SPECIES_MEWTWO, 70
+	setvar VAR_0x8007, 13
+	goto Leg_EventScript_Combate
+	end
+
 Leg_EventScript_Combate::
 	special Legendarios_AntesDelCombate
 	special BattleSetup_StartLegendaryBattle
@@ -268,7 +302,7 @@ Leg_Text_Vuelve:
 	.string "otra vez.$"
 
 Leg_Text_Todos:
-	.string "¡Increíble! Has capturado a los doce\n"
+	.string "¡Increíble! Has capturado a todos los\n"
 	.string "legendarios. Ya no me queda nada que\l"
 	.string "enseñarte.\p"
 	.string "Gracias por ayudarme con mi\n"
@@ -332,6 +366,19 @@ Leg_Text_PistaMoltres:
 	.string "MOLTRES.$"
 
 Leg_Text_PistaZapdos:
-	.string "En KANTO, junto a la CENTRAL DE ENERGÍA\n"
-	.string "de la RUTA 10, se ven rayos aunque no\l"
-	.string "haya tormenta. Es ZAPDOS.$"
+	.string "En KANTO, dentro de la CENTRAL DE\n"
+	.string "ENERGÍA abandonada de la RUTA 10, se\l"
+	.string "ven rayos aunque no haya tormenta. Es\l"
+	.string "ZAPDOS.$"
+
+Leg_Text_PistaArticuno:
+	.string "En KANTO, en el fondo de las ISLAS\n"
+	.string "ESPUMA, al sur de CIUDAD FUCSIA, el agua\l"
+	.string "se congela sola. Allí vive ARTICUNO.$"
+
+Leg_Text_PistaMewtwo:
+	.string "Al norte de CIUDAD CELESTE hay una\n"
+	.string "cueva a la que solo entran los\l"
+	.string "CAMPEONES. Dentro espera MEWTWO, el\l"
+	.string "POKéMON creado en la MANSIÓN de\l"
+	.string "CANELA.$"

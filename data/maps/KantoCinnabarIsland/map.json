@@ -57,6 +57,13 @@
   ],
   "warp_events": [
     {
+      "x": 8,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_KANTO_POKEMON_MANSION_1F",
+      "dest_warp_id": "1"
+    },
+    {
       "x": 20,
       "y": 4,
       "elevation": 0,

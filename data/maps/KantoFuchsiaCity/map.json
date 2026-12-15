@@ -230,10 +230,24 @@
   ],
   "warp_events": [
     {
+      "x": 24,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_KANTO_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE",
+      "dest_warp_id": "2"
+    },
+    {
       "x": 11,
       "y": 15,
       "elevation": 0,
       "dest_map": "MAP_KANTO_FUCHSIA_CITY_MART",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_KANTO_FUCHSIA_CITY_SAFARI_ZONE_OFFICE",
       "dest_warp_id": "1"
     },
     {

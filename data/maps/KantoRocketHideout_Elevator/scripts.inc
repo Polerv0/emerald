@@ -19,7 +19,7 @@ KantoRocketHideout_Elevator_EventScript_Panel0::
 	setdynamicwarp MAP_KANTO_ROCKET_HIDEOUT_B1F, 24, 25
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoRocketHideout_Elevator_Text_Arrived0, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -28,7 +28,7 @@ KantoRocketHideout_Elevator_EventScript_Panel1::
 	setdynamicwarp MAP_KANTO_ROCKET_HIDEOUT_B2F, 28, 16
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoRocketHideout_Elevator_Text_Arrived1, MSGBOX_DEFAULT
 	releaseall
 	end
@@ -37,7 +37,7 @@ KantoRocketHideout_Elevator_EventScript_Panel2::
 	setdynamicwarp MAP_KANTO_ROCKET_HIDEOUT_B4F, 20, 23
 	closemessage
 	playse SE_ELEVATOR
-	waitse
+	delay 60
 	msgbox KantoRocketHideout_Elevator_Text_Arrived2, MSGBOX_DEFAULT
 	releaseall
 	end

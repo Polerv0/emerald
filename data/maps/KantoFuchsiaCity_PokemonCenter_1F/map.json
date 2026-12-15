@@ -79,21 +79,21 @@
       "y": 8,
       "elevation": 3,
       "dest_map": "MAP_KANTO_FUCHSIA_CITY",
-      "dest_warp_id": "2"
+      "dest_warp_id": "4"
     },
     {
       "x": 7,
       "y": 8,
       "elevation": 3,
       "dest_map": "MAP_KANTO_FUCHSIA_CITY",
-      "dest_warp_id": "2"
+      "dest_warp_id": "4"
     },
     {
       "x": 8,
       "y": 8,
       "elevation": 3,
       "dest_map": "MAP_KANTO_FUCHSIA_CITY",
-      "dest_warp_id": "2"
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [],

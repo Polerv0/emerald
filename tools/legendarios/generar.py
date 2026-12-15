@@ -32,7 +32,9 @@ LEGENDARIOS = [
     ('ZACIAN',    'PetalburgWoods',            38,  5, False),
     ('KORAIDON',  'Route111',                  28, 44, False),
     ('MOLTRES',   'KantoVictoryRoad_3F',       31, 10, True),
-    ('ZAPDOS',    'KantoRoute10',               3, 44, True),
+    ('ZAPDOS',    'KantoPowerPlant',             5, 11, True),
+    ('ARTICUNO',  'KantoSeafoamIslands_B4F',     9,  2, True),
+    ('MEWTWO',    'KantoCeruleanCave_B1F',       7, 12, True),
 ]
 PRIMER_FLAG = 0x3F
 
@@ -49,7 +51,9 @@ PISTAS = {
     'ZACIAN': 'En el BOSQUE PETALIA, en la zona del noreste, alguien vio un lobo con una espada. Era ZACIAN.',
     'KORAIDON': 'En el desierto de la RUTA 111 corre un POKéMON enorme entre la arena. Te harán falta las GAFAS AISLANTES. Es KORAIDON.',
     'MOLTRES': 'En KANTO, en el último piso de la CALLE VICTORIA, arde un ave de fuego: MOLTRES.',
-    'ZAPDOS': 'En KANTO, junto a la CENTRAL DE ENERGÍA de la RUTA 10, se ven rayos aunque no haya tormenta. Es ZAPDOS.',
+    'ZAPDOS': 'En KANTO, dentro de la CENTRAL DE ENERGÍA abandonada de la RUTA 10, se ven rayos aunque no haya tormenta. Es ZAPDOS.',
+    'ARTICUNO': 'En KANTO, en el fondo de las ISLAS ESPUMA, al sur de CIUDAD FUCSIA, el agua se congela sola. Allí vive ARTICUNO.',
+    'MEWTWO': 'Al norte de CIUDAD CELESTE hay una cueva a la que solo entran los CAMPEONES. Dentro espera MEWTWO, el POKéMON creado en la MANSIÓN de CANELA.',
 }
 INVESTIGADOR = ('EverGrandeCity_PokemonCenter_1F', 2, 3)
 
@@ -59,7 +63,7 @@ TEXTOS = {
     'Leg_Text_Saludo': ['¡Hola, CAMPEÓN! Desde que entraste en el SALÓN DE LA FAMA han aparecido POKéMON legendarios de otras regiones.',
                         'Aún te quedan {STR_VAR_1} por capturar. Te cuento lo que sé del siguiente.'],
     'Leg_Text_Vuelve': ['Ese lo debilitaste, así que ahora mismo no está. Volverá cuando ganes la LIGA otra vez.'],
-    'Leg_Text_Todos': ['¡Increíble! Has capturado a los doce legendarios. Ya no me queda nada que enseñarte.',
+    'Leg_Text_Todos': ['¡Increíble! Has capturado a todos los legendarios. Ya no me queda nada que enseñarte.',
                        'Gracias por ayudarme con mi investigación, CAMPEÓN.'],
 }
 

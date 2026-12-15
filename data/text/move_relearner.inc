@@ -25,7 +25,7 @@ MoveRelearner_Text_ChoosePkmn:
 	.string "Please choose your Pokémon.$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "You have no Pokémon.$"
+	.string "No tienes ningún POKéMON.$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
 	.string "Lo siento…\n"

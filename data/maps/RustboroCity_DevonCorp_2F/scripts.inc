@@ -367,8 +367,8 @@ RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
-	.string "Uh-oh, you’ve got too many POKéMON.\n"
-	.string "You have no room for this one.$"
+	.string "¡Uy! Llevas demasiados POKéMON.\n"
+	.string "No tienes sitio para este.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
 	.string "Estoy intentando crear una nueva\n"

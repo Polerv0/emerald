@@ -62,7 +62,7 @@ static void UpdateStairsMovement(s16, s16, s16*, s16*, s16*);
 static void Task_StairWarp(u8);
 static void ForceStairsMovement(u32, s16*, s16*);
 
-static const u8 sText_PlayerScurriedFromSafari[] = _("{PLAYER} scurried away,\nprotecting the exhausted and fainted\nPOKéMON from further harm…\p");
+static const u8 sText_PlayerScurriedFromSafari[] = _("{PLAYER} se fue corriendo para\nproteger a sus POKéMON debilitados\nde más daños…\p");
 static const u8 sText_PlayerScurriedToCenter[] = _("{PLAYER} fue corriendo al Centro Pokémon,\nprotegiendo a sus exhaustos\nPokémon de más daño…\p");
 static const u8 sText_PlayerScurriedBackHome[] = _("{PLAYER} fue corriendo a su casa,\nprotegiendo a sus exhaustos\nPokémon de más daño…\p");
 static const u8 sText_PlayerRegroupCenter[] = _("{PLAYER} volvió corriendo al Centro Pokémon\npara reagruparse y considerar\nsu estrategia de combate…\p");

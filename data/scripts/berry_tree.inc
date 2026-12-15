@@ -267,23 +267,23 @@ BerryTree_Text_PlantedOneBerry:
 
 BerryTree_Text_BerryGrowthStage1:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "This is where you planted the\n{STR_VAR_1}!$"
+	.string "¡Aquí plantaste la\n{STR_VAR_1}!$"
 .else
-	.string "One {STR_VAR_1} was planted here.$"
+	.string "Aquí se plantó una {STR_VAR_1}.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage2:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1} is sprouting!$"
+	.string "¡La {STR_VAR_1} está brotando!$"
 .else
-	.string "{STR_VAR_1} has sprouted.$"
+	.string "La {STR_VAR_1} ha brotado.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage3:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1}'s seedling is growing well!$"
+	.string "¡El brote de {STR_VAR_1} crece bien!$"
 .else
-	.string "This {STR_VAR_1} plant is growing taller.$"
+	.string "La planta de {STR_VAR_1} está creciendo.$"
 .endif
 
 BerryTree_Text_BerryGrowthStageTrunk:
@@ -294,7 +294,7 @@ BerryTree_Text_BerryGrowthStageBudding:
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "The {STR_VAR_1} tree is in bloom!$"
+	.string "¡El árbol de {STR_VAR_1} está en flor!$"
 .else
 	.string "These {STR_VAR_1} flowers are blooming\n"
 	.string "{STR_VAR_2}.$"

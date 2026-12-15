@@ -1064,8 +1064,8 @@ BattleFrontier_BattleTowerLobby_Text_WhichLevelMode:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
-	.string "Please select the POKéMON you wish\n"
-	.string "to enter.$"
+	.string "Selecciona los POKéMON con los\n"
+	.string "que quieres participar.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
 	.string "Antes de entrar en una SALA BATALLA,\n"
@@ -1083,80 +1083,88 @@ BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible POKéMON.\p"
-	.string "You must have {STR_VAR_2} different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes {STR_VAR_2} POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas {STR_VAR_2} POKéMON diferentes\n"
+	.string "de nivel 50 o inferior para participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd:
 	.string "Vuelve cuando estés preparado.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible POKéMON.\p"
-	.string "You must have {STR_VAR_2} different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes {STR_VAR_2} POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas {STR_VAR_2} POKéMON diferentes\n"
+	.string "para poder participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas tres POKéMON diferentes\n"
+	.string "de nivel 50 o inferior para participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas tres POKéMON diferentes\n"
+	.string "para poder participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
-	.string "Excuse me!\p"
-	.string "You don't have four eligible POKéMON.\p"
-	.string "You must have four different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes cuatro POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas cuatro POKéMON diferentes\n"
+	.string "de nivel 50 o inferior para participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
-	.string "Excuse me!\p"
-	.string "You don't have four eligible POKéMON.\p"
-	.string "You must have four different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes cuatro POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas cuatro POKéMON diferentes\n"
+	.string "para poder participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
-	.string "Excuse me!\p"
-	.string "You don't have two eligible POKéMON.\p"
-	.string "You must have two different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes dos POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas dos POKéMON diferentes\n"
+	.string "de nivel 50 o inferior para participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
-	.string "Excuse me!\p"
-	.string "You don't have two eligible POKéMON.\p"
-	.string "You must have two different POKéMON\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes dos POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas dos POKéMON diferentes\n"
+	.string "para poder participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle:
 	.string "¡Aquí ponemos a prueba la destreza\n"
@@ -1297,11 +1305,12 @@ BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
-	.string "You have chosen the same kind of\n"
-	.string "POKéMON as your friend.\p"
-	.string "Please choose two POKéMON different\n"
-	.string "from your friend’s, match the level\l"
-	.string "you wish to enter, and register again.$"
+	.string "Has elegido la misma especie de\n"
+	.string "POKéMON que tu amigo.\p"
+	.string "Elige dos POKéMON distintos de los\n"
+	.string "de tu amigo, ajusta el nivel en el\l"
+	.string "que quieres participar y vuelve a\l"
+	.string "inscribirte.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
 	.string "En las SALAS BATALLA de COMBATES\n"
@@ -1329,10 +1338,10 @@ BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.\p"
-	.string "Your friend has also selected the\n"
-	.string "POKéMON {STR_VAR_1} and {STR_VAR_2}.$"
+	.string "Tu amigo ha elegido un nivel\n"
+	.string "de combate distinto.\p"
+	.string "Además, ha elegido a los POKéMON\n"
+	.string "{STR_VAR_1} y {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
 	.string "Elige dos POKéMON distintos a los\n"

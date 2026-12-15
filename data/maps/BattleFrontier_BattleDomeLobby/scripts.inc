@@ -483,23 +483,25 @@ BattleFrontier_BattleDomeLobby_Text_SelectThreeMons:
 	.string "con los que quieres combatir.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "Also, the POKéMON must be holding\n"
-	.string "different kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd:
 	.string "Vuelve cuando estés preparado.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres POKéMON que puedan\n"
+	.string "participar.\p"
+	.string "Necesitas tres POKéMON diferentes\n"
+	.string "de nivel 50 o inferior para participar.\p"
+	.string "Además, deben llevar equipados\n"
+	.string "objetos distintos.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome:
 	.string "Venga, pasemos a la CÚPULA BATALLA.$"

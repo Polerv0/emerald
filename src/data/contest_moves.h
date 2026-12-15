@@ -87,7 +87,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_STARTLE_PREV_MON] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Startles the last Pokémon\nto act before the user."),
+        .description = COMPOUND_STRING("Asusta al último POKéMON\nque actuó antes."),
         #else
         .description = COMPOUND_STRING("Asusta al POKéMON que se\nha exhibido antes que tú."),
         #endif
@@ -99,7 +99,7 @@ const struct ContestEffect gContestEffects[] =
     [CONTEST_EFFECT_STARTLE_PREV_MONS] =
     {
         #if C_UPDATED_MOVE_EFFECTS >= GEN_6
-        .description = COMPOUND_STRING("Startles all of the Pokémon\nto act before the user."),
+        .description = COMPOUND_STRING("Asusta a todos los POKéMON\nque actuaron antes."),
         #else
         .description = COMPOUND_STRING("Startles all POKéMON that\nhave done their appeals."),
         #endif

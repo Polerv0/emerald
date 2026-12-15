@@ -583,14 +583,14 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "POKéMON qualified for the challenge.\p"
-	.string "The three POKéMON must be different\n"
-	.string "and each no higher than Level 50.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your POKéMON.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "¡Un pequeño problema, aventurero!\p"
+	.string "Parece que no tienes tres POKéMON\n"
+	.string "aptos para el desafío.\p"
+	.string "Los tres POKéMON deben ser distintos\n"
+	.string "y no superar el nivel 50.\p"
+	.string "Recuerda también quitarles todos\n"
+	.string "los objetos a tus POKéMON.\p"
+	.string "Los HUEVOS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd:
 	.string "Cuando estés preparado,\n"

@@ -1377,9 +1377,9 @@ LilycoveCity_ContestLobby_Text_ContestReception:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
-	.string "Hello!\p"
-	.string "This reception counter is only\n"
-	.string "for 4-player POKéMON CONTESTS.$"
+	.string "¡Hola!\p"
+	.string "Este mostrador es solo para\n"
+	.string "CONCURSOS POKéMON de 4 jugadores.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
 	.string "Si quieres, podemos inscribir a tu\n"

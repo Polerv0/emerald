@@ -2907,9 +2907,9 @@ MatchCall_Text_RegisteredBirch:
 	.string "ABEDUL en el POKéNAV.$"
 
 MatchCall_Text_UnusedProfBirch:
-	.string "PROF. BIRCH: When one has both\n"
-	.string "the POKéDEX and POKéNAV, studying\l"
-	.string "POKéMON becomes more fun, eh?$"
+	.string "PROF. ABEDUL: Con la POKéDEX y el\n"
+	.string "POKéNAV, estudiar a los POKéMON\l"
+	.string "es mucho más divertido, ¿eh?$"
 
 MatchCall_Text_MrStone1::
 	.string "SR. PEÑAS: ¿Sí? ¡{PLAYER}{KUN}!\p"

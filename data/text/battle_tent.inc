@@ -49,7 +49,7 @@ FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
 	.string "participar en este desafío.\p"
 	.string "Cuando los consigas, deben sostener\n"
 	.string "distintos tipos de objeto.\p"
-	.string "Los HUEVOS{STR_VAR_1} participar.\p"
+	.string "Los HUEVOS{STR_VAR_1}.\p"
 	.string "Vuelve cuando cumplas las condiciones\n"
 	.string "para aceptar el desafío.$"
 
@@ -61,7 +61,7 @@ FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "para poder participar.\p"
 	.string "Además, deben sostener distintos\n"
 	.string "tipos de objeto.\p"
-	.string "Los HUEVOS{STR_VAR_1} participar.\p"
+	.string "Los HUEVOS{STR_VAR_1}.\p"
 	.string "Vuelve cuando cumplas las condiciones\n"
 	.string "para aceptar el desafío.$"
 
@@ -161,7 +161,7 @@ VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
 	.string "para poder participar.\p"
 	.string "Además, deben sostener distintos\n"
 	.string "tipos de objeto.\p"
-	.string "Los HUEVOS{STR_VAR_1} participar.\p"
+	.string "Los HUEVOS{STR_VAR_1}.\p"
 	.string "Vuelve cuando cumplas las condiciones\n"
 	.string "para aceptar el desafío.$"
 
@@ -173,7 +173,7 @@ VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "para poder participar.\p"
 	.string "Además, deben sostener distintos\n"
 	.string "tipos de objeto.\p"
-	.string "Los HUEVOS{STR_VAR_1} participar.\p"
+	.string "Los HUEVOS{STR_VAR_1}.\p"
 	.string "Vuelve cuando cumplas las condiciones\n"
 	.string "para aceptar el desafío.$"
 
@@ -253,8 +253,8 @@ SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping:
-	.string "Okay, I will hold your POKéMON for\n"
-	.string "safekeeping while you compete.$"
+	.string "De acuerdo. Cuidaré de tus POKéMON\n"
+	.string "mientras participas.$"
 
 SlateportCity_BattleTentLobby_Text_StepThisWay:
 	.string "Pasa por aquí.$"
@@ -268,8 +268,8 @@ SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults:
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.$"
+	.string "Te devuelvo tus POKéMON a cambio\n"
+	.string "de los POKéMON de alquiler.$"
 
 SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons:
 	.string "¡Enhorabuena!\n"
@@ -366,26 +366,27 @@ VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading:
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules:
-	.string "Here at the VERDANTURF BATTLE TENT,\n"
-	.string "POKéMON are required to think and\l"
-	.string "battle by themselves.\p"
-	.string "Unlike in the wild, POKéMON that live\n"
-	.string "with people behave differently\l"
-	.string "depending on their nature.$"
+	.string "En la CARPA BATALLA de VERDEGAL,\n"
+	.string "los POKéMON deben pensar y combatir\l"
+	.string "por sí mismos.\p"
+	.string "A diferencia de los salvajes,\n"
+	.string "los POKéMON que viven con personas\l"
+	.string "se comportan de un modo u otro\l"
+	.string "según su naturaleza.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules:
-	.string "Depending on its nature, a POKéMON\n"
-	.string "may prefer to attack no matter what.\p"
-	.string "Another POKéMON may prefer to protect\n"
-	.string "itself from any harm.\p"
-	.string "Yet another may enjoy vexing or\n"
-	.string "confounding its foes.\p"
-	.string "Depending on its nature, a POKéMON\n"
-	.string "will have favorite moves that it is good\l"
-	.string "at using.\p"
-	.string "It may also dislike certain moves that\n"
-	.string "it has trouble using.$"
+	.string "Según su naturaleza, un POKéMON\n"
+	.string "puede preferir atacar pase lo que pase.\p"
+	.string "Otro puede preferir protegerse\n"
+	.string "de cualquier daño.\p"
+	.string "Y otro puede disfrutar molestando\n"
+	.string "o confundiendo a sus rivales.\p"
+	.string "Según su naturaleza, cada POKéMON\n"
+	.string "tiene movimientos favoritos que\l"
+	.string "sabe usar bien.\p"
+	.string "También puede detestar movimientos\n"
+	.string "que le cuesta utilizar.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:

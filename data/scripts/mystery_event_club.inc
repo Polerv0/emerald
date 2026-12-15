@@ -132,7 +132,7 @@ Text_ExplainProfile:
 	.string "¿Por qué no lo pruebas?$"
 
 Text_WhatsYourProfile:
-	.string "What's your profile?$"
+	.string "¿Cuál es tu perfil?$"
 
 Text_DontBeLikeThat:
 	.string "Venga… No seas así.\n"

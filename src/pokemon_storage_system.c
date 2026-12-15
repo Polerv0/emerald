@@ -859,7 +859,7 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
-static const u8 gText_JustOnePkmn[] = _("There is just one POKéMON with you.");
+static const u8 gText_JustOnePkmn[] = _("Solo llevas un POKéMON contigo.");
 static const u8 gText_PartyFull[] = _("¡Tu equipo está completo!");
 static const u8 gText_Box[] = _("CAJA");
 

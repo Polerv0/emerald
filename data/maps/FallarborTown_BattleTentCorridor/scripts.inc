@@ -49,10 +49,10 @@ FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
 
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
-	.string "See!\n"
-	.string "My POKéMON won all these RIBBONS!\p"
-	.string "Have your POKéMON earned any RIBBONS?\n"
-	.string "You can check them on your POKéNAV.$"
+	.string "¡Mira!\n"
+	.string "¡Mi POKéMON ganó todas estas CINTAS!\p"
+	.string "¿Tus POKéMON han ganado alguna CINTA?\n"
+	.string "Puedes verlas en tu POKéNAV.$"
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:

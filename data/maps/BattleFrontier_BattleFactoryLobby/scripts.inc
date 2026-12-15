@@ -366,8 +366,8 @@ BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your POKéMON for\n"
-	.string "safekeeping while you compete.$"
+	.string "De acuerdo. Cuidaré de tus POKéMON\n"
+	.string "mientras participas.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
 	.string "Pasa por aquí.$"
@@ -381,8 +381,8 @@ BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.$"
+	.string "Te devuelvo tus POKéMON a cambio\n"
+	.string "de los POKéMON de alquiler.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 	.string "¡Bravo! ¡Has ganado siete encuentros\n"

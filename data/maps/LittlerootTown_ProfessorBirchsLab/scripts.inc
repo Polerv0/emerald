@@ -941,8 +941,8 @@ LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone:
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
-	.string "Oh, you don’t have any room for\n"
-	.string "this POKéMON.$"
+	.string "Vaya, no tienes sitio para\n"
+	.string "este POKéMON.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
 	.string "AURA: {PLAYER}{KUN}, después de esto…\n"

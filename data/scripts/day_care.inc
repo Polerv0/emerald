@@ -368,7 +368,7 @@ Route117_PokemonDayCare_Text_YourTeamIsFull:
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "Which POKéMON will you take back?$"
+	.string "¿Qué POKéMON quieres llevarte?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
 	.string "Si quieres llevarte a tu {STR_VAR_1},\n"

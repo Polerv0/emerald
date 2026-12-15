@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera partidas guardadas (.sav) justo delante de cada gimnasio de Hoenn y de la Liga.
+"""Genera partidas guardadas (.sav) justo delante de cada gimnasio y Liga de Hoenn y de Kanto.
 
 Para cada punto de la historia:
   1. Reúne el estado: los eventos de historia completados (se aplican las mismas
@@ -241,6 +241,62 @@ DESTINOS = [
 ]
 MEDALLAS = ['FLAG_BADGE0%d_GET' % i for i in range(1, 9)]
 
+# --------------------------------------------------------------------------
+# Kanto (postgame): partidas 10-18, tras ganar la Liga de HOENN.
+# (carpeta, mapa, x, y, punto de curación, dinero, nivel del Pokémon principal)
+# Líderes por orden de medalla: (entrenador, megapiedra que regalan)
+# --------------------------------------------------------------------------
+KANTO_DESTINOS = [
+    ('10_Kanto_Gimnasio_Ciudad_Plateada_Brock', 'MAP_KANTO_PEWTER_CITY', 15, 17, 'HEAL_LOCATION_KANTO_PEWTER_CITY', 80000, 62),
+    ('11_Kanto_Gimnasio_Ciudad_Celeste_Misty', 'MAP_KANTO_CERULEAN_CITY', 31, 22, 'HEAL_LOCATION_KANTO_CERULEAN_CITY', 90000, 65),
+    ('12_Kanto_Gimnasio_Ciudad_Carmin_Teniente_Surge', 'MAP_KANTO_VERMILION_CITY', 14, 26, 'HEAL_LOCATION_KANTO_VERMILION_CITY', 100000, 67),
+    ('13_Kanto_Gimnasio_Ciudad_Azulona_Erika', 'MAP_KANTO_CELADON_CITY', 11, 31, 'HEAL_LOCATION_KANTO_CELADON_CITY', 110000, 70),
+    ('14_Kanto_Gimnasio_Ciudad_Fucsia_Koga', 'MAP_KANTO_FUCHSIA_CITY', 9, 33, 'HEAL_LOCATION_KANTO_FUCHSIA_CITY', 120000, 73),
+    ('15_Kanto_Gimnasio_Ciudad_Azafran_Sabrina', 'MAP_KANTO_SAFFRON_CITY', 46, 13, 'HEAL_LOCATION_KANTO_SAFFRON_CITY', 130000, 75),
+    ('16_Kanto_Gimnasio_Isla_Canela_Blaine', 'MAP_KANTO_CINNABAR_ISLAND', 20, 5, 'HEAL_LOCATION_KANTO_CINNABAR_ISLAND', 140000, 77),
+    ('17_Kanto_Gimnasio_Ciudad_Verde_Giovanni', 'MAP_KANTO_VIRIDIAN_CITY', 36, 11, 'HEAL_LOCATION_KANTO_VIRIDIAN_CITY', 150000, 79),
+    ('18_Kanto_Liga_Meseta_Anil', 'MAP_KANTO_INDIGO_PLATEAU_EXTERIOR', 11, 7, 'HEAL_LOCATION_KANTO_INDIGO_PLATEAU', 170000, 83),
+]
+KANTO_LIDERES = [('BROCK', 'AERODACTYLITE'), ('MISTY', 'SLOWBRONITE'), ('LT_SURGE', 'EELEKTROSSITE'),
+                 ('ERIKA', 'VICTREEBELITE'), ('KOGA', 'GLIMMORANITE'), ('SABRINA', 'MEOWSTICITE'),
+                 ('BLAINE', 'DELPHOXITE'), ('GIOVANNI', 'KANGASKHANITE')]
+DESTINOS += [d[:6] for d in KANTO_DESTINOS]
+
+
+def salon_de_la_fama():
+    """Lo que hace el SALÓN DE LA FAMA de HOENN (setflag/clearflag/setvar directos y las funciones C)."""
+    c, dentro = [], False
+    for l in open(f'{R}/data/scripts/hall_of_fame.inc').read().split('\n'):
+        m = re.match(r'^(\w+):{1,2}', l)
+        if m:
+            dentro = m.group(1) in ('EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags',
+                                    'EverGrandeCity_HallOfFame_EventScript_ResetDefeatedEventLegendaries',
+                                    'EverGrandeCity_HallOfFame_EventScript_ResetEliteFour')
+            continue
+        o = dentro and re.match(r'\s*(setvar|setflag|clearflag)\s+(\w+)(?:,\s*(\w+))?', l)
+        if o:
+            c.append({'setflag': f'FlagSet({o.group(2)});', 'clearflag': f'FlagClear({o.group(2)});'}.get(
+                o.group(1), f'VarSet({o.group(2)}, {o.group(3)});'))
+    c += ['FlagSet(FLAG_SYS_GAME_CLEAR);', 'Legendarios_TrasLaLiga();', 'FlagSet(FLAG_VISITED_KANTO);']
+    return c
+
+
+def codigo_kanto(n):
+    """Partida 10-18: Hoenn completo (estado de la 9 + Salón de la Fama) y las medallas de Kanto anteriores."""
+    k = n - 10                       # medallas de Kanto ya ganadas
+    nivel = KANTO_DESTINOS[k][6]
+    base = codigo(9, equipo=False)
+    c = base + salon_de_la_fama()
+    for i in range(k):
+        lider, piedra = KANTO_LIDERES[i]
+        c.append(f'FlagSet(FLAG_KANTO_BADGE0{i + 1}_GET); FlagSet(FLAG_KANTO_RECEIVED_{piedra}); '
+                 f'AddBagItem(ITEM_{piedra}, 1); FlagSet(TRAINER_FLAGS_START + TRAINER_KANTO_{lider});')
+    c.append(f'AddBagItem(ITEM_FULL_RESTORE, {5 + 2 * k}); AddBagItem(ITEM_MAX_REVIVE, {3 + k}); AddBagItem(ITEM_ULTRA_BALL, 20);')
+    # mismo equipo que en la Liga de HOENN, subido de nivel
+    sube = nivel - EQUIPOS[8][0][1]
+    c += dar_equipo([(sp, lv + sube, mos) for sp, lv, mos in EQUIPOS[8]])
+    return c
+
 
 def operaciones(mapa, etiqueta):
     """setflag/clearflag/setvar del script <mapa>_EventScript_<etiqueta> (hasta la siguiente etiqueta)."""
@@ -268,8 +324,10 @@ def operaciones(mapa, etiqueta):
     return ops
 
 
-def codigo(n):
-    """Código C que deja la partida en el estado previo al gimnasio n (1..9)."""
+def codigo(n, equipo=True):
+    """Código C que deja la partida en el estado previo al gimnasio n (1..9; 10-18 son de Kanto)."""
+    if n >= 10:
+        return codigo_kanto(n)
     c = []
     for t in range(n):
         for mapa, et in TRAMOS[t]:
@@ -296,8 +354,14 @@ def codigo(n):
     for i, (it, mapa) in enumerate(MEGA_Z):
         if mapa in mapas:
             c.append(f'FlagSet({MEGA_Z_FLAG0 + i:#x}); AddBagItem(ITEM_{it}, 1);')
-    # equipo
-    for i, (sp, lv, mos) in enumerate(EQUIPOS[n - 1]):
+    if equipo:
+        c += dar_equipo(EQUIPOS[n - 1])
+    return c
+
+
+def dar_equipo(eq):
+    c = []
+    for i, (sp, lv, mos) in enumerate(eq):
         c.append(f'ScriptGiveMon(SPECIES_{sp}, {lv}, ITEM_NONE);')
         if mos and i < 6:
             for k, mv in enumerate(mos):
@@ -338,7 +402,7 @@ def construir(n, salida_gba):
                           'gSaveBlock2Ptr->playerName[3] = 0xC8; gSaveBlock2Ptr->playerName[4] = 0xC9; '
                           'gSaveBlock2Ptr->playerName[5] = EOS;', 1)
         ng2 = ng2.replace('#include "global.h"\n', '#include "global.h"\n#include "script_pokemon_util.h"\n'
-                          '#include "constants/heal_locations.h"\n#include "constants/opponents.h"\n#include "move.h"\n', 1)
+                          '#include "constants/heal_locations.h"\n#include "constants/opponents.h"\n#include "move.h"\n#include "legendarios.h"\n', 1)
         assert mapa in ng2 and 'ScriptGiveMon' in ng2 and '0xBC' in ng2
         open(ng_p, 'w').write(ng2)
         log = f'{TMP}/build_{n}.log'
@@ -372,7 +436,7 @@ def guardar(n, rom, sav):
 
 def main():
     os.makedirs(TMP, exist_ok=True)
-    cuales = [int(a) for a in sys.argv[1:]] or list(range(1, 10))
+    cuales = [int(a) for a in sys.argv[1:]] or list(range(1, 19))
     for n in cuales:
         carpeta = DESTINOS[n - 1][0]
         rom = f'{TMP}/partida_{n}.gba'
